@@ -1,0 +1,82 @@
+[
+  {
+    "id": "quote_01_gita_karma",
+    "source": "Bhagavad Gita 2.47",
+    "deityCategory": "vishnu",
+    "text": {
+      "en": "You have the right to perform your duty, but not to the fruits of your actions.",
+      "te": "నీ కర్తవ్యాన్ని చేయడం నీ హక్కు, కానీ ఫలితాలపై హక్కు లేదు."
+    },
+    "keywords": ["gita", "karma", "duty", "krishna"]
+  },
+  {
+    "id": "quote_02_gita_soul",
+    "source": "Bhagavad Gita 2.20",
+    "deityCategory": "vishnu",
+    "text": {
+      "en": "The soul is neither born, nor does it ever die; it is eternal and everlasting.",
+      "te": "ఆత్మ జన్మించదు, మరణించదు; అది శాశ్వతమైనది మరియు నిత్యమైనది."
+    },
+    "keywords": ["gita", "soul", "atman", "eternal"]
+  },
+  {
+    "id": "quote_03_upanishad_truth",
+    "source": "Mundaka Upanishad",
+    "deityCategory": "shiva",
+    "text": {
+      "en": "Satyameva Jayate — Truth alone triumphs.",
+      "te": "సత్యమేవ జయతే — సత్యమే విజయం సాధిస్తుంది."
+    },
+    "keywords": ["upanishad", "truth", "satya"]
+  },
+  {
+    "id": "quote_04_gita_yoga",
+    "source": "Bhagavad Gita 6.5",
+    "deityCategory": "vishnu",
+    "text": {
+      "en": "Elevate yourself through the power of your mind, and do not degrade yourself.",
+      "te": "నీ మనస్సు శక్తితో నిన్ను నీవు ఉద్ధరించుకో, నిన్ను నీవు పతనం చేసుకోకు."
+    },
+    "keywords": ["gita", "mind", "self", "yoga"]
+  },
+  {
+    "id": "quote_05_vivekananda",
+    "source": "Swami Vivekananda",
+    "deityCategory": "devi",
+    "text": {
+      "en": "Arise, awake, and stop not till the goal is reached.",
+      "te": "లేవండి, మేల్కొనండి, లక్ష్యం చేరే వరకు ఆగకండి."
+    },
+    "keywords": ["vivekananda", "inspiration", "goal", "awake"]
+  },
+  {
+    "id": "quote_06_gita_surrender",
+    "source": "Bhagavad Gita 18.66",
+    "deityCategory": "vishnu",
+    "text": {
+      "en": "Abandon all varieties of dharma and simply surrender unto Me alone.",
+      "te": "అన్ని ధర్మాలను విడిచి కేవలం నన్నే శరణు పొందు."
+    },
+    "keywords": ["gita", "surrender", "bhakti", "krishna"]
+  },
+  {
+    "id": "quote_07_shiva_peace",
+    "source": "Shiva Purana",
+    "deityCategory": "shiva",
+    "text": {
+      "en": "The one who has conquered the mind has conquered the world.",
+      "te": "మనస్సును జయించినవాడు ప్రపంచాన్ని జయించాడు."
+    },
+    "keywords": ["shiva", "mind", "peace", "control"]
+  },
+  {
+    "id": "quote_08_hanuman_devotion",
+    "source": "Ramayana",
+    "deityCategory": "hanuman",
+    "text": {
+      "en": "Where there is devotion, there is strength; where there is strength, there is victory.",
+      "te": "ఎక్కడ భక్తి ఉందో అక్కడ శక్తి ఉంది; ఎక్కడ శక్తి ఉందో అక్కడ విజయం ఉంది."
+    },
+    "keywords": ["hanuman", "devotion", "strength", "ramayana"]
+  }
+]

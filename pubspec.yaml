@@ -1,0 +1,92 @@
+name: sanatana_darshan
+description: Sanatana Darshan - Discover Sacred Places, Learn Slokas
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^3.0.0
+  firebase_auth: ^5.0.0
+  cloud_firestore: ^5.0.0
+  firebase_storage: ^12.0.0
+  firebase_messaging: ^15.0.0
+  firebase_analytics: ^11.0.0
+  firebase_remote_config: ^5.0.0
+
+  # State Management
+  flutter_riverpod: ^2.5.0
+  riverpod_annotation: ^2.3.0
+
+  # Navigation
+  go_router: ^14.0.0
+
+  # Maps
+  google_maps_flutter: ^2.7.0
+  geolocator: ^12.0.0
+
+  # Search
+  algolia_helper_flutter: ^1.6.0
+
+  # Offline Storage
+  hive_flutter: ^1.1.0
+
+  # UI & Utils
+  google_fonts: ^6.2.1
+  cached_network_image: ^3.3.1
+  flutter_svg: ^2.0.10
+  share_plus: ^9.0.0
+  url_launcher: ^6.3.0
+  intl: ^0.20.2
+  easy_localization: ^3.0.7
+  flutter_local_notifications: ^17.0.0
+  timezone: ^0.9.4
+  permission_handler: ^11.3.0
+  path_provider: ^2.1.4
+  screenshot: ^3.0.0
+  shimmer: ^3.0.0
+  flutter_animate: ^4.5.0
+  smooth_page_indicator: ^1.1.0
+  lottie: ^3.1.0
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.11
+  riverpod_generator: ^2.4.0
+  hive_generator: ^2.0.1
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/l10n/
+    - firebase_data/challenges/
+    - firebase_data/home/
+    - firebase_data/journeys/
+    - firebase_data/mantras/
+    - firebase_data/quotes/
+    - firebase_data/sahasranamams/
+    - firebase_data/stotrams/
+    - firebase_data/scriptures/
+    - firebase_data/scriptures/puranas/
+    - firebase_data/panchangam/
+
+  fonts:
+    - family: NotoSerifDevanagari
+      fonts:
+        - asset: assets/fonts/NotoSerifDevanagari-Regular.ttf
+        - asset: assets/fonts/NotoSerifDevanagari-Bold.ttf
+          weight: 700

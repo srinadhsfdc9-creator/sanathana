@@ -1,0 +1,174 @@
+==================================================================
+ SANATANA DARSHAN — COMPLETE PROJECT STRUCTURE & DATA RECORDS
+ Single-file reference (saved 2026-06-21)
+ Languages: English (en) + Telugu (te) only  |  No Hindi
+==================================================================
+
+------------------------------------------------------------------
+ 1. PROJECT FOLDER TREE
+------------------------------------------------------------------
+sanatana_darshan/
+├── SETUP.md
+├── PROJECT_STRUCTURE.txt        (this file)
+├── analysis_options.yaml
+├── pubspec.yaml
+├── lib/                         (Flutter app code)
+│   ├── main.dart
+│   ├── core/        (router, theme, constants)
+│   ├── data/        (models, repositories, services)
+│   ├── l10n/        (en + te localization)
+│   └── presentation/(screens, widgets, providers)
+├── assets/
+│   └── images/      (image prompt + requirement docs — see section 5)
+├── test/
+└── firebase_data/   (all content JSON — see section 3)
+
+------------------------------------------------------------------
+ 2. FIREBASE_DATA TREE (content collections)
+------------------------------------------------------------------
+firebase_data/
+├── audio/                audio.json
+├── challenges/           challenges.json
+├── festivals/            festivals.json
+├── home/                 home.json, daily_quotes.json, daily_gita_wisdom.json
+├── journeys/             jyotirlingas.json, shakti_peethas.json, char_dham.json
+├── mantras/              mantras.json
+├── quotes/               quotes.json
+├── sahasranamams/        sahasranamams.json
+├── stotrams/             stotrams.json
+└── scriptures/
+    ├── scriptures.json   (catalogue/index)
+    ├── bhagavad_gita.json
+    ├── ramayana.json
+    ├── mahabharata.json
+    ├── shiva_purana.json
+    └── puranas/
+        ├── vishnu_purana.json
+        ├── bhagavata_purana.json
+        └── devi_bhagavatam.json
+
+------------------------------------------------------------------
+ 3. CONTENT RECORD COUNTS (per collection)
+------------------------------------------------------------------
+COLLECTION              FILE                         RECORDS
+Journeys – Jyotirlingas jyotirlingas.json            12
+Journeys – Shakti Peethas shakti_peethas.json        51
+Journeys – Char Dham    char_dham.json               4
+Mantras                 mantras.json                 51
+Stotrams                stotrams.json                29
+Sahasranamams           sahasranamams.json           12
+Festivals               festivals.json               24
+Quotes                  quotes.json                  8
+Audio                   audio.json                   30 (audioUrl empty — Phase 2)
+Challenges              challenges.json              5
+Home config             home.json                    1 config + 2 banners
+Daily Quotes            daily_quotes.json            365
+Daily Gita Wisdom       daily_gita_wisdom.json       365
+Scriptures catalogue    scriptures.json              5 entries
+
+SCRIPTURES (1 document each + embedded sub-records: characters/timeline/sections/teachings)
+Bhagavad Gita           bhagavad_gita.json           18 chapters + 50 verses (85 sub)
+Ramayana                ramayana.json                7 kandas (45 sub)
+Mahabharata             mahabharata.json             18 parvas (54 sub)
+Shiva Purana            shiva_purana.json            6 samhitas (32 sub)
+Vishnu Purana           vishnu_purana.json           6 amshas (32 sub)
+Bhagavata Purana        bhagavata_purana.json        12 skandhas (40 sub)
+Devi Bhagavatam         devi_bhagavatam.json         12 skandhas (38 sub)
+
+TOTALS:  21 JSON files | 971 top-level IDs | EN+TE everywhere | 0 Hindi | 0 broken refs | 0 duplicate top-level IDs
+
+------------------------------------------------------------------
+ 4. CANONICAL SCHEMAS
+------------------------------------------------------------------
+MULTILINGUAL FIELD (everywhere):   { "en": "...", "te": "..." }
+
+SCRIPTURE / PURANA DOCUMENT:
+  id, type, languages:["en","te"],
+  basicInfo{title, shortDescription, longDescription, author, period,
+            significance, total<Sections>, estimatedVerses, keywords[]},
+  stats{readingTimeMinutes, difficulty, recommendedAge},
+  history{origin, historicalBackground, importance},
+  spiritualSignificance{keyTeachings, benefitsOfReading, importanceInSanatanaDharma},
+  characters[]{id, name, description, role, significance},
+  timeline[]{id, order, title, description},
+  sections[]/chapters[]/parvas[]/kandas[]{
+     id, order, name, shortDescription, detailedSummary, keyEvents,
+     importantCharacters[], spiritualLessons, readingTimeMinutes, difficulty,
+     readingMode{introduction, detailedReadingContent, keyTakeaways}},
+  teachings[]{id, title, description},
+  relatedContent[], search{keywords[], tags[], categories[]},
+  images{heroImagePrompt, coverImagePrompt}
+
+JOURNEY (temple) RECORD:
+  id, networkIndex, network, deity, deityCategory, country/state, city,
+  latitude, longitude, name, shortDescription, longDescription,
+  history, significance, timings, bestTimeToVisit, howToReach,
+  keywords[], heroImagePrompt, galleryImagePrompts[]
+
+MANTRA: id, deity, deityCategory, type, title, sanskrit, transliteration,
+  meaning, benefits, chantCount, audioUrl, keywords[]
+STOTRAM/SAHASRANAMA (premium): id, title, deity, author, shortDescription,
+  longDescription, significance, benefits, recitationMethod, bestTimeToChant,
+  spiritualBenefits, readingTimeMinutes, difficulty, recommendedAge,
+  relatedContent[], keywords[], tags[], heroImagePrompt, coverImagePrompt,
+  readingMode{introduction, detailedReadingContent, keyTakeaways}
+FESTIVAL: id, deity, deityCategory, title, month, shortDescription,
+  longDescription, rituals[], keywords[]
+QUOTE / DAILY: id, day, source/reference, deityCategory, text/translation{en,te}
+AUDIO: id, linkedId, deityCategory, type, title, artist, durationSeconds,
+  audioUrl, language, loopable, keywords[]
+
+ID CONVENTIONS:
+  scripture_*, jyotirlinga_##_*, shaktipeetha_##_*, chardham_##_*,
+  mantra_###_*, stotram_*, sahasranama_*, festival_##_*, quote_*,
+  audio_###_*, char_*, event_*, teaching_*, section_*/gita_ch_*/kanda_*/parva_*
+
+------------------------------------------------------------------
+ 5. ASSETS / IMAGES (prompt + requirement docs — no images yet)
+------------------------------------------------------------------
+assets/images/
+├── image_generation_master_list.md   (style, specs, naming, priority)
+└── 12 folders, each with image_requirements.md + image_prompts.md:
+    home, bhagavad_gita, ramayana, mahabharata, puranas,
+    jyotirlingas, shakti_peethas, festivals, mantras, stotrams,
+    deities, wallpapers
+NOTE: these are TEXT specs/prompts only. No .webp/.jpg files generated yet.
+
+IMAGE SPEC SUMMARY:
+  Hero 1080x720 (3:2) | Scripture cover 600x800 (3:4) | Temple/festival cover 600x400
+  Mantra/stotram cover 600x600 (1:1) | Home banner 1080x540 (2:1)
+  Deity portrait 800x1000 (4:5) | Wallpaper 1080x2340 | Format: WebP (JPG for wallpapers)
+  Naming: {recordId}_{role}.webp  e.g. jyotirlinga_01_somnath_hero.webp
+
+------------------------------------------------------------------
+ 6. V1 LAUNCH STATUS
+------------------------------------------------------------------
+READY:  All content valid, bilingual EN+TE, 0 broken refs, navigation clean.
+APP NAV (bottom): Home · Temples · Slokas · Search · Profile
+DEFERRED TO PHASE 2: Audio, Favorites, Bookmarks, Reading Progress,
+  Recently Viewed, Downloads, Panchang.
+DONE FOR V1: Panchang card hidden (home.json enabled:false + widget removed);
+  "Sacred Rivers" dead-end card removed; audio auto-hidden (empty audioUrl).
+NOT YET WIRED INTO UI (dormant data, safe): scriptures, puranas,
+  sahasranamams, stotrams, audio, challenges.
+
+USER LAYER (Phase 2 design, not built):
+  users/{uid} + subcollections: favorites, bookmarks, readingProgress,
+  audioProgress, recentlyViewed, downloads.
+
+FIREBASE STORAGE (blueprint only, not created):
+  sanatana_darshan/{banners,scriptures,journeys,mantras,stotrams,
+  sahasranamams,festivals,quotes,deities,wallpapers,_fallbacks}/
+
+------------------------------------------------------------------
+ 7. QUICK FACTS
+------------------------------------------------------------------
+- 7 sacred texts: Bhagavad Gita, Ramayana, Mahabharata + 4 Puranas
+  (Shiva, Vishnu, Bhagavata, Devi Bhagavatam)
+- 12 Jyotirlingas, 51 Shakti Peethas, 4 Char Dham
+- 51 mantras, 29 stotrams, 12 sahasranamams, 24 festivals
+- 365 daily quotes + 365 daily Gita wisdom entries
+- Deity palette: Shiva, Vishnu, Devi, Ganesh, Murugan, Hanuman
+==================================================================
+ END OF FILE
+==================================================================

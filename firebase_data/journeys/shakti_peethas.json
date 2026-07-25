@@ -1,0 +1,1175 @@
+[
+  {
+    "id": "shaktipeetha_01_kamakhya",
+    "networkIndex": 1,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Assam",
+    "city": "Guwahati",
+    "latitude": 26.1664,
+    "longitude": 91.7055,
+    "name": { "en": "Kamakhya", "te": "కామాఖ్య" },
+    "shaktiPeethaInfo": { "bodyPart": "Yoni (womb)", "shaktiName": "Kamakhya", "bhairavaName": "Umananda" },
+    "shortDescription": {
+      "en": "The most powerful Shakti Peetha where the womb of Goddess Sati fell, atop Nilachal Hill.",
+      "te": "సతీదేవి యోని పడిన అత్యంత శక్తివంతమైన శక్తి పీఠం, నీలాచల కొండపై ఉంది."
+    },
+    "longDescription": {
+      "en": "Kamakhya Temple on Nilachal Hill in Guwahati is the most revered of all Shakti Peethas, dedicated to the goddess of desire. There is no idol; the goddess is worshipped as a yoni-shaped stone fed by a natural spring. The Ambubachi Mela celebrates the annual menstruation of the goddess.",
+      "te": "గువాహటిలోని నీలాచల కొండపై కామాఖ్య దేవాలయం అన్ని శక్తి పీఠాలలో అత్యంత పూజనీయమైనది. ఇక్కడ విగ్రహం లేదు; దేవి యోని ఆకారపు రాతిగా పూజించబడుతుంది. అంబుబాచి మేళా దేవి వార్షిక రజస్వలను జరుపుకుంటుంది."
+    },
+    "keywords": ["kamakhya", "shakti peetha", "assam", "guwahati", "tantra", "ambubachi"]
+  },
+  {
+    "id": "shaktipeetha_02_vishalakshi",
+    "networkIndex": 2,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Uttar Pradesh",
+    "city": "Varanasi",
+    "latitude": 25.3100,
+    "longitude": 83.0103,
+    "name": { "en": "Vishalakshi", "te": "విశాలాక్షి" },
+    "shaktiPeethaInfo": { "bodyPart": "Earrings / eye", "shaktiName": "Vishalakshi", "bhairavaName": "Kalabhairava" },
+    "shortDescription": {
+      "en": "Shakti Peetha in Varanasi where the earring (or eye) of Sati fell, near the Ganga.",
+      "te": "వారణాసిలో సతీదేవి కర్ణభూషణం (లేదా కన్ను) పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "The Vishalakshi temple is located in the holy city of Varanasi near the Manikarnika Ghat. The goddess is depicted with large, wide eyes (Vishalakshi means 'wide-eyed'). It is closely associated with Kashi Vishwanath.",
+      "te": "విశాలాక్షి దేవాలయం వారణాసిలో మణికర్ణిక ఘాట్ సమీపంలో ఉంది. దేవి విశాలమైన కళ్లతో చిత్రీకరించబడింది. ఇది కాశీ విశ్వనాథ్‌తో దగ్గరి సంబంధం కలిగి ఉంది."
+    },
+    "keywords": ["vishalakshi", "shakti peetha", "varanasi", "kashi"]
+  },
+  {
+    "id": "shaktipeetha_03_gandaki",
+    "networkIndex": 3,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "Nepal",
+    "state": "Gandaki",
+    "city": "Muktinath",
+    "latitude": 28.8167,
+    "longitude": 83.8719,
+    "name": { "en": "Gandaki Chandi", "te": "గండకీ చండి" },
+    "shaktiPeethaInfo": { "bodyPart": "Temple (forehead)", "shaktiName": "Gandaki Chandi", "bhairavaName": "Chakrapani" },
+    "shortDescription": {
+      "en": "Shakti Peetha on the banks of the Gandaki river in Nepal where Sati's forehead fell.",
+      "te": "నేపాల్‌లో గండకీ నది తీరంలో సతీదేవి నుదురు పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located near Muktinath on the banks of the Gandaki river, this Shakti Peetha is associated with the sacred Shaligram stones found in the river, considered forms of Lord Vishnu.",
+      "te": "ముక్తినాథ్ సమీపంలో గండకీ నది తీరంలో ఉన్న ఈ శక్తి పీఠం నదిలో దొరికే పవిత్ర శాలిగ్రామ శిలలతో సంబంధం కలిగి ఉంది."
+    },
+    "keywords": ["gandaki", "shakti peetha", "nepal", "muktinath", "shaligram"]
+  },
+  {
+    "id": "shaktipeetha_04_bahula",
+    "networkIndex": 4,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "West Bengal",
+    "city": "Ketugram, Bardhaman",
+    "latitude": 23.6500,
+    "longitude": 87.9333,
+    "name": { "en": "Bahula", "te": "బహుళ" },
+    "shaktiPeethaInfo": { "bodyPart": "Left arm", "shaktiName": "Bahula", "bhairavaName": "Bhiruk" },
+    "shortDescription": {
+      "en": "Shakti Peetha on the banks of the Ajay river where Sati's left arm fell.",
+      "te": "అజయ్ నది తీరంలో సతీదేవి ఎడమ చేయి పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "The Bahula Shakti Peetha is located at Ketugram in Bardhaman district of West Bengal, on the banks of the Ajay river. The goddess is worshipped as Bahula.",
+      "te": "బహుళ శక్తి పీఠం పశ్చిమ బెంగాల్‌లోని బర్ధమాన్ జిల్లాలో కేతుగ్రామ్‌లో అజయ్ నది తీరంలో ఉంది."
+    },
+    "keywords": ["bahula", "shakti peetha", "west bengal", "bardhaman"]
+  },
+  {
+    "id": "shaktipeetha_05_mahishmardini",
+    "networkIndex": 5,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "West Bengal",
+    "city": "Ujani, Bardhaman",
+    "latitude": 23.4333,
+    "longitude": 88.0167,
+    "name": { "en": "Mangal Chandika", "te": "మంగళ చండిక" },
+    "shaktiPeethaInfo": { "bodyPart": "Right wrist", "shaktiName": "Mangal Chandika", "bhairavaName": "Kapilambar" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Ujani where the right wrist of Sati fell.",
+      "te": "ఉజానిలో సతీదేవి కుడి మణికట్టు పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located at Ujani in Bardhaman district, the goddess is worshipped as Mangal Chandika, the auspicious form of Durga.",
+      "te": "బర్ధమాన్ జిల్లాలోని ఉజానిలో ఉన్న దేవి మంగళ చండికగా పూజించబడుతుంది."
+    },
+    "keywords": ["mangal chandika", "shakti peetha", "west bengal", "ujani"]
+  },
+  {
+    "id": "shaktipeetha_06_tripura_sundari",
+    "networkIndex": 6,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Tripura",
+    "city": "Udaipur",
+    "latitude": 23.5333,
+    "longitude": 91.4833,
+    "name": { "en": "Tripura Sundari", "te": "త్రిపుర సుందరి" },
+    "shaktiPeethaInfo": { "bodyPart": "Right foot", "shaktiName": "Tripura Sundari", "bhairavaName": "Tripuresh" },
+    "shortDescription": {
+      "en": "Shakti Peetha in Tripura where the right foot of Sati fell.",
+      "te": "త్రిపురలో సతీదేవి కుడి పాదం పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "The Tripura Sundari temple at Udaipur in Tripura is one of the holiest Shakti Peethas, also known as Matabari. The temple resembles a tortoise (kurma) in shape.",
+      "te": "త్రిపురలోని ఉదయపూర్‌లో త్రిపుర సుందరి దేవాలయం అత్యంత పవిత్ర శక్తి పీఠాలలో ఒకటి, మాతాబాడీ అని కూడా పిలుస్తారు. దేవాలయం తాబేలు ఆకారంలో ఉంటుంది."
+    },
+    "keywords": ["tripura sundari", "shakti peetha", "tripura", "matabari"]
+  },
+  {
+    "id": "shaktipeetha_07_jwala_ji",
+    "networkIndex": 7,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Himachal Pradesh",
+    "city": "Jwalamukhi, Kangra",
+    "latitude": 31.8755,
+    "longitude": 76.3206,
+    "name": { "en": "Jwala Ji", "te": "జ్వాలా జీ" },
+    "shaktiPeethaInfo": { "bodyPart": "Tongue", "shaktiName": "Siddhida (Ambika)", "bhairavaName": "Unmatta Bhairava" },
+    "shortDescription": {
+      "en": "Shakti Peetha where the tongue of Sati fell, worshipped as eternal natural flames.",
+      "te": "సతీదేవి నాలుక పడిన శక్తి పీఠం, శాశ్వత సహజ జ్వాలలుగా పూజించబడుతుంది."
+    },
+    "longDescription": {
+      "en": "At Jwala Ji in Kangra, the goddess is worshipped in the form of nine eternal flames that emerge naturally from the rock, with no idol. It is one of the most famous Shakti Peethas.",
+      "te": "కాంగ్రాలోని జ్వాలా జీలో దేవి రాతి నుండి సహజంగా వెలువడే తొమ్మిది శాశ్వత జ్వాలల రూపంలో పూజించబడుతుంది."
+    },
+    "keywords": ["jwala ji", "jwalamukhi", "shakti peetha", "himachal", "flames"]
+  },
+  {
+    "id": "shaktipeetha_08_tripuramalini",
+    "networkIndex": 8,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Punjab",
+    "city": "Jalandhar",
+    "latitude": 31.3260,
+    "longitude": 75.5762,
+    "name": { "en": "Tripuramalini", "te": "త్రిపురమాలిని" },
+    "shaktiPeethaInfo": { "bodyPart": "Left breast", "shaktiName": "Tripuramalini", "bhairavaName": "Bhishana" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Jalandhar where the left breast of Sati fell.",
+      "te": "జలంధర్‌లో సతీదేవి ఎడమ స్తనం పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "The Tripuramalini temple is located in the Devi Talab complex in Jalandhar, Punjab. The goddess is worshipped here as Tripuramalini.",
+      "te": "త్రిపురమాలిని దేవాలయం పంజాబ్‌లోని జలంధర్‌లో దేవి తలాబ్ సముదాయంలో ఉంది."
+    },
+    "keywords": ["tripuramalini", "shakti peetha", "punjab", "jalandhar"]
+  },
+  {
+    "id": "shaktipeetha_09_ambaji",
+    "networkIndex": 9,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Gujarat",
+    "city": "Ambaji, Banaskantha",
+    "latitude": 24.3331,
+    "longitude": 72.8511,
+    "name": { "en": "Ambaji", "te": "అంబాజీ" },
+    "shaktiPeethaInfo": { "bodyPart": "Heart", "shaktiName": "Amba (Bhadrakali)", "bhairavaName": "Batuk Bhairav" },
+    "shortDescription": {
+      "en": "Shakti Peetha where the heart of Sati fell, near the Arasur hills in Gujarat.",
+      "te": "సతీదేవి హృదయం పడిన శక్తి పీఠం, గుజరాత్‌లోని అరాసూర్ కొండల సమీపంలో."
+    },
+    "longDescription": {
+      "en": "Ambaji is one of the most important Shakti Peethas, located in Banaskantha district of Gujarat. There is no idol; the goddess is worshipped as a Visa Yantra. The Bhadarvi Poonam fair attracts millions.",
+      "te": "అంబాజీ అత్యంత ముఖ్యమైన శక్తి పీఠాలలో ఒకటి. ఇక్కడ విగ్రహం లేదు; దేవి విసా యంత్రంగా పూజించబడుతుంది."
+    },
+    "keywords": ["ambaji", "shakti peetha", "gujarat", "banaskantha", "yantra"]
+  },
+  {
+    "id": "shaktipeetha_10_ujjayini",
+    "networkIndex": 10,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "city": "Ujjain",
+    "latitude": 23.1793,
+    "longitude": 75.7849,
+    "name": { "en": "Harsiddhi (Mahakali)", "te": "హర్సిద్ధి (మహాకాళి)" },
+    "shaktiPeethaInfo": { "bodyPart": "Elbow", "shaktiName": "Mahakali", "bhairavaName": "Kaal Bhairav" },
+    "shortDescription": {
+      "en": "Shakti Peetha in Ujjain where the elbow of Sati fell.",
+      "te": "ఉజ్జయినిలో సతీదేవి మోచేయి పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "The Harsiddhi temple in Ujjain is a celebrated Shakti Peetha, associated with the legendary King Vikramaditya. It is famous for its tall dipstambhas (lamp pillars).",
+      "te": "ఉజ్జయినిలోని హర్సిద్ధి దేవాలయం ప్రఖ్యాత శక్తి పీఠం, విక్రమాదిత్య రాజుతో సంబంధం కలిగి ఉంది. ఎత్తైన దీపస్తంభాలకు ప్రసిద్ధి."
+    },
+    "keywords": ["harsiddhi", "mahakali", "shakti peetha", "ujjain", "vikramaditya"]
+  },
+  {
+    "id": "shaktipeetha_11_chattal",
+    "networkIndex": 11,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "Bangladesh",
+    "state": "Chittagong",
+    "city": "Chandranath, Sitakunda",
+    "latitude": 22.6167,
+    "longitude": 91.6667,
+    "name": { "en": "Bhavani (Chattala)", "te": "భవాని (చట్టల)" },
+    "shaktiPeethaInfo": { "bodyPart": "Right arm", "shaktiName": "Bhavani", "bhairavaName": "Chandrashekhar" },
+    "shortDescription": {
+      "en": "Shakti Peetha on Chandranath hill where the right arm of Sati fell.",
+      "te": "చంద్రనాథ్ కొండపై సతీదేవి కుడి చేయి పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located on Chandranath hill in Sitakunda, Chittagong, Bangladesh, the goddess is worshipped as Bhavani with Chandrashekhar as the Bhairava.",
+      "te": "బంగ్లాదేశ్‌లోని చిట్టగాంగ్‌లో సీతాకుండలోని చంద్రనాథ్ కొండపై ఉన్న దేవి భవానిగా పూజించబడుతుంది."
+    },
+    "keywords": ["bhavani", "chattala", "shakti peetha", "bangladesh", "chittagong"]
+  },
+  {
+    "id": "shaktipeetha_12_trisrota",
+    "networkIndex": 12,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "West Bengal",
+    "city": "Boda / Salbari, Jalpaiguri",
+    "latitude": 26.5000,
+    "longitude": 88.7167,
+    "name": { "en": "Bhramari", "te": "భ్రామరి" },
+    "shaktiPeethaInfo": { "bodyPart": "Left leg", "shaktiName": "Bhramari", "bhairavaName": "Ishwar" },
+    "shortDescription": {
+      "en": "Shakti Peetha on the banks of the Teesta where the left leg of Sati fell.",
+      "te": "తీస్తా తీరంలో సతీదేవి ఎడమ కాలు పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "The Bhramari Devi temple is located near Jalpaiguri in West Bengal on the banks of the Teesta river (Trisrota). The goddess is associated with bees (bhramari).",
+      "te": "భ్రామరి దేవి దేవాలయం పశ్చిమ బెంగాల్‌లో జల్‌పైగురి సమీపంలో తీస్తా నది తీరంలో ఉంది."
+    },
+    "keywords": ["bhramari", "trisrota", "shakti peetha", "west bengal", "teesta"]
+  },
+  {
+    "id": "shaktipeetha_13_kamarpukur",
+    "networkIndex": 13,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "Bangladesh",
+    "state": "Sherpur",
+    "city": "Karatoyatat",
+    "latitude": 25.0167,
+    "longitude": 90.0167,
+    "name": { "en": "Aparna", "te": "అపర్ణ" },
+    "shaktiPeethaInfo": { "bodyPart": "Left ornament", "shaktiName": "Aparna", "bhairavaName": "Vaman" },
+    "shortDescription": {
+      "en": "Shakti Peetha on the banks of the Karatoya river where Sati's left anklet fell.",
+      "te": "కరతోయ నది తీరంలో సతీదేవి ఎడమ కాలి ఆభరణం పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located on the banks of the Karatoya river in Bangladesh, the goddess is worshipped as Aparna with Vaman as the Bhairava.",
+      "te": "బంగ్లాదేశ్‌లో కరతోయ నది తీరంలో ఉన్న దేవి అపర్ణగా పూజించబడుతుంది."
+    },
+    "keywords": ["aparna", "karatoya", "shakti peetha", "bangladesh"]
+  },
+  {
+    "id": "shaktipeetha_14_sharada_hingula",
+    "networkIndex": 14,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "Pakistan",
+    "state": "Balochistan",
+    "city": "Hinglaj",
+    "latitude": 25.5189,
+    "longitude": 65.5158,
+    "name": { "en": "Hinglaj (Kottari)", "te": "హింగ్లాజ్ (కొట్టరి)" },
+    "shaktiPeethaInfo": { "bodyPart": "Brahmarandhra (top of head)", "shaktiName": "Kottari (Hinglaj)", "bhairavaName": "Bhimlochan" },
+    "shortDescription": {
+      "en": "Shakti Peetha in Balochistan where the top of Sati's head (Brahmarandhra) fell.",
+      "te": "బలూచిస్థాన్‌లో సతీదేవి తల పైభాగం (బ్రహ్మరంధ్ర) పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Hinglaj Mata temple is located in a mountain cave in the Hingol National Park, Balochistan, Pakistan. It is a major pilgrimage site for Hindus in Pakistan and is reached via a desert yatra.",
+      "te": "హింగ్లాజ్ మాత దేవాలయం పాకిస్థాన్‌లోని బలూచిస్థాన్‌లో హింగోల్ నేషనల్ పార్క్‌లో పర్వత గుహలో ఉంది."
+    },
+    "keywords": ["hinglaj", "kottari", "shakti peetha", "pakistan", "balochistan"]
+  },
+  {
+    "id": "shaktipeetha_15_sugandha",
+    "networkIndex": 15,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "Bangladesh",
+    "state": "Barisal",
+    "city": "Shikarpur",
+    "latitude": 22.8167,
+    "longitude": 90.2333,
+    "name": { "en": "Sunanda", "te": "సునంద" },
+    "shaktiPeethaInfo": { "bodyPart": "Nose", "shaktiName": "Sunanda", "bhairavaName": "Trayambak" },
+    "shortDescription": {
+      "en": "Shakti Peetha on the Sugandha river where the nose of Sati fell.",
+      "te": "సుగంధ నది వద్ద సతీదేవి ముక్కు పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located at Shikarpur near Barisal in Bangladesh on the banks of the Sugandha river, the goddess is worshipped as Sunanda.",
+      "te": "బంగ్లాదేశ్‌లో బరిసాల్ సమీపంలో శికార్‌పూర్‌లో సుగంధ నది తీరంలో ఉన్న దేవి సునందగా పూజించబడుతుంది."
+    },
+    "keywords": ["sunanda", "sugandha", "shakti peetha", "bangladesh", "barisal"]
+  },
+  {
+    "id": "shaktipeetha_16_kashmir_amarnath",
+    "networkIndex": 16,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Jammu and Kashmir",
+    "city": "Amarnath",
+    "latitude": 34.2150,
+    "longitude": 75.5008,
+    "name": { "en": "Mahamaya (Amarnath)", "te": "మహామాయ (అమర్నాథ్)" },
+    "shaktiPeethaInfo": { "bodyPart": "Throat", "shaktiName": "Mahamaya", "bhairavaName": "Trisandhyeshwar" },
+    "shortDescription": {
+      "en": "Shakti Peetha near the Amarnath cave where the throat of Sati fell.",
+      "te": "అమర్నాథ్ గుహ సమీపంలో సతీదేవి కంఠం పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Associated with the holy Amarnath cave in Jammu and Kashmir, where the goddess is worshipped as Mahamaya. The cave is famous for the naturally forming ice Shivalinga.",
+      "te": "జమ్మూ కాశ్మీర్‌లోని పవిత్ర అమర్నాథ్ గుహతో సంబంధం కలిగి, దేవి మహామాయగా పూజించబడుతుంది."
+    },
+    "keywords": ["mahamaya", "amarnath", "shakti peetha", "kashmir"]
+  },
+  {
+    "id": "shaktipeetha_17_jayanti",
+    "networkIndex": 17,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "Bangladesh",
+    "state": "Sylhet",
+    "city": "Kalajor, Jaintiapur",
+    "latitude": 25.1333,
+    "longitude": 92.1167,
+    "name": { "en": "Jayanti", "te": "జయంతి" },
+    "shaktiPeethaInfo": { "bodyPart": "Left thigh", "shaktiName": "Jayanti", "bhairavaName": "Kramadishwar" },
+    "shortDescription": {
+      "en": "Shakti Peetha in Sylhet where the left thigh of Sati fell.",
+      "te": "సిల్హెట్‌లో సతీదేవి ఎడమ తొడ పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located at Kalajor in the Jaintia hills of Sylhet, Bangladesh, the goddess is worshipped as Jayanti.",
+      "te": "బంగ్లాదేశ్‌లోని సిల్హెట్‌లో జైంతియా కొండలలో కాలాజోర్‌లో ఉన్న దేవి జయంతిగా పూజించబడుతుంది."
+    },
+    "keywords": ["jayanti", "shakti peetha", "bangladesh", "sylhet"]
+  },
+  {
+    "id": "shaktipeetha_18_nartiang",
+    "networkIndex": 18,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Meghalaya",
+    "city": "Nartiang, Jaintia Hills",
+    "latitude": 25.5667,
+    "longitude": 92.2167,
+    "name": { "en": "Jayanteshwari", "te": "జయంతేశ్వరి" },
+    "shaktiPeethaInfo": { "bodyPart": "Left thigh", "shaktiName": "Jayanteshwari", "bhairavaName": "Kramadishwar" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Nartiang in Meghalaya associated with the left thigh of Sati.",
+      "te": "మేఘాలయలోని నర్తియాంగ్‌లో సతీదేవి ఎడమ తొడతో సంబంధం కల శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "The Nartiang Durga temple in the Jaintia Hills of Meghalaya is over 600 years old and is considered a Shakti Peetha by many traditions, with the goddess as Jayanteshwari.",
+      "te": "మేఘాలయ జైంతియా కొండలలోని నర్తియాంగ్ దుర్గా దేవాలయం 600 సంవత్సరాలకు పైగా పురాతనమైనది."
+    },
+    "keywords": ["jayanteshwari", "nartiang", "shakti peetha", "meghalaya"]
+  },
+  {
+    "id": "shaktipeetha_19_attahas",
+    "networkIndex": 19,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "West Bengal",
+    "city": "Labhpur, Birbhum",
+    "latitude": 23.8333,
+    "longitude": 87.8333,
+    "name": { "en": "Phullara", "te": "ఫుల్లర" },
+    "shaktiPeethaInfo": { "bodyPart": "Lips", "shaktiName": "Phullara", "bhairavaName": "Vishvesh" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Attahas where the lips of Sati fell.",
+      "te": "అట్టహాస్‌లో సతీదేవి పెదవులు పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located at Labhpur in Birbhum district of West Bengal, the goddess is worshipped as Phullara. Attahas means 'loud laughter'.",
+      "te": "పశ్చిమ బెంగాల్ బీర్‌భూమ్ జిల్లాలోని లాభ్‌పూర్‌లో ఉన్న దేవి ఫుల్లరగా పూజించబడుతుంది."
+    },
+    "keywords": ["phullara", "attahas", "shakti peetha", "west bengal", "birbhum"]
+  },
+  {
+    "id": "shaktipeetha_20_bakreshwar",
+    "networkIndex": 20,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "West Bengal",
+    "city": "Bakreshwar, Birbhum",
+    "latitude": 23.8833,
+    "longitude": 87.3667,
+    "name": { "en": "Mahishmardini", "te": "మహిషమర్దిని" },
+    "shaktiPeethaInfo": { "bodyPart": "Portion between eyebrows", "shaktiName": "Mahishmardini", "bhairavaName": "Vakranath" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Bakreshwar where the area between Sati's eyebrows fell.",
+      "te": "బక్రేశ్వర్‌లో సతీదేవి కనుబొమ్మల మధ్య భాగం పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located at Bakreshwar in Birbhum, West Bengal, famous for its hot springs. The goddess is worshipped as Mahishmardini.",
+      "te": "పశ్చిమ బెంగాల్ బీర్‌భూమ్‌లోని బక్రేశ్వర్‌లో ఉంది, వేడి నీటి బుగ్గలకు ప్రసిద్ధి."
+    },
+    "keywords": ["mahishmardini", "bakreshwar", "shakti peetha", "west bengal", "hot springs"]
+  },
+  {
+    "id": "shaktipeetha_21_kanyashram",
+    "networkIndex": 21,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "city": "Kanyakumari",
+    "latitude": 8.0780,
+    "longitude": 77.5410,
+    "name": { "en": "Sarvani (Kanyakumari)", "te": "సర్వాణి (కన్యాకుమారి)" },
+    "shaktiPeethaInfo": { "bodyPart": "Back / spine", "shaktiName": "Sarvani", "bhairavaName": "Nimisha" },
+    "shortDescription": {
+      "en": "Shakti Peetha at the southern tip of India where the back of Sati fell.",
+      "te": "భారతదేశ దక్షిణ కొనలో సతీదేవి వీపు పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "The Kanyakumari temple at the confluence of three seas is dedicated to the virgin goddess Kanyakumari (Sarvani). It is the southernmost Shakti Peetha.",
+      "te": "మూడు సముద్రాల సంగమంలో కన్యాకుమారి దేవాలయం కన్యా దేవి (సర్వాణి)కి అంకితమైనది. ఇది దక్షిణ కొన శక్తి పీఠం."
+    },
+    "keywords": ["sarvani", "kanyakumari", "shakti peetha", "tamil nadu"]
+  },
+  {
+    "id": "shaktipeetha_22_bhairavparvat",
+    "networkIndex": 22,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "city": "Bhairav Parvat, Ujjain",
+    "latitude": 23.1667,
+    "longitude": 75.8000,
+    "name": { "en": "Avanti", "te": "అవంతి" },
+    "shaktiPeethaInfo": { "bodyPart": "Upper lip", "shaktiName": "Avanti", "bhairavaName": "Lambakarna" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Bhairav Parvat near Ujjain where the upper lip of Sati fell.",
+      "te": "ఉజ్జయిని సమీపంలో భైరవ్ పర్వత్‌లో సతీదేవి పై పెదవి పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located on Bhairav Parvat on the banks of the Shipra river near Ujjain, the goddess is worshipped as Avanti.",
+      "te": "ఉజ్జయిని సమీపంలో శిప్రా నది తీరంలో భైరవ్ పర్వత్‌పై ఉన్న దేవి అవంతిగా పూజించబడుతుంది."
+    },
+    "keywords": ["avanti", "bhairav parvat", "shakti peetha", "ujjain"]
+  },
+  {
+    "id": "shaktipeetha_23_janasthan",
+    "networkIndex": 23,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Maharashtra",
+    "city": "Nashik (Panchavati)",
+    "latitude": 20.0059,
+    "longitude": 73.7910,
+    "name": { "en": "Bhramari (Janasthan)", "te": "భ్రామరి (జనస్థాన్)" },
+    "shaktiPeethaInfo": { "bodyPart": "Chin (both)", "shaktiName": "Bhramari", "bhairavaName": "Vikritaksha" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Janasthan (Nashik) where the chin of Sati fell.",
+      "te": "జనస్థాన్ (నాసిక్)లో సతీదేవి గడ్డం పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located in the Panchavati area of Nashik on the banks of the Godavari, associated with the Ramayana. The goddess is worshipped as Bhramari.",
+      "te": "నాసిక్ పంచవటి ప్రాంతంలో గోదావరి తీరంలో ఉంది, రామాయణంతో సంబంధం కలిగి ఉంది."
+    },
+    "keywords": ["bhramari", "janasthan", "shakti peetha", "nashik", "panchavati"]
+  },
+  {
+    "id": "shaktipeetha_24_srisailam",
+    "networkIndex": 24,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Andhra Pradesh",
+    "city": "Srisailam",
+    "latitude": 16.0817,
+    "longitude": 78.8682,
+    "name": { "en": "Bhramaramba (Alopi)", "te": "భ్రమరాంబ" },
+    "shaktiPeethaInfo": { "bodyPart": "Neck", "shaktiName": "Mahalakshmi (Bhramaramba)", "bhairavaName": "Sambaranand" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Srisailam where the neck of Sati fell, alongside the Mallikarjuna Jyotirlinga.",
+      "te": "శ్రీశైలంలో సతీదేవి మెడ పడిన శక్తి పీఠం, మల్లికార్జున జ్యోతిర్లింగంతో పాటు."
+    },
+    "longDescription": {
+      "en": "The Bhramaramba temple at Srisailam shares the sacred hill with the Mallikarjuna Jyotirlinga, making it both a Shakti Peetha and a Jyotirlinga site.",
+      "te": "శ్రీశైలంలోని భ్రమరాంబ దేవాలయం మల్లికార్జున జ్యోతిర్లింగంతో పవిత్ర కొండను పంచుకుంటుంది."
+    },
+    "keywords": ["bhramaramba", "srisailam", "shakti peetha", "andhra pradesh", "jyotirlinga"]
+  },
+  {
+    "id": "shaktipeetha_25_nepal_guhyeshwari",
+    "networkIndex": 25,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "Nepal",
+    "state": "Bagmati",
+    "city": "Kathmandu",
+    "latitude": 27.7106,
+    "longitude": 85.3550,
+    "name": { "en": "Guhyeshwari", "te": "గుహ్యేశ్వరి" },
+    "shaktiPeethaInfo": { "bodyPart": "Both knees", "shaktiName": "Mahashira (Guhyeshwari)", "bhairavaName": "Kapali" },
+    "shortDescription": {
+      "en": "Shakti Peetha in Kathmandu where both knees of Sati fell.",
+      "te": "ఖాట్మండులో సతీదేవి రెండు మోకాళ్లు పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "The Guhyeshwari temple in Kathmandu, Nepal is located near the Pashupatinath temple. It is one of the most important Shakti Peethas in Nepal.",
+      "te": "నేపాల్ ఖాట్మండులోని గుహ్యేశ్వరి దేవాలయం పశుపతినాథ్ దేవాలయం సమీపంలో ఉంది."
+    },
+    "keywords": ["guhyeshwari", "shakti peetha", "nepal", "kathmandu", "pashupatinath"]
+  },
+  {
+    "id": "shaktipeetha_26_manas_kailash",
+    "networkIndex": 26,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "China (Tibet)",
+    "state": "Tibet",
+    "city": "Mount Kailash, Manasarovar",
+    "latitude": 30.6500,
+    "longitude": 81.3167,
+    "name": { "en": "Dakshayani (Manas)", "te": "దాక్షాయణి (మానస్)" },
+    "shaktiPeethaInfo": { "bodyPart": "Right hand", "shaktiName": "Dakshayani", "bhairavaName": "Amar" },
+    "shortDescription": {
+      "en": "Shakti Peetha near Lake Manasarovar where the right hand of Sati fell.",
+      "te": "మానససరోవర్ సరస్సు సమీపంలో సతీదేవి కుడి చేయి పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located near the sacred Lake Manasarovar at the foot of Mount Kailash in Tibet, the goddess is worshipped as Dakshayani.",
+      "te": "టిబెట్‌లో కైలాస పర్వత పాదంలో పవిత్ర మానససరోవర్ సరస్సు సమీపంలో ఉంది."
+    },
+    "keywords": ["dakshayani", "manas", "shakti peetha", "kailash", "manasarovar", "tibet"]
+  },
+  {
+    "id": "shaktipeetha_27_lanka",
+    "networkIndex": 27,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "Sri Lanka",
+    "state": "Trincomalee",
+    "city": "Trincomalee",
+    "latitude": 8.5874,
+    "longitude": 81.2152,
+    "name": { "en": "Indrakshi (Lanka)", "te": "ఇంద్రాక్షి (లంక)" },
+    "shaktiPeethaInfo": { "bodyPart": "Anklet", "shaktiName": "Indrakshi", "bhairavaName": "Rakshaseshwar" },
+    "shortDescription": {
+      "en": "Shakti Peetha in Sri Lanka where the anklet of Sati fell.",
+      "te": "శ్రీలంకలో సతీదేవి అందె పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Associated with the Indrakshi temple in Trincomalee, Sri Lanka. The goddess Indrakshi was said to be worshipped by Indra and Rama.",
+      "te": "శ్రీలంకలోని ట్రింకోమలీలో ఇంద్రాక్షి దేవాలయంతో సంబంధం కలిగి ఉంది. ఇంద్రాక్షి దేవిని ఇంద్రుడు మరియు రాముడు పూజించారని చెబుతారు."
+    },
+    "keywords": ["indrakshi", "lanka", "shakti peetha", "sri lanka", "trincomalee"]
+  },
+  {
+    "id": "shaktipeetha_28_virat",
+    "networkIndex": 28,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Rajasthan",
+    "city": "Bharatpur (Virat)",
+    "latitude": 27.2167,
+    "longitude": 77.4833,
+    "name": { "en": "Ambika (Virat)", "te": "అంబిక (విరాట్)" },
+    "shaktiPeethaInfo": { "bodyPart": "Toes (left foot)", "shaktiName": "Ambika", "bhairavaName": "Amriteshwar" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Virat in Rajasthan where the toes of Sati's left foot fell.",
+      "te": "రాజస్థాన్ విరాట్‌లో సతీదేవి ఎడమ పాదపు వేళ్లు పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located near Bharatpur in Rajasthan, associated with the ancient Virat kingdom of the Mahabharata. The goddess is worshipped as Ambika.",
+      "te": "రాజస్థాన్‌లో భరత్‌పూర్ సమీపంలో ఉంది, మహాభారత ప్రాచీన విరాట్ రాజ్యంతో సంబంధం కలిగి ఉంది."
+    },
+    "keywords": ["ambika", "virat", "shakti peetha", "rajasthan", "bharatpur"]
+  },
+  {
+    "id": "shaktipeetha_29_ratnavali",
+    "networkIndex": 29,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "West Bengal",
+    "city": "Khanakul, Hooghly",
+    "latitude": 22.7333,
+    "longitude": 87.8500,
+    "name": { "en": "Kumari (Ratnavali)", "te": "కుమారి (రత్నావళి)" },
+    "shaktiPeethaInfo": { "bodyPart": "Right shoulder", "shaktiName": "Kumari", "bhairavaName": "Shiva" },
+    "shortDescription": {
+      "en": "Shakti Peetha on the Ratnavali river where the right shoulder of Sati fell.",
+      "te": "రత్నావళి నది వద్ద సతీదేవి కుడి భుజం పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located at Khanakul in Hooghly district of West Bengal on the banks of the Ratnavali river. The goddess is worshipped as Kumari.",
+      "te": "పశ్చిమ బెంగాల్ హూగ్లీ జిల్లాలోని ఖానాకుల్‌లో రత్నావళి నది తీరంలో ఉంది."
+    },
+    "keywords": ["kumari", "ratnavali", "shakti peetha", "west bengal", "hooghly"]
+  },
+  {
+    "id": "shaktipeetha_30_mithila",
+    "networkIndex": 30,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Bihar",
+    "city": "Janakpur region / Mithila",
+    "latitude": 26.7271,
+    "longitude": 85.9407,
+    "name": { "en": "Uma (Mithila)", "te": "ఉమ (మిథిల)" },
+    "shaktiPeethaInfo": { "bodyPart": "Left shoulder", "shaktiName": "Uma", "bhairavaName": "Mahodar" },
+    "shortDescription": {
+      "en": "Shakti Peetha in the Mithila region where the left shoulder of Sati fell.",
+      "te": "మిథిల ప్రాంతంలో సతీదేవి ఎడమ భుజం పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located in the historic Mithila region near the India-Nepal border, the goddess is worshipped as Uma. The region is associated with Goddess Sita.",
+      "te": "భారత్-నేపాల్ సరిహద్దు సమీపంలో చారిత్రక మిథిల ప్రాంతంలో ఉన్న దేవి ఉమగా పూజించబడుతుంది."
+    },
+    "keywords": ["uma", "mithila", "shakti peetha", "bihar", "sita"]
+  },
+  {
+    "id": "shaktipeetha_31_nalhati",
+    "networkIndex": 31,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "West Bengal",
+    "city": "Nalhati, Birbhum",
+    "latitude": 24.3000,
+    "longitude": 87.8167,
+    "name": { "en": "Kalika (Nalateshwari)", "te": "కాళిక (నలాటేశ్వరి)" },
+    "shaktiPeethaInfo": { "bodyPart": "Throat tube (nali)", "shaktiName": "Kalika", "bhairavaName": "Yogesh" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Nalhati where the throat tube of Sati fell.",
+      "te": "నల్‌హటిలో సతీదేవి గొంతు నాళం పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located at Nalhati in Birbhum district of West Bengal. The name Nalhati derives from 'nala' (throat tube). The goddess is worshipped as Kalika.",
+      "te": "పశ్చిమ బెంగాల్ బీర్‌భూమ్ జిల్లాలోని నల్‌హటిలో ఉంది. నల్‌హటి పేరు 'నాల' (గొంతు నాళం) నుండి వచ్చింది."
+    },
+    "keywords": ["kalika", "nalhati", "nalateshwari", "shakti peetha", "west bengal"]
+  },
+  {
+    "id": "shaktipeetha_32_karnat",
+    "networkIndex": 32,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Karnataka",
+    "city": "Karnat (region)",
+    "latitude": 15.3173,
+    "longitude": 75.7139,
+    "name": { "en": "Jayadurga (Karnat)", "te": "జయదుర్గ (కర్ణాట్)" },
+    "shaktiPeethaInfo": { "bodyPart": "Both ears", "shaktiName": "Jayadurga", "bhairavaName": "Abhiru" },
+    "shortDescription": {
+      "en": "Shakti Peetha in the Karnat region where both ears of Sati fell.",
+      "te": "కర్ణాట్ ప్రాంతంలో సతీదేవి రెండు చెవులు పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located in the historic Karnat region (modern Karnataka), the goddess is worshipped as Jayadurga.",
+      "te": "చారిత్రక కర్ణాట్ ప్రాంతంలో (ఆధునిక కర్ణాటక) ఉన్న దేవి జయదుర్గగా పూజించబడుతుంది."
+    },
+    "keywords": ["jayadurga", "karnat", "shakti peetha", "karnataka"]
+  },
+  {
+    "id": "shaktipeetha_33_vakreshwar_kurukshetra",
+    "networkIndex": 33,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Haryana",
+    "city": "Kurukshetra",
+    "latitude": 29.9695,
+    "longitude": 76.8783,
+    "name": { "en": "Savitri (Kurukshetra)", "te": "సావిత్రి (కురుక్షేత్ర)" },
+    "shaktiPeethaInfo": { "bodyPart": "Ankle bone", "shaktiName": "Savitri", "bhairavaName": "Sthanu" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Kurukshetra where the ankle bone of Sati fell.",
+      "te": "కురుక్షేత్రలో సతీదేవి చీలమండ ఎముక పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located at the sacred land of Kurukshetra in Haryana, where the Mahabharata war was fought and the Bhagavad Gita was delivered. The goddess is worshipped as Savitri.",
+      "te": "హరియాణాలో పవిత్ర కురుక్షేత్ర భూమిలో ఉంది, ఇక్కడ మహాభారత యుద్ధం జరిగి భగవద్గీత బోధించబడింది."
+    },
+    "keywords": ["savitri", "kurukshetra", "shakti peetha", "haryana", "gita"]
+  },
+  {
+    "id": "shaktipeetha_34_manibandh",
+    "networkIndex": 34,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Rajasthan",
+    "city": "Pushkar, Ajmer",
+    "latitude": 26.4900,
+    "longitude": 74.5500,
+    "name": { "en": "Gayatri (Manibandh)", "te": "గాయత్రి (మణిబంధ్)" },
+    "shaktiPeethaInfo": { "bodyPart": "Two wrists / bracelets", "shaktiName": "Gayatri", "bhairavaName": "Sarvanand" },
+    "shortDescription": {
+      "en": "Shakti Peetha near Pushkar where the wrists of Sati fell.",
+      "te": "పుష్కర్ సమీపంలో సతీదేవి మణికట్లు పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located on the Gayatri hills near Pushkar in Ajmer, Rajasthan, home to the famous Brahma temple. The goddess is worshipped as Gayatri.",
+      "te": "రాజస్థాన్ అజ్మీర్‌లో పుష్కర్ సమీపంలో గాయత్రి కొండలపై ఉంది, ప్రసిద్ధ బ్రహ్మ దేవాలయ నివాసం."
+    },
+    "keywords": ["gayatri", "manibandh", "shakti peetha", "rajasthan", "pushkar"]
+  },
+  {
+    "id": "shaktipeetha_35_prayag",
+    "networkIndex": 35,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Uttar Pradesh",
+    "city": "Prayagraj (Allahabad)",
+    "latitude": 25.4358,
+    "longitude": 81.8463,
+    "name": { "en": "Lalita (Prayag)", "te": "లలిత (ప్రయాగ్)" },
+    "shaktiPeethaInfo": { "bodyPart": "Fingers / hand", "shaktiName": "Lalita", "bhairavaName": "Bhava" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Prayag where the fingers of Sati fell, near the Triveni Sangam.",
+      "te": "ప్రయాగ్‌లో సతీదేవి వేళ్లు పడిన శక్తి పీఠం, త్రివేణి సంగమం సమీపంలో."
+    },
+    "longDescription": {
+      "en": "Located at Prayagraj near the Triveni Sangam — confluence of the Ganga, Yamuna and Saraswati. The goddess is worshipped as Lalita. Site of the Kumbh Mela.",
+      "te": "త్రివేణి సంగమం — గంగా, యమునా, సరస్వతి సంగమం సమీపంలో ప్రయాగ్‌రాజ్‌లో ఉంది. కుంభమేళా స్థలం."
+    },
+    "keywords": ["lalita", "prayag", "shakti peetha", "uttar pradesh", "triveni sangam", "kumbh"]
+  },
+  {
+    "id": "shaktipeetha_36_jushkati_jashpur",
+    "networkIndex": 36,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "West Bengal",
+    "city": "Vibhash, Tamluk",
+    "latitude": 22.3000,
+    "longitude": 87.9167,
+    "name": { "en": "Kapalini (Vibhash)", "te": "కపాలిని (విభాష్)" },
+    "shaktiPeethaInfo": { "bodyPart": "Left ankle", "shaktiName": "Kapalini", "bhairavaName": "Sarvanand" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Vibhash where the left ankle of Sati fell.",
+      "te": "విభాష్‌లో సతీదేవి ఎడమ చీలమండ పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located at Vibhash near Tamluk in Purba Medinipur district of West Bengal. The goddess is worshipped as Kapalini (Bhimarupa).",
+      "te": "పశ్చిమ బెంగాల్ పూర్బ మేదినీపూర్ జిల్లాలో తమ్లుక్ సమీపంలో విభాష్‌లో ఉంది."
+    },
+    "keywords": ["kapalini", "vibhash", "shakti peetha", "west bengal", "tamluk"]
+  },
+  {
+    "id": "shaktipeetha_37_kanchi",
+    "networkIndex": 37,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "city": "Kanchipuram",
+    "latitude": 12.8185,
+    "longitude": 79.6947,
+    "name": { "en": "Kamakshi (Kanchi)", "te": "కామాక్షి (కంచి)" },
+    "shaktiPeethaInfo": { "bodyPart": "Skeleton / navel", "shaktiName": "Devagarbha (Kamakshi)", "bhairavaName": "Ruru" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Kanchipuram, the celebrated abode of Goddess Kamakshi.",
+      "te": "కంచిపురంలో శక్తి పీఠం, కామాక్షి దేవి ప్రసిద్ధ నివాసం."
+    },
+    "longDescription": {
+      "en": "The Kamakshi Amman temple in Kanchipuram is one of the most important goddess temples in South India, associated with Adi Shankaracharya who established the Sri Chakra here.",
+      "te": "కంచిపురంలోని కామాక్షి అమ్మన్ దేవాలయం దక్షిణ భారతదేశంలో అత్యంత ముఖ్యమైన దేవి దేవాలయాలలో ఒకటి."
+    },
+    "keywords": ["kamakshi", "kanchi", "shakti peetha", "tamil nadu", "kanchipuram"]
+  },
+  {
+    "id": "shaktipeetha_38_kalmadhav",
+    "networkIndex": 38,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "city": "Amarkantak region",
+    "latitude": 22.6747,
+    "longitude": 81.7550,
+    "name": { "en": "Kali (Kalmadhav)", "te": "కాళి (కాల్‌మాధవ్)" },
+    "shaktiPeethaInfo": { "bodyPart": "Left buttock", "shaktiName": "Kali", "bhairavaName": "Asitanga" },
+    "shortDescription": {
+      "en": "Shakti Peetha near Amarkantak where the left buttock of Sati fell.",
+      "te": "అమర్‌కంటక్ సమీపంలో సతీదేవి ఎడమ పిరుదు పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located in the Amarkantak region of Madhya Pradesh, the source of the Narmada river, on the banks of the Shon river. The goddess is worshipped as Kali.",
+      "te": "మధ్యప్రదేశ్ అమర్‌కంటక్ ప్రాంతంలో ఉంది, నర్మదా నది ఉద్గమ స్థానం."
+    },
+    "keywords": ["kali", "kalmadhav", "shakti peetha", "madhya pradesh", "amarkantak"]
+  },
+  {
+    "id": "shaktipeetha_39_shondesh",
+    "networkIndex": 39,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "city": "Amarkantak (Shon)",
+    "latitude": 22.6750,
+    "longitude": 81.7600,
+    "name": { "en": "Narmada (Shondesh)", "te": "నర్మద (శోణ్‌దేశ్)" },
+    "shaktiPeethaInfo": { "bodyPart": "Right buttock", "shaktiName": "Narmada", "bhairavaName": "Bhadrasen" },
+    "shortDescription": {
+      "en": "Shakti Peetha at the source of the Shon river where the right buttock of Sati fell.",
+      "te": "శోణ్ నది ఉద్గమంలో సతీదేవి కుడి పిరుదు పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located at the source of the Shon (Sone) river in the Amarkantak region of Madhya Pradesh. The goddess is worshipped as Narmada.",
+      "te": "మధ్యప్రదేశ్ అమర్‌కంటక్ ప్రాంతంలో శోణ్ నది ఉద్గమంలో ఉంది."
+    },
+    "keywords": ["narmada", "shondesh", "shakti peetha", "madhya pradesh", "amarkantak"]
+  },
+  {
+    "id": "shaktipeetha_40_ramgiri",
+    "networkIndex": 40,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Uttar Pradesh",
+    "city": "Chitrakoot (Ramgiri)",
+    "latitude": 25.2000,
+    "longitude": 80.8667,
+    "name": { "en": "Shivani (Ramgiri)", "te": "శివాని (రామగిరి)" },
+    "shaktiPeethaInfo": { "bodyPart": "Right breast", "shaktiName": "Shivani", "bhairavaName": "Chanda" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Ramgiri (Chitrakoot) where the right breast of Sati fell.",
+      "te": "రామగిరి (చిత్రకూట్)లో సతీదేవి కుడి స్తనం పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located at Chitrakoot (Ramgiri), the sacred place where Lord Rama spent part of his exile. The goddess is worshipped as Shivani.",
+      "te": "చిత్రకూట్ (రామగిరి)లో ఉంది, శ్రీరాముడు వనవాసంలో కొంత కాలం గడిపిన పవిత్ర స్థలం."
+    },
+    "keywords": ["shivani", "ramgiri", "shakti peetha", "chitrakoot", "rama"]
+  },
+  {
+    "id": "shaktipeetha_41_vrindavan",
+    "networkIndex": 41,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Uttar Pradesh",
+    "city": "Vrindavan",
+    "latitude": 27.5650,
+    "longitude": 77.6593,
+    "name": { "en": "Uma (Katyayani)", "te": "ఉమ (కాత్యాయని)" },
+    "shaktiPeethaInfo": { "bodyPart": "Ringlets of hair / hair", "shaktiName": "Uma (Katyayani)", "bhairavaName": "Bhutesh" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Vrindavan where the ringlets of Sati's hair fell.",
+      "te": "బృందావనంలో సతీదేవి కేశాలు పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located at Vrindavan, the land of Lord Krishna's childhood pastimes. The goddess is worshipped as Uma or Katyayani, whom the gopis worshipped to attain Krishna.",
+      "te": "బృందావనంలో ఉంది, శ్రీకృష్ణుని బాల్య లీలల భూమి."
+    },
+    "keywords": ["uma", "katyayani", "vrindavan", "shakti peetha", "krishna"]
+  },
+  {
+    "id": "shaktipeetha_42_shuchi",
+    "networkIndex": 42,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "city": "Suchindram, Kanyakumari",
+    "latitude": 8.1500,
+    "longitude": 77.4667,
+    "name": { "en": "Narayani (Shuchi)", "te": "నారాయణి (శుచి)" },
+    "shaktiPeethaInfo": { "bodyPart": "Upper teeth", "shaktiName": "Narayani", "bhairavaName": "Sanhar" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Suchindram where the upper teeth of Sati fell.",
+      "te": "శుచీంద్రంలో సతీదేవి పై దంతాలు పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located at Suchindram near Kanyakumari in Tamil Nadu, famous for the Thanumalayan temple. The goddess is worshipped as Narayani.",
+      "te": "తమిళనాడులో కన్యాకుమారి సమీపంలో శుచీంద్రంలో ఉంది, తాణుమలయన్ దేవాలయానికి ప్రసిద్ధి."
+    },
+    "keywords": ["narayani", "shuchi", "suchindram", "shakti peetha", "tamil nadu"]
+  },
+  {
+    "id": "shaktipeetha_43_panchsagar",
+    "networkIndex": 43,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Uttar Pradesh",
+    "city": "Panchsagar (region)",
+    "latitude": 25.7500,
+    "longitude": 82.6833,
+    "name": { "en": "Varahi (Panchsagar)", "te": "వారాహి (పంచసాగర్)" },
+    "shaktiPeethaInfo": { "bodyPart": "Lower teeth", "shaktiName": "Varahi", "bhairavaName": "Maharudra" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Panchsagar where the lower teeth of Sati fell.",
+      "te": "పంచసాగర్‌లో సతీదేవి కింది దంతాలు పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located in the Panchsagar region (exact location debated, near Varanasi). The goddess is worshipped as Varahi.",
+      "te": "పంచసాగర్ ప్రాంతంలో ఉంది (ఖచ్చిత స్థానం చర్చనీయం, వారణాసి సమీపం)."
+    },
+    "keywords": ["varahi", "panchsagar", "shakti peetha", "uttar pradesh"]
+  },
+  {
+    "id": "shaktipeetha_44_kartoyatat",
+    "networkIndex": 44,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "Bangladesh",
+    "state": "Bogra",
+    "city": "Bhabanipur, Bogra",
+    "latitude": 24.8500,
+    "longitude": 89.3667,
+    "name": { "en": "Aparna (Bhabanipur)", "te": "అపర్ణ (భబానీపూర్)" },
+    "shaktiPeethaInfo": { "bodyPart": "Left anklet", "shaktiName": "Aparna", "bhairavaName": "Vaman" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Bhabanipur in Bogra where the left anklet of Sati fell.",
+      "te": "బోగ్రా భబానీపూర్‌లో సతీదేవి ఎడమ అందె పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located at Bhabanipur in Bogra district of Bangladesh, a major Shakti Peetha. The goddess is worshipped as Aparna.",
+      "te": "బంగ్లాదేశ్ బోగ్రా జిల్లాలోని భబానీపూర్‌లో ఉన్న ప్రధాన శక్తి పీఠం."
+    },
+    "keywords": ["aparna", "bhabanipur", "shakti peetha", "bangladesh", "bogra"]
+  },
+  {
+    "id": "shaktipeetha_45_sriparvat",
+    "networkIndex": 45,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Ladakh",
+    "city": "Ladakh region",
+    "latitude": 34.1526,
+    "longitude": 77.5770,
+    "name": { "en": "Sundari (Sriparvat)", "te": "సుందరి (శ్రీపర్వత్)" },
+    "shaktiPeethaInfo": { "bodyPart": "Right anklet", "shaktiName": "Sundari", "bhairavaName": "Sundaranand" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Sriparvat where the right anklet of Sati fell.",
+      "te": "శ్రీపర్వత్‌లో సతీదేవి కుడి అందె పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located at Sriparvat (variously identified in the Ladakh/Himalayan region). The goddess is worshipped as Sundari.",
+      "te": "శ్రీపర్వత్‌లో ఉంది (లడఖ్/హిమాలయ ప్రాంతంలో వివిధంగా గుర్తించబడింది)."
+    },
+    "keywords": ["sundari", "sriparvat", "shakti peetha", "ladakh"]
+  },
+  {
+    "id": "shaktipeetha_46_vibhash_punjab",
+    "networkIndex": 46,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "West Bengal",
+    "city": "Kiriteshwari, Murshidabad",
+    "latitude": 24.2167,
+    "longitude": 88.1833,
+    "name": { "en": "Vimala (Kiriteshwari)", "te": "విమల (కిరీటేశ్వరి)" },
+    "shaktiPeethaInfo": { "bodyPart": "Crown (kirit)", "shaktiName": "Vimala", "bhairavaName": "Sanwart" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Kiriteshwari where the crown of Sati fell.",
+      "te": "కిరీటేశ్వరిలో సతీదేవి కిరీటం పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located at Kiriteshwari in Murshidabad district of West Bengal, on the banks of the Ganga. The goddess is worshipped as Vimala (Mukuteshwari).",
+      "te": "పశ్చిమ బెంగాల్ ముర్షిదాబాద్ జిల్లాలో కిరీటేశ్వరిలో గంగా తీరంలో ఉంది."
+    },
+    "keywords": ["vimala", "kiriteshwari", "shakti peetha", "west bengal", "murshidabad"]
+  },
+  {
+    "id": "shaktipeetha_47_kalighat",
+    "networkIndex": 47,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "West Bengal",
+    "city": "Kolkata",
+    "latitude": 22.5200,
+    "longitude": 88.3426,
+    "name": { "en": "Kalika (Kalighat)", "te": "కాళిక (కాళీఘాట్)" },
+    "shaktiPeethaInfo": { "bodyPart": "Right toes", "shaktiName": "Kalika", "bhairavaName": "Nakuleshwar" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Kalighat in Kolkata where the toes of Sati's right foot fell.",
+      "te": "కోల్‌కతా కాళీఘాట్‌లో సతీదేవి కుడి పాదపు వేళ్లు పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "The Kalighat Kali temple in Kolkata is one of the most famous Shakti Peethas, dedicated to Goddess Kali. The city of Kolkata derives its name from Kalighat.",
+      "te": "కోల్‌కతాలోని కాళీఘాట్ కాళి దేవాలయం అత్యంత ప్రసిద్ధ శక్తి పీఠాలలో ఒకటి. కోల్‌కతా పేరు కాళీఘాట్ నుండి వచ్చింది."
+    },
+    "keywords": ["kalika", "kalighat", "shakti peetha", "kolkata", "kali"]
+  },
+  {
+    "id": "shaktipeetha_48_manas_kashmir",
+    "networkIndex": 48,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Jammu and Kashmir",
+    "city": "Srinagar (Manas)",
+    "latitude": 34.0837,
+    "longitude": 74.7973,
+    "name": { "en": "Mahamaya (Kashmir Manas)", "te": "మహామాయ (కాశ్మీర్ మానస్)" },
+    "shaktiPeethaInfo": { "bodyPart": "Right palm", "shaktiName": "Mahamaya", "bhairavaName": "Trisandhyeshwar" },
+    "shortDescription": {
+      "en": "Shakti Peetha in the Kashmir Manas region where the right palm of Sati fell.",
+      "te": "కాశ్మీర్ మానస్ ప్రాంతంలో సతీదేవి కుడి అరచేయి పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Associated with the Manas region of Kashmir, the goddess is worshipped as Mahamaya. Some traditions identify it with the Hari Parbat / Sharika shrine in Srinagar.",
+      "te": "కాశ్మీర్ మానస్ ప్రాంతంతో సంబంధం కలిగి, దేవి మహామాయగా పూజించబడుతుంది."
+    },
+    "keywords": ["mahamaya", "manas", "kashmir", "shakti peetha", "srinagar"]
+  },
+  {
+    "id": "shaktipeetha_49_yashor",
+    "networkIndex": 49,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "Bangladesh",
+    "state": "Jessore",
+    "city": "Iswaripur, Jessore",
+    "latitude": 22.5167,
+    "longitude": 89.1833,
+    "name": { "en": "Yashoreshwari", "te": "యశోరేశ్వరి" },
+    "shaktiPeethaInfo": { "bodyPart": "Palms and soles", "shaktiName": "Yashoreshwari", "bhairavaName": "Chanda" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Jessore where the palms and soles of Sati fell.",
+      "te": "జెస్సోర్‌లో సతీదేవి అరచేతులు మరియు అరికాళ్లు పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "The Yashoreshwari Kali temple at Iswaripur in Jessore (Satkhira) district of Bangladesh is an ancient and revered Shakti Peetha.",
+      "te": "బంగ్లాదేశ్ జెస్సోర్ (సత్‌ఖిరా) జిల్లాలో ఈశ్వరీపూర్‌లోని యశోరేశ్వరి కాళి దేవాలయం ప్రాచీన శక్తి పీఠం."
+    },
+    "keywords": ["yashoreshwari", "shakti peetha", "bangladesh", "jessore"]
+  },
+  {
+    "id": "shaktipeetha_50_attahas_birbhum",
+    "networkIndex": 50,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "West Bengal",
+    "city": "Nandipur, Birbhum",
+    "latitude": 23.9500,
+    "longitude": 87.7500,
+    "name": { "en": "Nandini (Nandikeshwari)", "te": "నందిని (నందికేశ్వరి)" },
+    "shaktiPeethaInfo": { "bodyPart": "Necklace", "shaktiName": "Nandini", "bhairavaName": "Nandikeshwar" },
+    "shortDescription": {
+      "en": "Shakti Peetha at Nandipur where the necklace of Sati fell.",
+      "te": "నందిపూర్‌లో సతీదేవి హారం పడిన శక్తి పీఠం."
+    },
+    "longDescription": {
+      "en": "Located at Nandipur in Birbhum district of West Bengal. The goddess is worshipped as Nandini, with Nandikeshwar as the Bhairava.",
+      "te": "పశ్చిమ బెంగాల్ బీర్‌భూమ్ జిల్లాలోని నందిపూర్‌లో ఉంది."
+    },
+    "keywords": ["nandini", "nandikeshwari", "shakti peetha", "west bengal", "birbhum"]
+  },
+  {
+    "id": "shaktipeetha_51_birat_ranchi",
+    "networkIndex": 51,
+    "network": "shakti_peetha",
+    "deity": "Devi",
+    "deityCategory": "devi",
+    "country": "India",
+    "state": "Jharkhand",
+    "city": "Ranchi (Rajrappa)",
+    "latitude": 23.6333,
+    "longitude": 85.7167,
+    "name": { "en": "Chinnamasta (Rajrappa)", "te": "ఛిన్నమస్త (రజ్‌రప్ప)" },
+    "shaktiPeethaInfo": { "bodyPart": "Eyes (associated)", "shaktiName": "Chinnamasta", "bhairavaName": "Rudra" },
+    "shortDescription": {
+      "en": "Revered Shakti shrine at Rajrappa near Ranchi, dedicated to Goddess Chinnamasta.",
+      "te": "రాంచీ సమీపంలో రజ్‌రప్పలో పూజనీయ శక్తి స్థలం, ఛిన్నమస్త దేవికి అంకితం."
+    },
+    "longDescription": {
+      "en": "The Chinnamasta temple at Rajrappa in Jharkhand, at the confluence of the Damodar and Bhairavi rivers, is one of the most revered Shakti shrines associated with the Mahavidya Chinnamasta.",
+      "te": "జార్ఖండ్‌లో రజ్‌రప్పలో ఛిన్నమస్త దేవాలయం దామోదర్ మరియు భైరవి నదుల సంగమంలో ఉంది."
+    },
+    "keywords": ["chinnamasta", "rajrappa", "shakti peetha", "jharkhand", "ranchi", "mahavidya"]
+  }
+]

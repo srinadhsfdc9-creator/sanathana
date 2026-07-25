@@ -1,0 +1,82 @@
+[
+  {
+    "id": "scripture_01_bhagavad_gita",
+    "category": "smriti",
+    "title": { "en": "Bhagavad Gita", "te": "భగవద్గీత" },
+    "shortDescription": {
+      "en": "The 700-verse dialogue between Lord Krishna and Arjuna on the battlefield of Kurukshetra.",
+      "te": "కురుక్షేత్ర యుద్ధభూమిలో శ్రీకృష్ణుడు మరియు అర్జునుడి మధ్య 700 శ్లోకాల సంభాషణ."
+    },
+    "longDescription": {
+      "en": "The Bhagavad Gita is part of the Mahabharata and contains the spiritual teachings of Lord Krishna to Arjuna. It covers karma yoga, bhakti yoga, jnana yoga, and the nature of the self and God across 18 chapters.",
+      "te": "భగవద్గీత మహాభారతంలో భాగం మరియు శ్రీకృష్ణుడు అర్జునునికి ఇచ్చిన ఆధ్యాత్మిక బోధనలను కలిగి ఉంది. ఇది 18 అధ్యాయాలలో కర్మయోగం, భక్తియోగం, జ్ఞానయోగాన్ని కవర్ చేస్తుంది."
+    },
+    "chapterCount": 18,
+    "verseCount": 700,
+    "keywords": ["bhagavad gita", "krishna", "arjuna", "mahabharata", "yoga"]
+  },
+  {
+    "id": "scripture_02_ramayana",
+    "category": "itihasa",
+    "title": { "en": "Ramayana", "te": "రామాయణం" },
+    "shortDescription": {
+      "en": "The epic of Lord Rama, composed by sage Valmiki.",
+      "te": "వాల్మీకి మహర్షి రచించిన శ్రీరాముని మహాకావ్యం."
+    },
+    "longDescription": {
+      "en": "The Ramayana narrates the life of Lord Rama, his exile, the abduction of Sita by Ravana, and the war to rescue her. It teaches dharma, devotion, and ideal conduct across seven kandas.",
+      "te": "రామాయణం శ్రీరాముని జీవితం, వనవాసం, రావణుడిచే సీత అపహరణ మరియు ఆమెను రక్షించే యుద్ధాన్ని వర్ణిస్తుంది. ఇది ఏడు కాండలలో ధర్మం మరియు భక్తిని బోధిస్తుంది."
+    },
+    "chapterCount": 7,
+    "verseCount": 24000,
+    "keywords": ["ramayana", "rama", "valmiki", "sita", "itihasa"]
+  },
+  {
+    "id": "scripture_03_mahabharata",
+    "category": "itihasa",
+    "title": { "en": "Mahabharata", "te": "మహాభారతం" },
+    "shortDescription": {
+      "en": "The great epic of the Kuru dynasty and the Kurukshetra war, composed by Veda Vyasa.",
+      "te": "వేద వ్యాసుడు రచించిన కురు వంశం మరియు కురుక్షేత్ర యుద్ధం యొక్క మహా ఇతిహాసం."
+    },
+    "longDescription": {
+      "en": "The Mahabharata is the longest epic poem in the world. It narrates the conflict between the Pandavas and Kauravas, culminating in the Kurukshetra war. It contains the Bhagavad Gita and countless moral and philosophical teachings.",
+      "te": "మహాభారతం ప్రపంచంలోని అతి పొడవైన ఇతిహాస కావ్యం. ఇది పాండవులు మరియు కౌరవుల మధ్య సంఘర్షణను వర్ణిస్తుంది. ఇందులో భగవద్గీత మరియు అనేక నైతిక బోధనలు ఉన్నాయి."
+    },
+    "chapterCount": 18,
+    "verseCount": 100000,
+    "keywords": ["mahabharata", "vyasa", "pandavas", "kauravas", "itihasa"]
+  },
+  {
+    "id": "scripture_04_upanishads",
+    "category": "shruti",
+    "title": { "en": "Upanishads", "te": "ఉపనిషత్తులు" },
+    "shortDescription": {
+      "en": "Philosophical texts forming the foundation of Vedanta and Hindu spirituality.",
+      "te": "వేదాంతం మరియు హిందూ ఆధ్యాత్మికతకు పునాది వేసే తాత్విక గ్రంథాలు."
+    },
+    "longDescription": {
+      "en": "The Upanishads are the concluding portion of the Vedas, dealing with the nature of Brahman (ultimate reality) and Atman (the self). There are 108 Upanishads, of which 10-13 are considered principal.",
+      "te": "ఉపనిషత్తులు వేదాల ముగింపు భాగం, ఇవి బ్రహ్మం మరియు ఆత్మ స్వభావాన్ని వివరిస్తాయి. 108 ఉపనిషత్తులు ఉన్నాయి, వాటిలో 10-13 ప్రధానమైనవి."
+    },
+    "chapterCount": 108,
+    "verseCount": 0,
+    "keywords": ["upanishads", "vedanta", "brahman", "atman", "shruti"]
+  },
+  {
+    "id": "scripture_05_vedas",
+    "category": "shruti",
+    "title": { "en": "The Four Vedas", "te": "నాలుగు వేదాలు" },
+    "shortDescription": {
+      "en": "The oldest sacred texts of Hinduism — Rig, Yajur, Sama, and Atharva Veda.",
+      "te": "హిందూమతం యొక్క అత్యంత పురాతన పవిత్ర గ్రంథాలు — ఋగ్, యజుర్, సామ మరియు అథర్వ వేదాలు."
+    },
+    "longDescription": {
+      "en": "The Vedas are the foundational scriptures of Hinduism, considered apaurusheya (not of human origin). The Rig Veda contains hymns, Yajur Veda has ritual formulas, Sama Veda has melodies, and Atharva Veda has spells and everyday wisdom.",
+      "te": "వేదాలు హిందూమతం యొక్క మూల గ్రంథాలు, అపౌరుషేయంగా పరిగణించబడతాయి. ఋగ్వేదంలో స్తోత్రాలు, యజుర్వేదంలో కర్మకాండ సూత్రాలు, సామవేదంలో రాగాలు, అథర్వవేదంలో జ్ఞానం ఉన్నాయి."
+    },
+    "chapterCount": 4,
+    "verseCount": 20000,
+    "keywords": ["vedas", "rig veda", "yajur veda", "sama veda", "atharva veda", "shruti"]
+  }
+]

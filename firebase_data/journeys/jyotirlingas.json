@@ -1,0 +1,722 @@
+[
+  {
+    "id": "jyotirlinga_01_somnath",
+    "networkIndex": 1,
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "network": "jyotirlinga",
+    "state": "Gujarat",
+    "city": "Prabhas Patan, Veraval",
+    "latitude": 20.8880,
+    "longitude": 70.4014,
+    "name": {
+      "en": "Somnath",
+      "te": "సోమనాథ్"
+    },
+    "shortDescription": {
+      "en": "The first and foremost Jyotirlinga, located on the western coast of Gujarat.",
+      "te": "గుజరాత్ పశ్చిమ తీరంలో ఉన్న మొదటి మరియు అత్యంత ముఖ్యమైన జ్యోతిర్లింగం."
+    },
+    "longDescription": {
+      "en": "Somnath is the first among the twelve Jyotirlinga shrines of Lord Shiva. Located in Prabhas Patan near Veraval in Saurashtra, Gujarat, it stands majestically on the shores of the Arabian Sea. The temple has been destroyed and rebuilt several times throughout history, standing as a symbol of India's resilience and spiritual strength. The current structure was built in the Chalukya style of architecture and was reconstructed in 1951 under the guidance of Sardar Vallabhbhai Patel.",
+      "te": "సోమనాథ్ శివుని పన్నెండు జ్యోతిర్లింగ పుణ్యక్షేత్రాలలో మొదటిది. గుజరాత్‌లోని సౌరాష్ట్రలో వేరావల్ సమీపంలో ప్రభాస్ పాటన్‌లో ఉన్న ఈ దేవాలయం అరేబియా సముద్రం తీరంలో ఉంది. ఈ దేవాలయం చరిత్రలో అనేకసార్లు నాశనం చేయబడి పునర్నిర్మించబడింది. ప్రస్తుత నిర్మాణం చాళుక్య శైలి వాస్తుకళలో నిర్మించబడింది."
+    },
+    "history": {
+      "en": "The temple is mentioned in the Rig Veda and Shiva Purana. According to legend, the moon god Soma built the original temple of gold, Ravana rebuilt it in silver, Lord Krishna rebuilt it in wood, and King Bhimdev of Anhilwara rebuilt it in stone. The temple was plundered by Mahmud of Ghazni in 1024 AD. It was rebuilt multiple times and the current structure was inaugurated on December 1, 1995.",
+      "te": "ఈ దేవాలయం ఋగ్వేదం మరియు శివ పురాణంలో పేర్కొనబడింది. పురాణాల ప్రకారం, చంద్రుడు సోముడు మొదటి దేవాలయాన్ని బంగారంతో నిర్మించాడు, రావణుడు వెండితో, కృష్ణుడు చెక్కతో, అనహిల్వాడా రాజు భీమదేవ్ రాతితో పునర్నిర్మించాడు. 1024 లో మహమూద్ గజనీ దేవాలయాన్ని దోచుకున్నాడు."
+    },
+    "spiritualSignificance": {
+      "en": "Somnath holds the pride of place as the first Jyotirlinga. It is believed that worshipping here destroys all sins and grants moksha. The temple is also associated with Lord Krishna, who spent his last days near this place at Bhalka Teertha. The Triveni Sangam — confluence of Hiran, Kapila, and Saraswati rivers — is located here.",
+      "te": "సోమనాథ్ మొదటి జ్యోతిర్లింగంగా గర్వకారణంగా ఉంది. ఇక్కడ పూజ చేయడం వల్ల అన్ని పాపాలు నశించి మోక్షం లభిస్తుందని నమ్ముతారు. ఈ దేవాలయం శ్రీకృష్ణుడితో కూడా ముడిపడి ఉంది. హిరణ్, కపిల మరియు సరస్వతి నదుల త్రివేణి సంగమం ఇక్కడ ఉంది."
+    },
+    "timings": {
+      "morning": { "open": "06:00", "close": "12:00" },
+      "evening": { "open": "17:00", "close": "21:00" },
+      "aarti": ["07:00", "12:00", "19:00"],
+      "specialDays": "Open all night on Shivaratri"
+    },
+    "bestTimeToVisit": {
+      "en": "October to March. Avoid monsoon (June-September) as the sea is rough.",
+      "te": "అక్టోబర్ నుండి మార్చి వరకు. రుతుపవనాలు (జూన్-సెప్టెంబర్) నివారించండి."
+    },
+    "howToReach": {
+      "byRoad": "Well connected to Ahmedabad (400 km) via NH 27. Regular buses from Ahmedabad, Surat, Rajkot.",
+      "byTrain": "Veraval railway station is 7 km away. Somnath Express runs from Ahmedabad.",
+      "byAir": "Diu Airport (63 km) and Rajkot Airport (190 km) are the nearest airports.",
+      "nearestRailway": "Veraval (7 km)",
+      "nearestAirport": "Diu Airport (63 km)"
+    },
+    "dressCode": "Traditional Indian attire preferred. No shorts or sleeveless clothing.",
+    "entryFee": "Free",
+    "photoAllowed": false,
+    "prasad": "Panchamrit, Belpatra, Dhatura",
+    "keywords": ["somnath", "jyotirlinga", "shiva", "gujarat", "veraval", "saurashtra", "first jyotirlinga"],
+    "heroImagePrompt": "Majestic Somnath temple at sunset on the Arabian Sea coast, saffron sky, white marble temple with intricate carvings, ocean waves in background",
+    "galleryImagePrompts": [
+      "Somnath temple main entrance with devotees",
+      "Somnath temple aerial view from the sea",
+      "Somnath aarti ceremony at night with lamps",
+      "Triveni Sangam at Somnath with pilgrims bathing"
+    ]
+  },
+  {
+    "id": "jyotirlinga_02_mallikarjuna",
+    "networkIndex": 2,
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "network": "jyotirlinga",
+    "state": "Andhra Pradesh",
+    "city": "Srisailam",
+    "latitude": 16.0729,
+    "longitude": 78.8671,
+    "name": {
+      "en": "Mallikarjuna",
+      "te": "మల్లికార్జున స్వామి"
+    },
+    "shortDescription": {
+      "en": "The second Jyotirlinga located on the Srisailam hill on the banks of Krishna River in Andhra Pradesh.",
+      "te": "ఆంధ్రప్రదేశ్‌లో కృష్ణా నదీ తీరంలో శ్రీశైలం కొండపై ఉన్న రెండవ జ్యోతిర్లింగం."
+    },
+    "longDescription": {
+      "en": "Mallikarjuna Swamy temple at Srisailam is the second Jyotirlinga and is unique as it is also one of the 18 Shakti Peethas. Located atop the Nallamala Hills on the banks of River Krishna in Andhra Pradesh, this temple enshrines both Lord Shiva as Mallikarjuna and Goddess Parvati as Bhramaramba. The temple is mentioned in the Mahabharata and various Puranas. It is one of the pancha bhramaramba mallikarjuna kshetrams.",
+      "te": "శ్రీశైలంలోని మల్లికార్జున స్వామి దేవాలయం రెండవ జ్యోతిర్లింగం మరియు 18 శక్తి పీఠాలలో ఒకటి కూడా. ఆంధ్రప్రదేశ్‌లో కృష్ణా నదీ తీరంలో నల్లమల కొండలపై ఉన్న ఈ దేవాలయంలో శివుడు మల్లికార్జునుడిగా మరియు పార్వతి భ్రమరాంబగా పూజించబడతారు."
+    },
+    "history": {
+      "en": "The temple is mentioned in the Mahabharata as Shrisailam. The Skanda Purana has a dedicated chapter called Mallikarjuna Kanda describing the temple. The Pallava, Chalukya, Vijayanagara, and Reddy dynasties contributed to its construction and expansion. The temple received patronage from Krishnadevaraya of the Vijayanagara Empire.",
+      "te": "ఈ దేవాలయం మహాభారతంలో శ్రీశైలంగా పేర్కొనబడింది. స్కంద పురాణంలో మల్లికార్జున ఖండం అనే అధ్యాయం ఈ దేవాలయాన్ని వర్ణిస్తుంది. పల్లవ, చాళుక్య, విజయనగర మరియు రెడ్డి రాజవంశాలు దీని నిర్మాణంలో సహకరించాయి."
+    },
+    "spiritualSignificance": {
+      "en": "This temple is unique as it is both a Jyotirlinga and a Shakti Peetha. It is believed that a visit here is equivalent to visiting all Jyotirlingas. The Srisailam dam and the dense Nallamala forest add to the sacred atmosphere. Pilgrims perform Sivaratri celebrations here with great devotion.",
+      "te": "ఈ దేవాలయం జ్యోతిర్లింగం మరియు శక్తి పీఠం రెండూ కావడం ప్రత్యేకత. ఇక్కడికి వచ్చినంత మాత్రాన అన్ని జ్యోతిర్లింగాలను సందర్శించిన ఫలం లభిస్తుందని నమ్ముతారు."
+    },
+    "timings": {
+      "morning": { "open": "04:30", "close": "13:00" },
+      "evening": { "open": "14:30", "close": "22:00" },
+      "aarti": ["05:00", "12:00", "18:00", "20:30"],
+      "specialDays": "Extended hours on Shivaratri and Brahmotsavam"
+    },
+    "bestTimeToVisit": {
+      "en": "October to March. Avoid July-August when the dam is full and roads may be flooded.",
+      "te": "అక్టోబర్ నుండి మార్చి వరకు. జూలై-ఆగస్టులో డ్యాం నిండినప్పుడు రోడ్లు మూసుకుపోవచ్చు."
+    },
+    "howToReach": {
+      "byRoad": "Connected to Hyderabad (230 km) and Vijayawada (210 km) by road.",
+      "byTrain": "Markapur Road railway station (85 km) is the nearest.",
+      "byAir": "Rajiv Gandhi International Airport Hyderabad (230 km).",
+      "nearestRailway": "Markapur Road (85 km)",
+      "nearestAirport": "Hyderabad Airport (230 km)"
+    },
+    "dressCode": "Traditional attire. Dhoti for men, saree or salwar for women.",
+    "entryFee": "Free. Special darshan tickets available.",
+    "photoAllowed": false,
+    "prasad": "Laddu, Vada, Panchamrit",
+    "keywords": ["mallikarjuna", "srisailam", "jyotirlinga", "shakti peetha", "andhra pradesh", "bhramaramba"],
+    "heroImagePrompt": "Mallikarjuna temple at Srisailam surrounded by dense Nallamala forest, Krishna river visible below, dramatic hilltop setting at golden hour",
+    "galleryImagePrompts": [
+      "Mallikarjuna temple main gopuram with intricate carvings",
+      "Aerial view of Srisailam temple on hilltop with Krishna river",
+      "Bhramaramba shrine inside the temple complex",
+      "Pilgrims at Patala Ganga on Krishna river at Srisailam"
+    ]
+  },
+  {
+    "id": "jyotirlinga_03_mahakaleshwar",
+    "networkIndex": 3,
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "network": "jyotirlinga",
+    "state": "Madhya Pradesh",
+    "city": "Ujjain",
+    "latitude": 23.1828,
+    "longitude": 75.7682,
+    "name": {
+      "en": "Mahakaleshwar",
+      "te": "మహాకాలేశ్వర్"
+    },
+    "shortDescription": {
+      "en": "The third Jyotirlinga located in the ancient city of Ujjain, Madhya Pradesh, on the banks of River Shipra.",
+      "te": "మధ్యప్రదేశ్‌లోని పురాతన నగరం ఉజ్జయిని లో శిప్రా నదీ తీరంలో ఉన్న మూడవ జ్యోతిర్లింగం."
+    },
+    "longDescription": {
+      "en": "Mahakaleshwar temple in Ujjain is one of the most famous Hindu temples dedicated to Lord Shiva. It is one of the twelve Jyotirlingas and is unique as it is a Dakshinamurti — the only Jyotirlinga facing south. The idol is believed to be Swayambhu (self-manifested). The temple is famous for its Bhasma Aarti performed at dawn using sacred ash. Ujjain is one of the seven sacred cities of Hinduism and hosts the Kumbh Mela every 12 years.",
+      "te": "ఉజ్జయినిలోని మహాకాలేశ్వర దేవాలయం శివుడికి అంకితమైన అత్యంత ప్రసిద్ధ హిందూ దేవాలయాలలో ఒకటి. ఇది దక్షిణముఖంగా ఉండే ఏకైక జ్యోతిర్లింగం. ఈ దేవాలయం తెల్లవారుజామున జరిగే భస్మ ఆరతికి ప్రసిద్ధి."
+    },
+    "history": {
+      "en": "The temple has ancient origins and is mentioned in the Puranas. The current structure was built by Maratha ruler Ranoji Shinde in the 18th century. Ujjain served as the prime meridian of Hindu astronomy. The temple was destroyed by the Delhi Sultanate ruler Iltutmish in 1234 CE and rebuilt multiple times.",
+      "te": "దేవాలయం పురాతన కాలం నుండి ఉంది మరియు పురాణాలలో పేర్కొనబడింది. ప్రస్తుత నిర్మాణం 18వ శతాబ్దంలో మరాఠా పాలకుడు రానోజీ షిండే నిర్మించారు."
+    },
+    "spiritualSignificance": {
+      "en": "Mahakaleshwar is considered the lord of time and death. Worshipping here is believed to grant freedom from the cycle of birth and death. The Bhasma Aarti performed with sacred ash from cremation grounds is a unique ritual found only here. The Jyotirlinga here is Swayambhu and faces south symbolizing victory over death.",
+      "te": "మహాకాలేశ్వరుడు కాలం మరియు మృత్యువు యొక్క ప్రభువుగా పరిగణించబడతాడు. ఇక్కడ పూజ చేయడం వల్ల జన్మ-మృత్యు చక్రం నుండి విముక్తి లభిస్తుందని నమ్ముతారు."
+    },
+    "timings": {
+      "morning": { "open": "04:00", "close": "11:00" },
+      "evening": { "open": "15:00", "close": "23:00" },
+      "aarti": ["04:00", "07:00", "10:00", "17:00", "20:00", "22:00"],
+      "specialDays": "Bhasma Aarti at 4 AM daily. All night on Shivaratri."
+    },
+    "bestTimeToVisit": {
+      "en": "October to March. Shravan month (July-August) is very auspicious but very crowded.",
+      "te": "అక్టోబర్ నుండి మార్చి వరకు. శ్రావణ మాసం (జూలై-ఆగస్టు) చాలా పవిత్రం కానీ చాలా రద్దీగా ఉంటుంది."
+    },
+    "howToReach": {
+      "byRoad": "Ujjain is well connected to Indore (55 km), Bhopal (183 km) by road.",
+      "byTrain": "Ujjain Junction is the main railway station with trains from all major cities.",
+      "byAir": "Indore Airport (55 km) is the nearest airport.",
+      "nearestRailway": "Ujjain Junction (2 km)",
+      "nearestAirport": "Indore Airport (55 km)"
+    },
+    "dressCode": "Traditional attire. No western clothes inside the temple.",
+    "entryFee": "Free. Bhasma Aarti requires prior online booking.",
+    "photoAllowed": false,
+    "prasad": "Belpatra, Dhatura, Sindoor, Laddu",
+    "keywords": ["mahakaleshwar", "ujjain", "bhasma aarti", "jyotirlinga", "madhya pradesh", "mahakal", "kumbh mela"],
+    "heroImagePrompt": "Mahakaleshwar temple in Ujjain at pre-dawn during Bhasma Aarti, sacred ash rising, orange lamps glowing, Shipra river in background",
+    "galleryImagePrompts": [
+      "Bhasma Aarti ceremony at Mahakaleshwar with priests and sacred ash",
+      "Mahakaleshwar temple exterior with ornate shikhara",
+      "Shipra river ghat at Ujjain with pilgrims",
+      "Kumbh Mela gathering at Ujjain aerial view"
+    ]
+  },
+  {
+    "id": "jyotirlinga_04_omkareshwar",
+    "networkIndex": 4,
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "network": "jyotirlinga",
+    "state": "Madhya Pradesh",
+    "city": "Omkareshwar",
+    "latitude": 22.2442,
+    "longitude": 76.1524,
+    "name": {
+      "en": "Omkareshwar",
+      "te": "ఓంకారేశ్వర్"
+    },
+    "shortDescription": {
+      "en": "The fourth Jyotirlinga on an island shaped like the Om symbol in the Narmada River, Madhya Pradesh.",
+      "te": "మధ్యప్రదేశ్‌లో నర్మదా నదిలో ఓం చిహ్నం ఆకారంలో ఉన్న ద్వీపంపై ఉన్న నాల్గవ జ్యోతిర్లింగం."
+    },
+    "longDescription": {
+      "en": "Omkareshwar is located on Mandhata island in the Narmada River in Madhya Pradesh. The island is shaped like the sacred Om symbol when viewed from above. There are actually two shrines here — Omkareshwar and Amareshwar — both considered together as one Jyotirlinga. The Narmada Parikrama, a sacred circumambulation of the Narmada River, begins here for many pilgrims.",
+      "te": "ఓంకారేశ్వర్ మధ్యప్రదేశ్‌లో నర్మదా నదిలో మాంధాతా ద్వీపంపై ఉంది. పైనుండి చూస్తే ద్వీపం పవిత్రమైన ఓం చిహ్నం ఆకారంలో కనిపిస్తుంది. ఇక్కడ రెండు మందిరాలున్నాయి — ఓంకారేశ్వర్ మరియు అమరేశ్వర్."
+    },
+    "history": {
+      "en": "The temple has references in the Shiva Purana and other ancient texts. The Mandhata island has been a pilgrimage site since ancient times. The island is named after King Mandhata who is said to have performed severe penance here. The Narmada River is considered self-purifying and no Pushkaram is held for it.",
+      "te": "దేవాలయం శివ పురాణం మరియు ఇతర పురాతన గ్రంథాలలో పేర్కొనబడింది. మాంధాతా ద్వీపం పురాతన కాలం నుండి పుణ్యక్షేత్రంగా ఉంది."
+    },
+    "spiritualSignificance": {
+      "en": "The island shaped like Om is considered extremely sacred. Pilgrims perform a 7 km parikrama of the island. The confluence of the Narmada and Kaveri rivers near the island is considered very auspicious. Bathing in the Narmada here is said to grant moksha.",
+      "te": "ఓం ఆకారంలో ఉన్న ద్వీపం అత్యంత పవిత్రంగా పరిగణించబడుతుంది. భక్తులు ద్వీపాన్ని 7 కి.మీ. పరిక్రమ చేస్తారు."
+    },
+    "timings": {
+      "morning": { "open": "05:00", "close": "12:30" },
+      "evening": { "open": "16:00", "close": "22:00" },
+      "aarti": ["05:30", "08:30", "12:00", "17:00", "20:00"],
+      "specialDays": "Kartik Purnima and Shivaratri are very special"
+    },
+    "bestTimeToVisit": {
+      "en": "October to March. Narmada Jayanti (January-February) is very auspicious.",
+      "te": "అక్టోబర్ నుండి మార్చి వరకు. నర్మదా జయంతి (జనవరి-ఫిబ్రవరి) చాలా శుభప్రదం."
+    },
+    "howToReach": {
+      "byRoad": "Omkareshwar is 77 km from Indore and 143 km from Bhopal.",
+      "byTrain": "Omkareshwar Road railway station is 12 km away.",
+      "byAir": "Indore Airport (77 km) is the nearest.",
+      "nearestRailway": "Omkareshwar Road (12 km)",
+      "nearestAirport": "Indore Airport (77 km)"
+    },
+    "dressCode": "Traditional attire required.",
+    "entryFee": "Free",
+    "photoAllowed": true,
+    "prasad": "Belpatra, Flowers, Coconut",
+    "keywords": ["omkareshwar", "jyotirlinga", "narmada", "madhya pradesh", "mandhata island", "om shaped island"],
+    "heroImagePrompt": "Omkareshwar temple on island in Narmada river at sunrise, Om-shaped island visible from above, golden water reflections, lush green surroundings",
+    "galleryImagePrompts": [
+      "Aerial view of Mandhata island shaped like Om symbol",
+      "Omkareshwar temple with Narmada river in foreground",
+      "Pilgrims doing parikrama of Mandhata island",
+      "Boat ride to Omkareshwar island with temple visible"
+    ]
+  },
+  {
+    "id": "jyotirlinga_05_kedarnath",
+    "networkIndex": 5,
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "network": "jyotirlinga",
+    "state": "Uttarakhand",
+    "city": "Kedarnath",
+    "latitude": 30.7352,
+    "longitude": 79.0669,
+    "name": {
+      "en": "Kedarnath",
+      "te": "కేదార్నాథ్"
+    },
+    "shortDescription": {
+      "en": "The fifth Jyotirlinga nestled in the Himalayas at 3,583 meters altitude in Uttarakhand, one of the Char Dham.",
+      "te": "ఉత్తరాఖండ్‌లో 3,583 మీటర్ల ఎత్తులో హిమాలయాలలో ఉన్న ఐదవ జ్యోతిర్లింగం, చార్ ధామ్‌లలో ఒకటి."
+    },
+    "longDescription": {
+      "en": "Kedarnath is one of the most sacred Hindu pilgrimage sites and one of the twelve Jyotirlingas. Located at an altitude of 3,583 meters in the Rudraprayag district of Uttarakhand, the temple is surrounded by snow-capped Himalayan peaks. It is part of the Char Dham Yatra. The temple remains closed during winter (November to April) due to heavy snowfall. The temple was built by the Pandavas and restored by Adi Shankaracharya in the 8th century CE.",
+      "te": "కేదార్నాథ్ అత్యంత పవిత్రమైన హిందూ తీర్థయాత్ర స్థలాలలో ఒకటి మరియు పన్నెండు జ్యోతిర్లింగాలలో ఒకటి. ఉత్తరాఖండ్‌లో 3,583 మీటర్ల ఎత్తులో ఉన్న ఈ దేవాలయం మంచుతో కప్పబడిన హిమాలయ శిఖరాల మధ్య ఉంది."
+    },
+    "history": {
+      "en": "According to legend, after the Kurukshetra war, the Pandavas sought Lord Shiva's blessings but Shiva hid from them. He took the form of a bull and submerged in the ground at Kedarnath. The hump of the bull is worshipped here. The current temple structure dates to the 8th century and was built by Adi Shankaracharya. The temple miraculously survived the 2013 Uttarakhand floods.",
+      "te": "పురాణాల ప్రకారం, కురుక్షేత్ర యుద్ధం తర్వాత పాండవులు శివుని దీవెనలు కోరారు కానీ శివుడు దాక్కున్నాడు. అతడు ఎద్దు రూపంలో కేదార్నాథ్‌లో భూమిలోకి దిగిపోయాడు. ఇక్కడ ఎద్దు మూపుర్రం పూజించబడుతుంది."
+    },
+    "spiritualSignificance": {
+      "en": "Kedarnath is one of the most powerful Jyotirlingas. It is part of both the Char Dham and Panch Kedar pilgrimages. The Mandakini river flows near the temple. Adi Shankaracharya attained Mahasamadhi here. The difficult trek to the temple is itself considered a spiritual purification.",
+      "te": "కేదార్నాథ్ అత్యంత శక్తివంతమైన జ్యోతిర్లింగాలలో ఒకటి. ఇది చార్ ధామ్ మరియు పంచ కేదార్ యాత్రలు రెండింటిలో భాగం. మందాకిని నది దేవాలయం సమీపంలో ప్రవహిస్తుంది."
+    },
+    "timings": {
+      "morning": { "open": "06:00", "close": "15:00" },
+      "evening": { "open": "15:00", "close": "21:00" },
+      "aarti": ["06:00", "12:00", "19:00"],
+      "specialDays": "Open May to November only. Closed during winter."
+    },
+    "bestTimeToVisit": {
+      "en": "May to June and September to October. Temple opens in May (Akshaya Tritiya) and closes in November (Diwali).",
+      "te": "మే నుండి జూన్ మరియు సెప్టెంబర్ నుండి అక్టోబర్. దేవాలయం మే (అక్షయ తృతీయ) లో తెరుచుకుంటుంది మరియు నవంబర్ (దీపావళి) లో మూసుకుంటుంది."
+    },
+    "howToReach": {
+      "byRoad": "Trek of 16 km from Gaurikund. Helicopter services available from Phata, Guptkashi and Sitapur.",
+      "byTrain": "Rishikesh railway station (216 km) is the nearest railhead.",
+      "byAir": "Jolly Grant Airport Dehradun (238 km) is the nearest airport.",
+      "nearestRailway": "Rishikesh (216 km)",
+      "nearestAirport": "Dehradun Airport (238 km)"
+    },
+    "dressCode": "Warm clothing mandatory. Traditional attire preferred.",
+    "entryFee": "Free",
+    "photoAllowed": true,
+    "prasad": "Panchamrit, Belpatra, Flowers",
+    "keywords": ["kedarnath", "jyotirlinga", "char dham", "himalayas", "uttarakhand", "panch kedar", "shiva"],
+    "heroImagePrompt": "Kedarnath temple in winter with snow-capped Himalayan peaks, dramatic sky, ancient stone temple with devotees trekking in foreground",
+    "galleryImagePrompts": [
+      "Kedarnath temple at sunrise with Himalayan backdrop",
+      "Pilgrims trekking through snow to Kedarnath",
+      "Mandakini river near Kedarnath temple",
+      "Aerial view of Kedarnath valley and temple"
+    ]
+  },
+  {
+    "id": "jyotirlinga_06_bhimashankar",
+    "networkIndex": 6,
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "network": "jyotirlinga",
+    "state": "Maharashtra",
+    "city": "Bhimashankar",
+    "latitude": 19.0728,
+    "longitude": 73.5365,
+    "name": {
+      "en": "Bhimashankar",
+      "te": "భీమాశంకర్"
+    },
+    "shortDescription": {
+      "en": "The sixth Jyotirlinga located in the Sahyadri hills of Maharashtra, source of the Bhima River.",
+      "te": "మహారాష్ట్రలోని సహ్యాద్రి కొండలలో ఉన్న ఆరవ జ్యోతిర్లింగం, భీమా నది ఉద్గమ స్థానం."
+    },
+    "longDescription": {
+      "en": "Bhimashankar temple is located in the Sahyadri hills of Maharashtra. The temple is in a dense forest area which is now a wildlife sanctuary famous for the Giant Indian Squirrel. The Bhima River originates near this temple. The temple architecture is a blend of Nagara and Hemadpanthi styles. The area receives heavy rainfall during monsoon making it a scenic pilgrimage.",
+      "te": "భీమాశంకర్ దేవాలయం మహారాష్ట్రలోని సహ్యాద్రి కొండలలో ఉంది. దేవాలయం దట్టమైన అడవి ప్రాంతంలో ఉంది, ఇది ఇప్పుడు భారీ భారతీయ అడవి ఉడుత కోసం ప్రసిద్ధ వన్యప్రాణి అభయారణ్యం."
+    },
+    "history": {
+      "en": "According to the Shiva Purana, Lord Shiva slew the demon Tripurasura here and the sweat from his body formed the Bhima River. The temple was built in the 13th century and expanded by Nana Phadnavis of the Maratha Empire in the 18th century. Chhhatrapati Shivaji Maharaj also visited this temple.",
+      "te": "శివ పురాణం ప్రకారం, శివుడు ఇక్కడ త్రిపురాసురుడనే రాక్షసుడిని సంహరించాడు మరియు అతని శరీరం నుండి వచ్చిన చెమట భీమా నదిగా మారింది."
+    },
+    "spiritualSignificance": {
+      "en": "Bhimashankar is believed to grant victory over enemies and liberation from sins. The Bhimashankar wildlife sanctuary adds to the spiritual experience of being in nature. The monsoon season makes the temple area especially beautiful with waterfalls and green forests.",
+      "te": "భీమాశంకర్ శత్రువులపై విజయం మరియు పాపాల నుండి విముక్తి ఇస్తుందని నమ్ముతారు."
+    },
+    "timings": {
+      "morning": { "open": "04:30", "close": "12:00" },
+      "evening": { "open": "16:00", "close": "21:30" },
+      "aarti": ["05:00", "12:00", "19:00"],
+      "specialDays": "Shivaratri and Shravan Mondays are very crowded"
+    },
+    "bestTimeToVisit": {
+      "en": "October to February. Monsoon (June-September) is scenic but roads can be slippery.",
+      "te": "అక్టోబర్ నుండి ఫిబ్రవరి వరకు. రుతుపవనాలు (జూన్-సెప్టెంబర్) అందంగా ఉంటాయి కానీ రోడ్లు జారుగా ఉండవచ్చు."
+    },
+    "howToReach": {
+      "byRoad": "110 km from Pune. Regular buses from Pune's Shivaji Nagar bus stand.",
+      "byTrain": "Pune railway station (110 km) is the nearest major station.",
+      "byAir": "Pune Airport (127 km) is the nearest airport.",
+      "nearestRailway": "Pune Junction (110 km)",
+      "nearestAirport": "Pune Airport (127 km)"
+    },
+    "dressCode": "Traditional attire preferred.",
+    "entryFee": "Free",
+    "photoAllowed": true,
+    "prasad": "Belpatra, Flowers, Coconut",
+    "keywords": ["bhimashankar", "jyotirlinga", "maharashtra", "sahyadri", "bhima river", "wildlife sanctuary"],
+    "heroImagePrompt": "Bhimashankar temple in lush Sahyadri forest during monsoon, misty hills, ancient stone temple with waterfalls in background",
+    "galleryImagePrompts": [
+      "Bhimashankar temple exterior with forest backdrop",
+      "Giant Indian Squirrel in Bhimashankar wildlife sanctuary",
+      "Pilgrims on trek to Bhimashankar through forest",
+      "Bhima River source near the temple"
+    ]
+  },
+  {
+    "id": "jyotirlinga_07_kashi_vishwanath",
+    "networkIndex": 7,
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "network": "jyotirlinga",
+    "state": "Uttar Pradesh",
+    "city": "Varanasi (Kashi)",
+    "latitude": 25.3109,
+    "longitude": 83.0107,
+    "name": {
+      "en": "Kashi Vishwanath",
+      "te": "కాశీ విశ్వనాథ్"
+    },
+    "shortDescription": {
+      "en": "The seventh Jyotirlinga in the holiest city of Varanasi on the banks of River Ganga in Uttar Pradesh.",
+      "te": "ఉత్తరప్రదేశ్‌లో గంగా నది తీరంలో పవిత్రమైన నగరం వారణాసిలో ఉన్న ఏడవ జ్యోతిర్లింగం."
+    },
+    "longDescription": {
+      "en": "Kashi Vishwanath temple is one of the most famous Hindu temples dedicated to Lord Shiva. It is located in Vishwanath Gali in Varanasi, Uttar Pradesh. Varanasi — also called Kashi and Benares — is one of the world's oldest continuously inhabited cities. The temple has been rebuilt many times. The current temple was built by Maratha queen Ahilyabai Holkar in 1780. The recently built Kashi Vishwanath Corridor has transformed the temple complex into a grand spiritual destination.",
+      "te": "కాశీ విశ్వనాథ్ దేవాలయం శివుడికి అంకితమైన అత్యంత ప్రసిద్ధ హిందూ దేవాలయాలలో ఒకటి. ఇది వారణాసిలోని విశ్వనాథ్ గలిలో ఉంది. వారణాసి — కాశీ మరియు బెనారస్ అని కూడా పిలుస్తారు — ప్రపంచంలోని అత్యంత పురాతన నగరాలలో ఒకటి."
+    },
+    "history": {
+      "en": "Kashi is one of the oldest cities in the world. The original temple was destroyed by Qutb-ud-din Aibak in 1194 CE. The temple was rebuilt and destroyed multiple times. Aurangzeb demolished it in 1669 and built a mosque on the site. The current temple was built by Maratha queen Ahilyabai Holkar in 1780. The golden dome was donated by Maharaja Ranjit Singh of Punjab.",
+      "te": "కాశీ ప్రపంచంలోని అత్యంత పురాతన నగరాలలో ఒకటి. మూల దేవాలయాన్ని 1194 లో కుతుబ్-ఉద్-దిన్ ఐబక్ నాశనం చేశాడు. ప్రస్తుత దేవాలయాన్ని 1780 లో మరాఠా రాణి అహల్యాబాయి హోల్కర్ నిర్మించారు."
+    },
+    "spiritualSignificance": {
+      "en": "Kashi is considered the spiritual capital of India. It is believed that Lord Shiva himself whispers the Taraka mantra into the ears of the dying in Kashi, granting moksha. Dying in Kashi is considered the highest blessing. The Ganga Aarti at Dashashwamedh Ghat is one of the most spectacular spiritual experiences in the world.",
+      "te": "కాశీ భారతదేశం యొక్క ఆధ్యాత్మిక రాజధానిగా పరిగణించబడుతుంది. కాశీలో మరణించేవారి చెవిలో శివుడే తారక మంత్రాన్ని చెప్పి మోక్షం ఇస్తాడని నమ్ముతారు."
+    },
+    "timings": {
+      "morning": { "open": "02:30", "close": "11:00" },
+      "evening": { "open": "12:00", "close": "23:00" },
+      "aarti": ["03:00", "11:15", "19:00", "21:00"],
+      "specialDays": "Open 24 hours on Shivaratri. Shravan Mondays very crowded."
+    },
+    "bestTimeToVisit": {
+      "en": "October to March. Dev Deepawali (Kartik Purnima) in November is spectacular.",
+      "te": "అక్టోబర్ నుండి మార్చి వరకు. నవంబర్‌లో దేవ్ దీపావళి (కార్తిక పూర్ణిమ) అద్భుతంగా ఉంటుంది."
+    },
+    "howToReach": {
+      "byRoad": "Varanasi is well connected to all major cities. Delhi (820 km), Lucknow (286 km).",
+      "byTrain": "Varanasi Junction and Manduadih railway stations with trains from all major cities.",
+      "byAir": "Lal Bahadur Shastri Airport Varanasi (25 km).",
+      "nearestRailway": "Varanasi Junction (3 km)",
+      "nearestAirport": "Varanasi Airport (25 km)"
+    },
+    "dressCode": "Traditional attire. Remove footwear before entering.",
+    "entryFee": "Free. VIP darshan passes available.",
+    "photoAllowed": false,
+    "prasad": "Panchamrit, Belpatra, Chandan",
+    "keywords": ["kashi vishwanath", "varanasi", "benares", "jyotirlinga", "ganga", "uttar pradesh", "moksha"],
+    "heroImagePrompt": "Kashi Vishwanath temple golden shikhara at sunset with Ganga river and Varanasi ghats in background, boats on river, Ganga Aarti lamps",
+    "galleryImagePrompts": [
+      "Kashi Vishwanath Corridor with temple and Ganga view",
+      "Dashashwamedh Ghat Ganga Aarti at night",
+      "Golden dome of Kashi Vishwanath temple close up",
+      "Varanasi ghats at sunrise with pilgrims bathing"
+    ]
+  },
+  {
+    "id": "jyotirlinga_08_tryambakeshwar",
+    "networkIndex": 8,
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "network": "jyotirlinga",
+    "state": "Maharashtra",
+    "city": "Trimbak, Nashik",
+    "latitude": 19.9328,
+    "longitude": 73.5298,
+    "name": {
+      "en": "Tryambakeshwar",
+      "te": "త్ర్యంబకేశ్వర్"
+    },
+    "shortDescription": {
+      "en": "The eighth Jyotirlinga near Nashik, Maharashtra, source of the sacred Godavari River.",
+      "te": "మహారాష్ట్రలోని నాసిక్ సమీపంలో ఉన్న ఎనిమిదవ జ్యోతిర్లింగం, పవిత్ర గోదావరి నది ఉద్గమ స్థానం."
+    },
+    "longDescription": {
+      "en": "Tryambakeshwar temple is located in the town of Trimbak near Nashik in Maharashtra. It is unique among all Jyotirlingas as the Shivalinga here has three faces — representing Brahma, Vishnu, and Shiva. This is also the source of the Godavari river — the longest river in peninsular India, also called Dakshina Ganga. The temple is of Hemadpanthi architecture and is covered with Kolhapuri tiles. Nashik hosts the Kumbh Mela every 12 years.",
+      "te": "త్ర్యంబకేశ్వర్ దేవాలయం మహారాష్ట్రలోని నాసిక్ సమీపంలో త్రింబక్ పట్టణంలో ఉంది. ఇక్కడ శివలింగానికి మూడు ముఖాలు ఉన్నాయి — బ్రహ్మ, విష్ణు మరియు శివుడిని సూచిస్తాయి. ఇది గోదావరి నది ఉద్గమ స్థానం కూడా."
+    },
+    "history": {
+      "en": "The temple was rebuilt in the 18th century by the Maratha Peshwa Balaji Baji Rao (Nana Saheb) using black stone. The construction took 31 years to complete. The temple is surrounded by the Brahmagiri, Neelagiri, and Kalagiri mountains. The Kushavarta kund near the temple is the source of the Godavari river.",
+      "te": "దేవాలయం 18వ శతాబ్దంలో మరాఠా పేష్వా బాలాజీ బాజీ రావు (నానా సాహెబ్) నల్ల రాతితో పునర్నిర్మించారు. నిర్మాణానికి 31 సంవత్సరాలు పట్టింది."
+    },
+    "spiritualSignificance": {
+      "en": "Tryambakeshwar is considered extremely powerful for Pitru Dosha Nivarana (remedies for ancestral curses). Many pilgrims come here specifically for Narayan Nagbali and Kalsarpa Shanti rituals. The Godavari river originating here is called Dakshina Ganga and is considered as sacred as the Ganga.",
+      "te": "త్ర్యంబకేశ్వర్ పితృ దోష నివారణకు చాలా శక్తివంతంగా పరిగణించబడుతుంది. అనేక మంది భక్తులు నారాయణ నాగబలి మరియు కాల సర్ప శాంతి అనుష్ఠానాల కోసం ఇక్కడికి వస్తారు."
+    },
+    "timings": {
+      "morning": { "open": "05:30", "close": "13:00" },
+      "evening": { "open": "16:00", "close": "21:00" },
+      "aarti": ["05:30", "12:00", "20:00"],
+      "specialDays": "Shravan Mondays and Shivaratri very auspicious"
+    },
+    "bestTimeToVisit": {
+      "en": "October to March. Shravan month (July-August) is sacred but very crowded.",
+      "te": "అక్టోబర్ నుండి మార్చి వరకు. శ్రావణ మాసం (జూలై-ఆగస్టు) పవిత్రం కానీ చాలా రద్దీగా ఉంటుంది."
+    },
+    "howToReach": {
+      "byRoad": "28 km from Nashik city. Regular buses and taxis from Nashik.",
+      "byTrain": "Nashik Road railway station (36 km).",
+      "byAir": "Ozar Airport Nashik (40 km).",
+      "nearestRailway": "Nashik Road (36 km)",
+      "nearestAirport": "Nashik Airport (40 km)"
+    },
+    "dressCode": "Traditional attire. Women not allowed to touch the Shivalinga.",
+    "entryFee": "Free",
+    "photoAllowed": false,
+    "prasad": "Belpatra, Flowers, Panchamrit",
+    "keywords": ["tryambakeshwar", "trimbakeshwar", "jyotirlinga", "godavari source", "nashik", "maharashtra", "pitru dosha"],
+    "heroImagePrompt": "Tryambakeshwar temple with three-peaked Brahmagiri mountain, black stone architecture, Godavari source Kushavarta kund, green hills surrounding",
+    "galleryImagePrompts": [
+      "Tryambakeshwar temple black stone exterior",
+      "Kushavarta kund — source of Godavari river",
+      "Brahmagiri hill trek near Tryambakeshwar",
+      "Kumbh Mela at Nashik with Godavari river"
+    ]
+  },
+  {
+    "id": "jyotirlinga_09_vaidyanath",
+    "networkIndex": 9,
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "network": "jyotirlinga",
+    "state": "Jharkhand",
+    "city": "Deoghar",
+    "latitude": 24.4857,
+    "longitude": 86.6958,
+    "name": {
+      "en": "Vaidyanath (Baidyanath)",
+      "te": "వైద్యనాథ్ (బైద్యనాథ్)"
+    },
+    "shortDescription": {
+      "en": "The ninth Jyotirlinga in Deoghar, Jharkhand, known as the healer of all diseases and ailments.",
+      "te": "జార్ఖండ్‌లోని దేవ్‌ఘర్‌లో ఉన్న తొమ్మిదవ జ్యోతిర్లింగం, అన్ని వ్యాధులు మరియు రోగాలను నయం చేయువానిగా ప్రసిద్ధి."
+    },
+    "longDescription": {
+      "en": "Vaidyanath Jyotirlinga is located in Deoghar in the Santhal Parganas division of Jharkhand. The temple is also known as Baba Dham. The complex consists of the main Vaidyanath temple and 21 other temples. It is one of the most visited pilgrimage sites in India. The Shravani Mela held here during Shravan month is one of the largest religious gatherings in the world, attracting over 7 million pilgrims.",
+      "te": "వైద్యనాథ్ జ్యోతిర్లింగం జార్ఖండ్‌లోని సంతాల్ పరగణా విభాగంలోని దేవ్‌ఘర్‌లో ఉంది. దేవాలయాన్ని బాబా ధామ్ అని కూడా అంటారు. శ్రావణ మాసంలో జరిగే శ్రావణి మేళా ప్రపంచంలోని అతిపెద్ద మతపరమైన సమావేశాలలో ఒకటి."
+    },
+    "history": {
+      "en": "According to the Shiva Purana, Ravana worshipped Shiva here with great devotion. He offered his ten heads one by one as sacrifice. Shiva, pleased with his devotion, came to cure him — hence the name Vaidyanath (the divine physician). Ravana tried to take the Shivalinga to Lanka but was tricked into placing it at Deoghar permanently.",
+      "te": "శివ పురాణం ప్రకారం, రావణుడు ఇక్కడ మహా భక్తితో శివుని పూజించాడు. అతడు తన పది తలలను బలిగా అర్పించాడు. శివుడు సంతోషపడి అతడిని నయం చేయడానికి వచ్చాడు — అందుకే వైద్యనాథ్ (దివ్య వైద్యుడు) అని పేరు."
+    },
+    "spiritualSignificance": {
+      "en": "Vaidyanath is considered the healer of all diseases. Pilgrims carry holy Ganga water from Sultanganj (108 km away) on foot to offer here during Shravan month. This journey is called the Kanwar Yatra. It is believed that worshipping here cures all physical and mental ailments.",
+      "te": "వైద్యనాథ్ అన్ని వ్యాధులను నయం చేయువానిగా పరిగణించబడుతుంది. శ్రావణ మాసంలో భక్తులు సుల్తాన్‌గంజ్ (108 కి.మీ దూరం) నుండి కాలినడకన పవిత్ర గంగాజలం తీసుకువచ్చి ఇక్కడ అభిషేకిస్తారు."
+    },
+    "timings": {
+      "morning": { "open": "04:00", "close": "15:30" },
+      "evening": { "open": "15:30", "close": "21:30" },
+      "aarti": ["04:00", "07:00", "13:00", "18:30", "21:00"],
+      "specialDays": "Shravan month — massive Shravani Mela. Shivaratri all night."
+    },
+    "bestTimeToVisit": {
+      "en": "October to March. Shravan month (July-August) for Shravani Mela but extremely crowded.",
+      "te": "అక్టోబర్ నుండి మార్చి వరకు. శ్రావణి మేళా కోసం శ్రావణ మాసం (జూలై-ఆగస్టు) కానీ చాలా రద్దీగా ఉంటుంది."
+    },
+    "howToReach": {
+      "byRoad": "Deoghar is connected to Ranchi (250 km), Patna (281 km) by road.",
+      "byTrain": "Jasidih railway station (7 km) with trains from Kolkata, Patna, Delhi.",
+      "byAir": "Deoghar Airport (9 km) — newly operational. Ranchi Airport (250 km).",
+      "nearestRailway": "Jasidih Junction (7 km)",
+      "nearestAirport": "Deoghar Airport (9 km)"
+    },
+    "dressCode": "Traditional attire. Dhoti for men inside sanctum.",
+    "entryFee": "Free",
+    "photoAllowed": false,
+    "prasad": "Belpatra, Panchamrit, Flowers",
+    "keywords": ["vaidyanath", "baidyanath", "deoghar", "jyotirlinga", "jharkhand", "kanwar yatra", "shravani mela", "healing"],
+    "heroImagePrompt": "Vaidyanath temple in Deoghar with thousands of Kanwar pilgrims carrying saffron flags and Ganga water pots during Shravan month",
+    "galleryImagePrompts": [
+      "Vaidyanath temple main entrance with devotees",
+      "Kanwar Yatra pilgrims with saffron flags on road",
+      "Shravani Mela aerial view with lakhs of pilgrims",
+      "21 temple complex of Baba Dham Deoghar"
+    ]
+  },
+  {
+    "id": "jyotirlinga_10_nageshwar",
+    "networkIndex": 10,
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "network": "jyotirlinga",
+    "state": "Gujarat",
+    "city": "Dwarka",
+    "latitude": 22.2320,
+    "longitude": 68.9600,
+    "name": {
+      "en": "Nageshwar",
+      "te": "నాగేశ్వర్"
+    },
+    "shortDescription": {
+      "en": "The tenth Jyotirlinga near Dwarka in Gujarat, known as the lord of all serpents.",
+      "te": "గుజరాత్‌లోని ద్వారక సమీపంలో ఉన్న పదవ జ్యోతిర్లింగం, అన్ని సర్పాలకు ప్రభువు."
+    },
+    "longDescription": {
+      "en": "Nageshwar Jyotirlinga is located on the route from Dwarka to Bet Dwarka in Gujarat. The temple has a large statue of Lord Shiva in seated position, one of the tallest in Gujarat. The Shivalinga here is known as Nageshwar or Nagnath — the lord of serpents. The area near the temple is known for its spiritual peace and natural beauty near the Arabian Sea coast.",
+      "te": "నాగేశ్వర్ జ్యోతిర్లింగం గుజరాత్‌లో ద్వారక నుండి బేట్ ద్వారక మార్గంలో ఉంది. దేవాలయంలో శివుడి యొక్క పెద్ద కూర్చున్న విగ్రహం ఉంది. ఇక్కడ శివలింగం నాగేశ్వర్ లేదా నాగ్‌నాథ్ అని పిలువబడుతుంది."
+    },
+    "history": {
+      "en": "According to the Shiva Purana, a devotee named Supriya was imprisoned by the demon Daruka. While in prison, he prayed to Lord Shiva with the Shiva Panchakshari mantra. Lord Shiva appeared and slew the demon and established himself here as Nageshwar.",
+      "te": "శివ పురాణం ప్రకారం, సుప్రియ అనే భక్తుడిని దారుక అనే రాక్షసుడు బంధించాడు. జైలులో అతడు శివ పంచాక్షరి మంత్రంతో శివుని ప్రార్థించాడు. శివుడు ప్రత్యక్షమై రాక్షసుడిని సంహరించాడు."
+    },
+    "spiritualSignificance": {
+      "en": "Nageshwar is believed to protect devotees from all poisons and snake bites. It is also associated with protection from all evil forces. The temple is near the sacred city of Dwarka — the kingdom of Lord Krishna — making this area doubly sacred for both Shaivites and Vaishnavas.",
+      "te": "నాగేశ్వర్ అన్ని విషాలు మరియు పాముకాటు నుండి భక్తులను రక్షిస్తుందని నమ్ముతారు. దేవాలయం శ్రీకృష్ణుని పవిత్ర నగరం ద్వారక సమీపంలో ఉంది."
+    },
+    "timings": {
+      "morning": { "open": "05:00", "close": "12:30" },
+      "evening": { "open": "17:00", "close": "21:00" },
+      "aarti": ["05:00", "12:00", "19:00"],
+      "specialDays": "Nag Panchami is especially celebrated here"
+    },
+    "bestTimeToVisit": {
+      "en": "October to March. Can be combined with Dwarka Dwarkadhish temple visit.",
+      "te": "అక్టోబర్ నుండి మార్చి వరకు. ద్వారకలోని ద్వారకాధీశ్ దేవాలయ సందర్శనతో కలపవచ్చు."
+    },
+    "howToReach": {
+      "byRoad": "15 km from Dwarka city. Auto-rickshaws and taxis available.",
+      "byTrain": "Dwarka railway station (15 km).",
+      "byAir": "Jamnagar Airport (145 km) or Rajkot Airport (222 km).",
+      "nearestRailway": "Dwarka (15 km)",
+      "nearestAirport": "Jamnagar Airport (145 km)"
+    },
+    "dressCode": "Traditional attire preferred.",
+    "entryFee": "Free",
+    "photoAllowed": true,
+    "prasad": "Belpatra, Flowers, Coconut",
+    "keywords": ["nageshwar", "nagnath", "jyotirlinga", "gujarat", "dwarka", "serpents", "snake god"],
+    "heroImagePrompt": "Nageshwar temple near Dwarka Gujarat with massive Shiva statue, Arabian Sea visible, temple complex with pilgrims at sunset",
+    "galleryImagePrompts": [
+      "Nageshwar temple with giant Shiva statue in seated position",
+      "Temple complex aerial view near Arabian Sea coast",
+      "Nageshwar Shivalinga decorated with flowers",
+      "Pilgrims at Nageshwar with Dwarka in background"
+    ]
+  },
+  {
+    "id": "jyotirlinga_11_rameshwaram",
+    "networkIndex": 11,
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "network": "jyotirlinga",
+    "state": "Tamil Nadu",
+    "city": "Rameswaram",
+    "latitude": 9.2881,
+    "longitude": 79.3174,
+    "name": {
+      "en": "Ramanathaswamy (Rameshwaram)",
+      "te": "రామనాథస్వామి (రామేశ్వరం)"
+    },
+    "shortDescription": {
+      "en": "The eleventh Jyotirlinga on Pamban Island in Tamil Nadu, established by Lord Rama himself.",
+      "te": "తమిళనాడులోని పంబన్ ద్వీపంపై ఉన్న పదకొండవ జ్యోతిర్లింగం, స్వయంగా శ్రీరాముడు స్థాపించాడు."
+    },
+    "longDescription": {
+      "en": "Ramanathaswamy temple in Rameswaram is one of the twelve Jyotirlingas and is part of the Char Dham pilgrimage. Located on Pamban Island connected to mainland India by the Pamban Bridge, it is one of the most revered Hindu temples. The temple is famous for its long corridors — the longest temple corridors in India at 1,212 meters. The temple has 22 sacred wells called theerthams. It is associated with Lord Rama who established the Shivalinga here before crossing to Lanka.",
+      "te": "రామేశ్వరంలోని రామనాథస్వామి దేవాలయం పన్నెండు జ్యోతిర్లింగాలలో ఒకటి మరియు చార్ ధామ్ యాత్రలో భాగం. పంబన్ ద్వీపంలో ఉన్న ఈ దేవాలయం భారతదేశంలో అత్యంత పొడవైన దేవాలయ నడవాలకు — 1,212 మీటర్లు — ప్రసిద్ధి."
+    },
+    "history": {
+      "en": "According to the Ramayana, Lord Rama established the Shivalinga here to atone for the sin of killing Ravana (a Brahmin). Rama asked Hanuman to bring a Shivalinga from the Himalayas but when Hanuman was delayed, Sita made a Shivalinga from sand. This is the Ramanathaswamy linga. The temple structure dates to the 12th century and was expanded by Jaffna kings and later by Setupati kings.",
+      "te": "రామాయణం ప్రకారం, రావణుడిని (బ్రాహ్మణుడిని) చంపిన పాపానికి ప్రాయశ్చిత్తం చేసుకోవడానికి శ్రీరాముడు ఇక్కడ శివలింగాన్ని స్థాపించాడు. రాముడు హనుమంతుడిని హిమాలయాల నుండి శివలింగం తీసుకురమ్మని అడిగాడు కానీ ఆలస్యమవడంతో సీత రేతితో శివలింగం చేసింది."
+    },
+    "spiritualSignificance": {
+      "en": "Rameswaram is considered the southern Kashi. A dip in the 22 sacred theerthams (wells) here is said to cleanse all sins. The temple is associated with both Rama and Shiva making it sacred for both Vaishnavas and Shaivites. It is believed that completing the Kashi Yatra and Rameswaram Yatra together grants complete moksha.",
+      "te": "రామేశ్వరం దక్షిణ కాశిగా పరిగణించబడుతుంది. ఇక్కడ 22 పవిత్ర తీర్థాలలో (బావులలో) స్నానం చేయడం వల్ల అన్ని పాపాలు శుభ్రమవుతాయని నమ్ముతారు."
+    },
+    "timings": {
+      "morning": { "open": "05:00", "close": "13:00" },
+      "evening": { "open": "15:00", "close": "21:00" },
+      "aarti": ["05:00", "08:00", "10:00", "13:00", "17:00", "20:00"],
+      "specialDays": "Shivaratri and Ram Navami are major festivals"
+    },
+    "bestTimeToVisit": {
+      "en": "October to April. Avoid May-June as it is very hot.",
+      "te": "అక్టోబర్ నుండి ఏప్రిల్ వరకు. మే-జూన్‌లో చాలా వేడిగా ఉంటుంది."
+    },
+    "howToReach": {
+      "byRoad": "Rameswaram is connected to Madurai (173 km) and Chennai (572 km) by road.",
+      "byTrain": "Rameswaram railway station in the town with trains from Chennai and Madurai.",
+      "byAir": "Madurai Airport (174 km) is the nearest airport.",
+      "nearestRailway": "Rameswaram Station (2 km)",
+      "nearestAirport": "Madurai Airport (174 km)"
+    },
+    "dressCode": "Traditional attire. Dhoti mandatory for men inside.",
+    "entryFee": "Free. Camera fee applies.",
+    "photoAllowed": true,
+    "prasad": "Panchamrit, Flowers, Coconut",
+    "keywords": ["rameswaram", "ramanathaswamy", "jyotirlinga", "char dham", "tamil nadu", "pamban island", "rama", "22 theerthams"],
+    "heroImagePrompt": "Ramanathaswamy temple Rameswaram with magnificent long corridors, ornate pillars, pilgrims doing theertham bathing, ocean visible in background",
+    "galleryImagePrompts": [
+      "Ramanathaswamy temple longest corridor 1212 meters with pillars",
+      "Pamban Bridge connecting Rameswaram island to mainland",
+      "Pilgrims bathing at Agni Theertham sea beach near temple",
+      "Temple gopuram with colorful sculptures at sunset"
+    ]
+  },
+  {
+    "id": "jyotirlinga_12_grishneshwar",
+    "networkIndex": 12,
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "network": "jyotirlinga",
+    "state": "Maharashtra",
+    "city": "Verul, Aurangabad",
+    "latitude": 20.0231,
+    "longitude": 75.1793,
+    "name": {
+      "en": "Grishneshwar (Ghrishneshwar)",
+      "te": "ఘృష్ణేశ్వర్"
+    },
+    "shortDescription": {
+      "en": "The twelfth and last Jyotirlinga near the Ellora Caves in Aurangabad district, Maharashtra.",
+      "te": "మహారాష్ట్రలోని ఔరంగాబాద్ జిల్లాలో ఎల్లోరా గుహల సమీపంలో ఉన్న పన్నెండవ మరియు చివరి జ్యోతిర్లింగం."
+    },
+    "longDescription": {
+      "en": "Grishneshwar temple is the last of the twelve Jyotirlingas and is located near the famous Ellora Caves UNESCO World Heritage Site in Aurangabad district of Maharashtra. The temple was rebuilt by Maratha queen Ahilyabai Holkar — the same queen who rebuilt the Kashi Vishwanath temple. The temple is built in red stone with beautiful carvings. The Ellora Caves nearby feature Buddhist, Hindu, and Jain monuments carved into rock.",
+      "te": "ఘృష్ణేశ్వర్ దేవాలయం పన్నెండు జ్యోతిర్లింగాలలో చివరిది మరియు మహారాష్ట్రలోని ఔరంగాబాద్ జిల్లాలో యునెస్కో ప్రపంచ వారసత్వ ఎల్లోరా గుహల సమీపంలో ఉంది."
+    },
+    "history": {
+      "en": "According to the Shiva Purana, a devoted woman named Kusuma used to immerse a Shivalinga daily in a lake. Her son died and she continued her devotion. Lord Shiva, pleased by her devotion, returned her son to life and established himself here as Grishneshwar. The current temple was rebuilt by Ahilyabai Holkar in 1730.",
+      "te": "శివ పురాణం ప్రకారం, కుసుమ అనే భక్తురాలు ప్రతిదినం సరస్సులో శివలింగాన్ని నిమజ్జనం చేసేది. ఆమె కొడుకు మరణించాడు కానీ ఆమె తన భక్తిని కొనసాగించింది. శివుడు సంతోషపడి ఆమె కొడుకును బతికించి ఘృష్ణేశ్వరుడిగా ఇక్కడ వెలిశాడు."
+    },
+    "spiritualSignificance": {
+      "en": "Grishneshwar is considered the gateway to complete the Jyotirlinga pilgrimage. Visiting all 12 Jyotirlingas with Grishneshwar as the final stop is considered the most meritorious pilgrimage in Shaivism. The proximity to Ellora Caves makes this a combined spiritual and cultural experience.",
+      "te": "ఘృష్ణేశ్వర్ జ్యోతిర్లింగ తీర్థయాత్రను పూర్తి చేసే ద్వారంగా పరిగణించబడుతుంది. 12 జ్యోతిర్లింగాలన్నింటినీ సందర్శించడం శైవ మతంలో అత్యంత పుణ్యప్రదమైన తీర్థయాత్రగా పరిగణించబడుతుంది."
+    },
+    "timings": {
+      "morning": { "open": "05:30", "close": "21:30" },
+      "evening": { "open": "05:30", "close": "21:30" },
+      "aarti": ["05:30", "12:00", "20:30"],
+      "specialDays": "Shravan Mondays and Shivaratri are special"
+    },
+    "bestTimeToVisit": {
+      "en": "October to March. Can be combined with Ellora and Ajanta Caves visit.",
+      "te": "అక్టోబర్ నుండి మార్చి వరకు. ఎల్లోరా మరియు అజంతా గుహల సందర్శనతో కలపవచ్చు."
+    },
+    "howToReach": {
+      "byRoad": "30 km from Aurangabad city. Taxis and buses available from Aurangabad.",
+      "byTrain": "Aurangabad railway station (30 km).",
+      "byAir": "Aurangabad Airport (32 km).",
+      "nearestRailway": "Aurangabad (30 km)",
+      "nearestAirport": "Aurangabad Airport (32 km)"
+    },
+    "dressCode": "Traditional attire. Men must remove shirt inside sanctum.",
+    "entryFee": "Free",
+    "photoAllowed": false,
+    "prasad": "Belpatra, Panchamrit, Flowers",
+    "keywords": ["grishneshwar", "ghrishneshwar", "jyotirlinga", "ellora caves", "maharashtra", "aurangabad", "last jyotirlinga"],
+    "heroImagePrompt": "Grishneshwar temple in red stone near Ellora caves, intricate carvings on walls, pilgrims at sunset, UNESCO world heritage caves visible in background",
+    "galleryImagePrompts": [
+      "Grishneshwar temple red stone exterior with ornate carvings",
+      "Ellora Caves Kailasa temple near Grishneshwar",
+      "Temple interior with Shivalinga and priests",
+      "Aerial view of Grishneshwar and Ellora caves complex"
+    ]
+  }
+]

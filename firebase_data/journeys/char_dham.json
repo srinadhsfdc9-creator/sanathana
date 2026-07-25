@@ -1,0 +1,294 @@
+[
+  {
+    "id": "chardham_01_yamunotri",
+    "networkIndex": 1,
+    "deity": "Goddess Yamuna",
+    "deityCategory": "shakti",
+    "network": "char_dham",
+    "state": "Uttarakhand",
+    "city": "Uttarkashi",
+    "latitude": 31.014,
+    "longitude": 78.46,
+    "name": {
+      "en": "Yamunotri",
+      "te": "యమునోత్రి"
+    },
+    "shortDescription": {
+      "en": "The source of the Yamuna River and the seat of the Goddess Yamuna.",
+      "te": "యమునా నది జన్మస్థానం మరియు యమునా దేవి నివాసం."
+    },
+    "longDescription": {
+      "en": "Yamunotri is the source of the Yamuna River and the first stop in the Char Dham Yatra. It is located at an altitude of 3,293 meters in the Garhwal Himalayas. The temple is dedicated to Goddess Yamuna.",
+      "te": "యమునోత్రి యమునా నది జన్మస్థలం మరియు చార్ ధామ్ యాత్రలో మొదటి మజిలీ."
+    },
+    "history": {
+      "en": "The original temple was built by Maharani Gularia of Jaipur in the 19th century.",
+      "te": "అసలు ఆలయాన్ని 19వ శతాబ్దంలో జైపూర్ మహారాణి గులేరియా నిర్మించారు."
+    },
+    "spiritualSignificance": {
+      "en": "Bathing in the Yamuna is believed to protect one from untimely death.",
+      "te": "యమునా నదిలో స్నానం చేయడం వల్ల అకాల మరణం నుండి రక్షణ లభిస్తుందని నమ్ముతారు."
+    },
+    "timings": {
+      "morning": {
+        "open": "06:00",
+        "close": "12:00"
+      },
+      "evening": {
+        "open": "14:00",
+        "close": "20:00"
+      },
+      "aarti": [
+        "06:30",
+        "19:30"
+      ],
+      "specialDays": "Open May to November only. Closed in winter."
+    },
+    "bestTimeToVisit": {
+      "en": "May to June and September to October.",
+      "te": "మే నుండి జూన్ మరియు సెప్టెంబర్ నుండి అక్టోబర్."
+    },
+    "howToReach": {
+      "byRoad": "Trek of 6 km from Janki Chatti.",
+      "byTrain": "Dehradun railway station (175 km).",
+      "byAir": "Jolly Grant Airport Dehradun (195 km).",
+      "nearestRailway": "Dehradun (175 km)",
+      "nearestAirport": "Dehradun Airport (195 km)"
+    },
+    "dressCode": "Warm traditional attire.",
+    "entryFee": "Free",
+    "photoAllowed": true,
+    "prasad": "Rice cooked in Surya Kund hot spring",
+    "keywords": [
+      "yamunotri",
+      "char dham",
+      "yamuna",
+      "uttarakhand"
+    ],
+    "heroImagePrompt": "Yamunotri temple in the Himalayas",
+    "galleryImagePrompts": [
+      "Yamunotri temple in the Himalayas",
+      "Surya Kund hot spring Yamunotri"
+    ]
+  },
+  {
+    "id": "chardham_02_gangotri",
+    "networkIndex": 2,
+    "deity": "Goddess Ganga",
+    "deityCategory": "shakti",
+    "network": "char_dham",
+    "state": "Uttarakhand",
+    "city": "Uttarkashi",
+    "latitude": 30.9947,
+    "longitude": 78.9398,
+    "name": {
+      "en": "Gangotri",
+      "te": "గంగోత్రి"
+    },
+    "shortDescription": {
+      "en": "The origin of the holy River Ganga, dedicated to Goddess Ganga.",
+      "te": "పవిత్ర గంగా నది జన్మస్థానం, గంగా దేవికి అంకితం."
+    },
+    "longDescription": {
+      "en": "Gangotri is the origin of the River Ganga and seat of the goddess Ganga. The river is called Bhagirathi at the source and acquires the name Ganga from Devprayag onwards.",
+      "te": "గంగోత్రి గంగా నది జన్మస్థలం. ఇక్కడ నదిని భగీరథి అని పిలుస్తారు."
+    },
+    "history": {
+      "en": "The temple was built by the Gurkha general Amar Singh Thapa in the 18th century.",
+      "te": "ఈ ఆలయాన్ని 18వ శతాబ్దంలో గూర్ఖా జనరల్ అమర్ సింగ్ థాపా నిర్మించారు."
+    },
+    "spiritualSignificance": {
+      "en": "A dip in the holy waters of Gangotri is believed to cleanse one of all sins.",
+      "te": "గంగోత్రిలోని పవిత్ర జలాల్లో స్నానం చేస్తే పాపాలన్నీ తొలగిపోతాయని నమ్ముతారు."
+    },
+    "timings": {
+      "morning": {
+        "open": "06:15",
+        "close": "14:00"
+      },
+      "evening": {
+        "open": "15:00",
+        "close": "21:30"
+      },
+      "aarti": [
+        "07:00",
+        "19:00"
+      ],
+      "specialDays": "Open May to November only. Closed in winter."
+    },
+    "bestTimeToVisit": {
+      "en": "May to June and September to October.",
+      "te": "మే నుండి జూన్ మరియు సెప్టెంబర్ నుండి అక్టోబర్."
+    },
+    "howToReach": {
+      "byRoad": "Well connected by road to Uttarkashi and Rishikesh.",
+      "byTrain": "Rishikesh railway station (260 km).",
+      "byAir": "Jolly Grant Airport Dehradun (268 km).",
+      "nearestRailway": "Rishikesh (260 km)",
+      "nearestAirport": "Dehradun Airport (268 km)"
+    },
+    "dressCode": "Warm traditional attire.",
+    "entryFee": "Free",
+    "photoAllowed": true,
+    "prasad": "Gangajal, Sugar candies",
+    "keywords": [
+      "gangotri",
+      "char dham",
+      "ganga",
+      "uttarakhand"
+    ],
+    "heroImagePrompt": "Gangotri temple white granite structure",
+    "galleryImagePrompts": [
+      "Gangotri temple",
+      "Bhagirathi river at Gangotri"
+    ]
+  },
+  {
+    "id": "chardham_03_kedarnath",
+    "networkIndex": 3,
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "network": "char_dham",
+    "state": "Uttarakhand",
+    "city": "Kedarnath",
+    "latitude": 30.7352,
+    "longitude": 79.0669,
+    "name": {
+      "en": "Kedarnath",
+      "te": "కేదార్‌నాథ్"
+    },
+    "shortDescription": {
+      "en": "A revered Jyotirlinga and one of the Char Dham, dedicated to Lord Shiva.",
+      "te": "శివుడికి అంకితమైన పవిత్రమైన జ్యోతిర్లింగం మరియు చార్ ధామ్ లో ఒకటి."
+    },
+    "longDescription": {
+      "en": "Kedarnath is the highest among the 12 Jyotirlingas, dedicated to Lord Shiva. Situated at an altitude of 3,583 m near the Mandakini river.",
+      "te": "కేదార్‌నాథ్ 12 జ్యోతిర్లింగాలలో ఎత్తైనది, శివుడికి అంకితం చేయబడింది."
+    },
+    "history": {
+      "en": "The temple is believed to have been built by the Pandavas and revived by Adi Shankaracharya.",
+      "te": "ఈ ఆలయాన్ని పాండవులు నిర్మించారని, ఆది శంకరాచార్యులు పునరుద్ధరించారని నమ్ముతారు."
+    },
+    "spiritualSignificance": {
+      "en": "Kedarnath is part of the Panch Kedar and a powerful center for Shiva worship.",
+      "te": "కేదార్‌నాథ్ పంచ కేదార్‌లో భాగం మరియు శివారాధనకు శక్తివంతమైన కేంద్రం."
+    },
+    "timings": {
+      "morning": {
+        "open": "04:00",
+        "close": "15:00"
+      },
+      "evening": {
+        "open": "17:00",
+        "close": "21:00"
+      },
+      "aarti": [
+        "05:00",
+        "18:00"
+      ],
+      "specialDays": "Open May to November only. Closed in winter."
+    },
+    "bestTimeToVisit": {
+      "en": "May to June and September to October.",
+      "te": "మే నుండి జూన్ మరియు సెప్టెంబర్ నుండి అక్టోబర్."
+    },
+    "howToReach": {
+      "byRoad": "Trek of 16 km from Gaurikund.",
+      "byTrain": "Rishikesh railway station (216 km).",
+      "byAir": "Jolly Grant Airport Dehradun (238 km).",
+      "nearestRailway": "Rishikesh (216 km)",
+      "nearestAirport": "Dehradun Airport (238 km)"
+    },
+    "dressCode": "Warm traditional attire.",
+    "entryFee": "Free",
+    "photoAllowed": false,
+    "prasad": "Panchamrit, Bilva leaves",
+    "keywords": [
+      "kedarnath",
+      "char dham",
+      "shiva",
+      "jyotirlinga",
+      "uttarakhand"
+    ],
+    "heroImagePrompt": "Kedarnath temple with snow capped mountains",
+    "galleryImagePrompts": [
+      "Kedarnath temple",
+      "Mandakini river"
+    ]
+  },
+  {
+    "id": "chardham_04_badrinath",
+    "networkIndex": 4,
+    "deity": "Vishnu",
+    "deityCategory": "vishnu",
+    "network": "char_dham",
+    "state": "Uttarakhand",
+    "city": "Badrinath",
+    "latitude": 30.7433,
+    "longitude": 79.4938,
+    "name": {
+      "en": "Badrinath",
+      "te": "బద్రీనాథ్"
+    },
+    "shortDescription": {
+      "en": "The sacred abode of Lord Vishnu in the Garhwal Himalayas.",
+      "te": "గర్వాల్ హిమాలయాలలో విష్ణువుకు అంకితమైన పవిత్ర స్థలం."
+    },
+    "longDescription": {
+      "en": "Badrinath is one of the four sacred Char Dham sites and one of the 108 Divya Desams. Located on the banks of the Alaknanda River between the Nar and Narayana mountain ranges, it enshrines Lord Vishnu in the form of Badrinarayan.",
+      "te": "బద్రీనాథ్ నాలుగు పవిత్ర చార్ ధామ్ స్థలాలలో ఒకటి. అలకనంద నదీ తీరంలో నర మరియు నారాయణ పర్వత శ్రేణుల మధ్య ఉంది."
+    },
+    "history": {
+      "en": "Established by Adi Shankaracharya in the 8th century CE.",
+      "te": "8వ శతాబ్దంలో ఆది శంకరాచార్యులు స్థాపించారు."
+    },
+    "spiritualSignificance": {
+      "en": "Badrinath is believed to grant liberation. The Tapt Kund hot spring near the temple is sacred.",
+      "te": "బద్రీనాథ్ ముక్తిని ప్రసాదిస్తుందని నమ్ముతారు."
+    },
+    "timings": {
+      "morning": {
+        "open": "04:30",
+        "close": "13:00"
+      },
+      "evening": {
+        "open": "16:00",
+        "close": "21:00"
+      },
+      "aarti": [
+        "04:30",
+        "19:00"
+      ],
+      "specialDays": "Open May to November only. Closed in winter."
+    },
+    "bestTimeToVisit": {
+      "en": "May to June and September to October.",
+      "te": "మే నుండి జూన్ మరియు సెప్టెంబర్ నుండి అక్టోబర్."
+    },
+    "howToReach": {
+      "byRoad": "Connected to Rishikesh (295 km) by road via Joshimath.",
+      "byTrain": "Rishikesh railway station (295 km).",
+      "byAir": "Jolly Grant Airport Dehradun (317 km).",
+      "nearestRailway": "Rishikesh (295 km)",
+      "nearestAirport": "Dehradun Airport (317 km)"
+    },
+    "dressCode": "Warm traditional attire.",
+    "entryFee": "Free",
+    "photoAllowed": false,
+    "prasad": "Tulsi mala, Panchamrit, Chana dal",
+    "keywords": [
+      "badrinath",
+      "char dham",
+      "vishnu",
+      "uttarakhand",
+      "alaknanda"
+    ],
+    "heroImagePrompt": "Badrinath temple colorful facade with snow-capped Neelkanth peak behind, Alaknanda river, pilgrims at Tapt Kund",
+    "galleryImagePrompts": [
+      "Badrinath temple colorful entrance gate",
+      "Neelkanth peak behind Badrinath",
+      "Tapt Kund hot spring with pilgrims",
+      "Alaknanda river at Badrinath"
+    ]
+  }
+]

@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanatana Darshan — Theme Selector</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Philosopher:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #080808;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    padding: 40px 20px;
+  }
+
+  h1 {
+    text-align: center;
+    font-family: 'Cinzel', serif;
+    font-size: 22px;
+    color: #D4AF37;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+  }
+  .subtitle {
+    text-align: center;
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 48px;
+    letter-spacing: 1px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 32px;
+    max-width: 1300px;
+    margin: 0 auto;
+  }
+
+  .theme-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .theme-label {
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  /* ── Phone Frame ── */
+  .phone {
+    width: 280px;
+    height: 580px;
+    border-radius: 36px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.7), 0 0 0 2px rgba(255,255,255,0.08);
+    flex-shrink: 0;
+  }
+
+  .screen {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* Hero Banner */
+  .hero {
+    position: relative;
+    height: 240px;
+    flex-shrink: 0;
+    overflow: hidden;
+  }
+  .hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .hero-gradient {
+    position: absolute;
+    inset: 0;
+  }
+  .hero-topbar {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    right: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: 'Cinzel', serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+  }
+  .logo-icon { font-size: 16px; }
+  .notif-btn {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+  }
+
+  .hero-content {
+    position: absolute;
+    bottom: 14px;
+    left: 14px;
+    right: 14px;
+  }
+  .tag-pill {
+    display: inline-block;
+    padding: 2px 9px;
+    border-radius: 12px;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+  }
+  .hero-title {
+    font-family: 'Philosopher', serif;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.1;
+    color: #fff;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+    margin-bottom: 3px;
+  }
+  .hero-subtitle {
+    font-size: 9px;
+    color: rgba(255,255,255,0.8);
+    font-style: italic;
+    margin-bottom: 8px;
+  }
+  .hero-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .explore-btn {
+    padding: 5px 14px;
+    border-radius: 16px;
+    font-size: 9px;
+    font-weight: 700;
+    color: #000;
+    letter-spacing: 0.3px;
+  }
+  .om-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    border-width: 1px;
+    border-style: solid;
+  }
+
+  .dots {
+    position: absolute;
+    bottom: 48px;
+    left: 0; right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+  }
+  .dot { height: 4px; border-radius: 2px; }
+
+  /* Body content */
+  .body {
+    flex: 1;
+    overflow: hidden;
+    padding: 8px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .card {
+    border-radius: 10px;
+    padding: 10px 12px;
+    border-width: 1px;
+    border-style: solid;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .card-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    flex-shrink: 0;
+  }
+  .card-title { font-size: 10px; font-weight: 700; margin-bottom: 2px; }
+  .card-sub { font-size: 8px; opacity: 0.6; }
+  .card-arrow { margin-left: auto; font-size: 11px; opacity: 0.6; }
+
+  .sloka-card {
+    border-radius: 10px;
+    padding: 10px 12px;
+    border-width: 1px;
+    border-style: solid;
+    flex: 1;
+  }
+  .sloka-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+  }
+  .sloka-tag {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 9px;
+    font-weight: 700;
+  }
+  .sloka-badge {
+    padding: 2px 7px;
+    border-radius: 8px;
+    font-size: 7px;
+    font-weight: 700;
+    border-width: 1px;
+    border-style: solid;
+  }
+  .sloka-text {
+    font-size: 12px;
+    text-align: center;
+    padding: 4px 0;
+    letter-spacing: 0.5px;
+  }
+
+  /* Bottom Nav */
+  .nav {
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border-top-width: 1px;
+    border-top-style: solid;
+    flex-shrink: 0;
+    position: relative;
+  }
+  .nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    font-size: 7px;
+    font-weight: 500;
+    opacity: 0.5;
+  }
+  .nav-item.active { opacity: 1; }
+  .nav-icon { font-size: 16px; }
+  .nav-om {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-top: -18px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+    flex-shrink: 0;
+  }
+
+  .select-btn {
+    padding: 10px 28px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.15s, box-shadow 0.15s;
+    font-family: 'Cinzel', serif;
+  }
+  .select-btn:hover { transform: scale(1.05); }
+
+  /* ── THEME 1: Current (Black + Gold) ── */
+  .t0 .screen { background: #0A0A0A; }
+  .t0 .hero-gradient { background: linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(0,0,0,0.45), #0A0A0A); }
+  .t0 .logo { color: #D4AF37; }
+  .t0 .notif-btn { background: rgba(255,255,255,0.1); }
+  .t0 .tag-pill { background: rgba(212,175,55,0.2); color: #D4AF37; border: 1px solid rgba(212,175,55,0.5); }
+  .t0 .explore-btn { background: #D4AF37; }
+  .t0 .om-btn { background: rgba(22,22,22,0.8); border-color: #D4AF37; color: #D4AF37; }
+  .t0 .dot:first-child { width: 16px; background: #D4AF37; }
+  .t0 .dot { width: 4px; background: rgba(255,255,255,0.3); }
+  .t0 .body { background: #0A0A0A; }
+  .t0 .card { background: #161616; border-color: rgba(212,175,55,0.2); }
+  .t0 .card-icon { background: rgba(212,175,55,0.1); color: #D4AF37; }
+  .t0 .card-title { color: #D4AF37; }
+  .t0 .card-sub { color: #F5F1E8; }
+  .t0 .sloka-card { background: #161616; border-color: rgba(212,175,55,0.2); }
+  .t0 .sloka-tag { color: #D4AF37; }
+  .t0 .sloka-badge { background: rgba(212,175,55,0.1); color: #D4AF37; border-color: rgba(212,175,55,0.4); }
+  .t0 .sloka-text { color: #F5F1E8; }
+  .t0 .nav { background: #0A0A0A; border-top-color: rgba(212,175,55,0.15); }
+  .t0 .nav-item { color: #F5F1E8; }
+  .t0 .nav-item.active { color: #D4AF37; }
+  .t0 .nav-om { background: #D4AF37; color: #000; }
+  .t0 .select-btn { background: #D4AF37; color: #000; box-shadow: 0 4px 16px rgba(212,175,55,0.4); }
+  .t0-label { color: #D4AF37; }
+
+  /* ── THEME 2: Saffron Sunrise ── */
+  .t1 .screen { background: #180810; }
+  .t1 .hero-gradient { background: linear-gradient(to bottom, rgba(24,8,16,0.15), rgba(24,8,16,0.5), #180810); }
+  .t1 .logo { color: #FF8C42; }
+  .t1 .notif-btn { background: rgba(255,140,66,0.15); }
+  .t1 .tag-pill { background: rgba(255,107,0,0.2); color: #FF8C42; border: 1px solid rgba(255,107,0,0.5); }
+  .t1 .explore-btn { background: linear-gradient(135deg, #FF6B00, #FF8C42); }
+  .t1 .om-btn { background: rgba(30,10,18,0.85); border-color: #FF8C42; color: #FF8C42; }
+  .t1 .dot:first-child { width: 16px; background: #FF6B00; }
+  .t1 .dot { width: 4px; background: rgba(255,255,255,0.25); }
+  .t1 .body { background: #180810; }
+  .t1 .card { background: #2A0F1C; border-color: rgba(255,107,0,0.25); }
+  .t1 .card-icon { background: rgba(255,107,0,0.15); color: #FF8C42; }
+  .t1 .card-title { color: #FF8C42; }
+  .t1 .card-sub { color: #F5DDD5; }
+  .t1 .sloka-card { background: #2A0F1C; border-color: rgba(255,107,0,0.2); }
+  .t1 .sloka-tag { color: #FF8C42; }
+  .t1 .sloka-badge { background: rgba(255,107,0,0.12); color: #FF8C42; border-color: rgba(255,107,0,0.4); }
+  .t1 .sloka-text { color: #F5DDD5; }
+  .t1 .nav { background: #180810; border-top-color: rgba(255,107,0,0.15); }
+  .t1 .nav-item { color: #F5DDD5; }
+  .t1 .nav-item.active { color: #FF8C42; }
+  .t1 .nav-om { background: linear-gradient(135deg, #FF6B00, #FF8C42); color: #fff; }
+  .t1 .select-btn { background: linear-gradient(135deg, #FF6B00, #FF8C42); color: #fff; box-shadow: 0 4px 20px rgba(255,107,0,0.45); }
+  .t1-label { color: #FF8C42; }
+
+  /* ── THEME 3: Sacred Violet ── */
+  .t2 .screen { background: #0D0B1E; }
+  .t2 .hero-gradient { background: linear-gradient(to bottom, rgba(13,11,30,0.1), rgba(13,11,30,0.5), #0D0B1E); }
+  .t2 .logo { color: #A89BF8; }
+  .t2 .notif-btn { background: rgba(124,111,247,0.15); }
+  .t2 .tag-pill { background: rgba(124,111,247,0.2); color: #A89BF8; border: 1px solid rgba(124,111,247,0.5); }
+  .t2 .explore-btn { background: linear-gradient(135deg, #7C6FF7, #A89BF8); }
+  .t2 .om-btn { background: rgba(19,16,46,0.85); border-color: #FFD700; color: #FFD700; }
+  .t2 .dot:first-child { width: 16px; background: #7C6FF7; }
+  .t2 .dot { width: 4px; background: rgba(255,255,255,0.25); }
+  .t2 .body { background: #0D0B1E; }
+  .t2 .card { background: #13102E; border-color: rgba(124,111,247,0.25); }
+  .t2 .card-icon { background: rgba(124,111,247,0.15); color: #A89BF8; }
+  .t2 .card-title { color: #A89BF8; }
+  .t2 .card-sub { color: #E8E4FF; }
+  .t2 .sloka-card { background: #13102E; border-color: rgba(124,111,247,0.2); }
+  .t2 .sloka-tag { color: #FFD700; }
+  .t2 .sloka-badge { background: rgba(255,215,0,0.1); color: #FFD700; border-color: rgba(255,215,0,0.35); }
+  .t2 .sloka-text { color: #E8E4FF; }
+  .t2 .nav { background: #0D0B1E; border-top-color: rgba(124,111,247,0.15); }
+  .t2 .nav-item { color: #E8E4FF; }
+  .t2 .nav-item.active { color: #A89BF8; }
+  .t2 .nav-om { background: linear-gradient(135deg, #7C6FF7, #A89BF8); color: #fff; }
+  .t2 .select-btn { background: linear-gradient(135deg, #7C6FF7, #A89BF8); color: #fff; box-shadow: 0 4px 20px rgba(124,111,247,0.45); }
+  .t2-label { color: #A89BF8; }
+
+  /* ── THEME 4: Kailash Blue ── */
+  .t3 .screen { background: #050D1A; }
+  .t3 .hero-gradient { background: linear-gradient(to bottom, rgba(5,13,26,0.1), rgba(5,13,26,0.5), #050D1A); }
+  .t3 .logo { color: #4FC3F7; }
+  .t3 .notif-btn { background: rgba(79,195,247,0.12); }
+  .t3 .tag-pill { background: rgba(79,195,247,0.15); color: #4FC3F7; border: 1px solid rgba(79,195,247,0.45); }
+  .t3 .explore-btn { background: linear-gradient(135deg, #0288D1, #4FC3F7); }
+  .t3 .om-btn { background: rgba(10,22,40,0.85); border-color: #FFD700; color: #FFD700; }
+  .t3 .dot:first-child { width: 16px; background: #4FC3F7; }
+  .t3 .dot { width: 4px; background: rgba(255,255,255,0.25); }
+  .t3 .body { background: #050D1A; }
+  .t3 .card { background: #0A1628; border-color: rgba(79,195,247,0.2); }
+  .t3 .card-icon { background: rgba(79,195,247,0.12); color: #4FC3F7; }
+  .t3 .card-title { color: #4FC3F7; }
+  .t3 .card-sub { color: #E0F7FF; }
+  .t3 .sloka-card { background: #0A1628; border-color: rgba(79,195,247,0.15); }
+  .t3 .sloka-tag { color: #FFD700; }
+  .t3 .sloka-badge { background: rgba(255,215,0,0.1); color: #FFD700; border-color: rgba(255,215,0,0.35); }
+  .t3 .sloka-text { color: #E0F7FF; }
+  .t3 .nav { background: #050D1A; border-top-color: rgba(79,195,247,0.12); }
+  .t3 .nav-item { color: #E0F7FF; }
+  .t3 .nav-item.active { color: #4FC3F7; }
+  .t3 .nav-om { background: linear-gradient(135deg, #0288D1, #4FC3F7); color: #fff; }
+  .t3 .select-btn { background: linear-gradient(135deg, #0288D1, #4FC3F7); color: #fff; box-shadow: 0 4px 20px rgba(79,195,247,0.4); }
+  .t3-label { color: #4FC3F7; }
+
+  /* ── THEME 5: Temple Bronze ── */
+  .t4 .screen { background: #100804; }
+  .t4 .hero-gradient { background: linear-gradient(to bottom, rgba(16,8,4,0.1), rgba(16,8,4,0.5), #100804); }
+  .t4 .logo { color: #D4845A; }
+  .t4 .notif-btn { background: rgba(184,115,51,0.15); }
+  .t4 .tag-pill { background: rgba(184,115,51,0.2); color: #D4845A; border: 1px solid rgba(184,115,51,0.5); }
+  .t4 .explore-btn { background: linear-gradient(135deg, #B87333, #D4845A); }
+  .t4 .om-btn { background: rgba(24,12,4,0.85); border-color: #FFC107; color: #FFC107; }
+  .t4 .dot:first-child { width: 16px; background: #B87333; }
+  .t4 .dot { width: 4px; background: rgba(255,255,255,0.2); }
+  .t4 .body { background: #100804; }
+  .t4 .card { background: #1E1008; border-color: rgba(184,115,51,0.25); }
+  .t4 .card-icon { background: rgba(184,115,51,0.15); color: #D4845A; }
+  .t4 .card-title { color: #D4845A; }
+  .t4 .card-sub { color: #F5E8DC; }
+  .t4 .sloka-card { background: #1E1008; border-color: rgba(184,115,51,0.2); }
+  .t4 .sloka-tag { color: #FFC107; }
+  .t4 .sloka-badge { background: rgba(255,193,7,0.1); color: #FFC107; border-color: rgba(255,193,7,0.35); }
+  .t4 .sloka-text { color: #F5E8DC; }
+  .t4 .nav { background: #100804; border-top-color: rgba(184,115,51,0.15); }
+  .t4 .nav-item { color: #F5E8DC; }
+  .t4 .nav-item.active { color: #D4845A; }
+  .t4 .nav-om { background: linear-gradient(135deg, #B87333, #D4845A); color: #fff; }
+  .t4 .select-btn { background: linear-gradient(135deg, #B87333, #D4845A); color: #fff; box-shadow: 0 4px 20px rgba(184,115,51,0.45); }
+  .t4-label { color: #D4845A; }
+
+  /* hero bg images from generated banner */
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background-image: url('https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=400&q=80');
+    background-size: cover;
+    background-position: center top;
+  }
+</style>
+</head>
+<body>
+
+<h1>🛕 SANATANA DARSHAN</h1>
+<p class="subtitle">SELECT YOUR UI THEME — CLICK "SELECT" TO CONFIRM YOUR CHOICE</p>
+
+<div class="grid">
+
+  <!-- THEME 0: Current -->
+  <div class="theme-card">
+    <div class="theme-label t0-label">Current — Black Gold</div>
+    <div class="phone t0">
+      <div class="screen">
+        <div class="hero">
+          <div class="hero-bg"></div>
+          <div class="hero-gradient"></div>
+          <div class="hero-topbar">
+            <div class="logo"><span class="logo-icon">🏛</span> SANATANA DARSHAN</div>
+            <div class="notif-btn">🔔</div>
+          </div>
+          <div class="hero-content">
+            <div class="tag-pill">JYOTIRLINGA</div>
+            <div class="hero-title">Kedarnath</div>
+            <div class="hero-subtitle">Snow peaks, moonlight & glowing temple lamps</div>
+            <div class="hero-actions">
+              <div class="explore-btn">Explore →</div>
+              <div class="om-btn">ॐ</div>
+            </div>
+          </div>
+          <div class="dots">
+            <div class="dot" style="width:16px;background:#D4AF37"></div>
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+        <div class="body">
+          <div class="card">
+            <div class="card-icon">🖼</div>
+            <div>
+              <div class="card-title">Daily Darshan</div>
+              <div class="card-sub">Begin your day with divine blessings</div>
+            </div>
+            <div class="card-arrow">›</div>
+          </div>
+          <div class="sloka-card">
+            <div class="sloka-top">
+              <div class="sloka-tag">ॐ Today's Sloka</div>
+              <div class="sloka-badge">Gayatri Mantra</div>
+            </div>
+            <div class="sloka-text">ॐ भूर्भुवः स्वः</div>
+          </div>
+        </div>
+        <div class="nav">
+          <div class="nav-item active"><div class="nav-icon">🏠</div>Home</div>
+          <div class="nav-item"><div class="nav-icon">🧭</div>Explore</div>
+          <div class="nav-om">ॐ</div>
+          <div class="nav-item"><div class="nav-icon">♡</div>Favorites</div>
+          <div class="nav-item"><div class="nav-icon">👤</div>Profile</div>
+        </div>
+      </div>
+    </div>
+    <button class="select-btn" onclick="select(0)" style="background:#D4AF37;color:#000;box-shadow:0 4px 16px rgba(212,175,55,0.4)">SELECT</button>
+  </div>
+
+  <!-- THEME 1: Saffron Sunrise -->
+  <div class="theme-card">
+    <div class="theme-label t1-label">🔥 Saffron Sunrise</div>
+    <div class="phone t1">
+      <div class="screen">
+        <div class="hero">
+          <div class="hero-bg"></div>
+          <div class="hero-gradient"></div>
+          <div class="hero-topbar">
+            <div class="logo"><span class="logo-icon">🏛</span> SANATANA DARSHAN</div>
+            <div class="notif-btn">🔔</div>
+          </div>
+          <div class="hero-content">
+            <div class="tag-pill">JYOTIRLINGA</div>
+            <div class="hero-title">Kedarnath</div>
+            <div class="hero-subtitle">Snow peaks, moonlight & glowing temple lamps</div>
+            <div class="hero-actions">
+              <div class="explore-btn">Explore →</div>
+              <div class="om-btn">ॐ</div>
+            </div>
+          </div>
+          <div class="dots">
+            <div class="dot" style="width:16px;background:#FF6B00"></div>
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+        <div class="body">
+          <div class="card">
+            <div class="card-icon">🖼</div>
+            <div>
+              <div class="card-title">Daily Darshan</div>
+              <div class="card-sub">Begin your day with divine blessings</div>
+            </div>
+            <div class="card-arrow" style="color:#FF8C42">›</div>
+          </div>
+          <div class="sloka-card">
+            <div class="sloka-top">
+              <div class="sloka-tag">ॐ Today's Sloka</div>
+              <div class="sloka-badge">Gayatri Mantra</div>
+            </div>
+            <div class="sloka-text">ॐ भूर्भुवः स्वः</div>
+          </div>
+        </div>
+        <div class="nav">
+          <div class="nav-item active"><div class="nav-icon">🏠</div>Home</div>
+          <div class="nav-item"><div class="nav-icon">🧭</div>Explore</div>
+          <div class="nav-om">ॐ</div>
+          <div class="nav-item"><div class="nav-icon">♡</div>Favorites</div>
+          <div class="nav-item"><div class="nav-icon">👤</div>Profile</div>
+        </div>
+      </div>
+    </div>
+    <button class="select-btn" onclick="select(1)">SELECT</button>
+  </div>
+
+  <!-- THEME 2: Sacred Violet -->
+  <div class="theme-card">
+    <div class="theme-label t2-label">💜 Sacred Violet</div>
+    <div class="phone t2">
+      <div class="screen">
+        <div class="hero">
+          <div class="hero-bg"></div>
+          <div class="hero-gradient"></div>
+          <div class="hero-topbar">
+            <div class="logo"><span class="logo-icon">🏛</span> SANATANA DARSHAN</div>
+            <div class="notif-btn">🔔</div>
+          </div>
+          <div class="hero-content">
+            <div class="tag-pill">JYOTIRLINGA</div>
+            <div class="hero-title">Kedarnath</div>
+            <div class="hero-subtitle">Snow peaks, moonlight & glowing temple lamps</div>
+            <div class="hero-actions">
+              <div class="explore-btn">Explore →</div>
+              <div class="om-btn">ॐ</div>
+            </div>
+          </div>
+          <div class="dots">
+            <div class="dot" style="width:16px;background:#7C6FF7"></div>
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+        <div class="body">
+          <div class="card">
+            <div class="card-icon">🖼</div>
+            <div>
+              <div class="card-title">Daily Darshan</div>
+              <div class="card-sub">Begin your day with divine blessings</div>
+            </div>
+            <div class="card-arrow" style="color:#A89BF8">›</div>
+          </div>
+          <div class="sloka-card">
+            <div class="sloka-top">
+              <div class="sloka-tag">ॐ Today's Sloka</div>
+              <div class="sloka-badge">Gayatri Mantra</div>
+            </div>
+            <div class="sloka-text">ॐ भूर्भुवः स्वः</div>
+          </div>
+        </div>
+        <div class="nav">
+          <div class="nav-item active"><div class="nav-icon">🏠</div>Home</div>
+          <div class="nav-item"><div class="nav-icon">🧭</div>Explore</div>
+          <div class="nav-om">ॐ</div>
+          <div class="nav-item"><div class="nav-icon">♡</div>Favorites</div>
+          <div class="nav-item"><div class="nav-icon">👤</div>Profile</div>
+        </div>
+      </div>
+    </div>
+    <button class="select-btn" onclick="select(2)">SELECT</button>
+  </div>
+
+  <!-- THEME 3: Kailash Blue -->
+  <div class="theme-card">
+    <div class="theme-label t3-label">🌊 Kailash Blue</div>
+    <div class="phone t3">
+      <div class="screen">
+        <div class="hero">
+          <div class="hero-bg"></div>
+          <div class="hero-gradient"></div>
+          <div class="hero-topbar">
+            <div class="logo"><span class="logo-icon">🏛</span> SANATANA DARSHAN</div>
+            <div class="notif-btn">🔔</div>
+          </div>
+          <div class="hero-content">
+            <div class="tag-pill">JYOTIRLINGA</div>
+            <div class="hero-title">Kedarnath</div>
+            <div class="hero-subtitle">Snow peaks, moonlight & glowing temple lamps</div>
+            <div class="hero-actions">
+              <div class="explore-btn">Explore →</div>
+              <div class="om-btn">ॐ</div>
+            </div>
+          </div>
+          <div class="dots">
+            <div class="dot" style="width:16px;background:#4FC3F7"></div>
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+        <div class="body">
+          <div class="card">
+            <div class="card-icon">🖼</div>
+            <div>
+              <div class="card-title">Daily Darshan</div>
+              <div class="card-sub">Begin your day with divine blessings</div>
+            </div>
+            <div class="card-arrow" style="color:#4FC3F7">›</div>
+          </div>
+          <div class="sloka-card">
+            <div class="sloka-top">
+              <div class="sloka-tag">ॐ Today's Sloka</div>
+              <div class="sloka-badge">Gayatri Mantra</div>
+            </div>
+            <div class="sloka-text">ॐ भूर्भुवः स्वः</div>
+          </div>
+        </div>
+        <div class="nav">
+          <div class="nav-item active"><div class="nav-icon">🏠</div>Home</div>
+          <div class="nav-item"><div class="nav-icon">🧭</div>Explore</div>
+          <div class="nav-om">ॐ</div>
+          <div class="nav-item"><div class="nav-icon">♡</div>Favorites</div>
+          <div class="nav-item"><div class="nav-icon">👤</div>Profile</div>
+        </div>
+      </div>
+    </div>
+    <button class="select-btn" onclick="select(3)">SELECT</button>
+  </div>
+
+  <!-- THEME 4: Temple Bronze -->
+  <div class="theme-card">
+    <div class="theme-label t4-label">🥉 Temple Bronze</div>
+    <div class="phone t4">
+      <div class="screen">
+        <div class="hero">
+          <div class="hero-bg"></div>
+          <div class="hero-gradient"></div>
+          <div class="hero-topbar">
+            <div class="logo"><span class="logo-icon">🏛</span> SANATANA DARSHAN</div>
+            <div class="notif-btn">🔔</div>
+          </div>
+          <div class="hero-content">
+            <div class="tag-pill">JYOTIRLINGA</div>
+            <div class="hero-title">Kedarnath</div>
+            <div class="hero-subtitle">Snow peaks, moonlight & glowing temple lamps</div>
+            <div class="hero-actions">
+              <div class="explore-btn">Explore →</div>
+              <div class="om-btn">ॐ</div>
+            </div>
+          </div>
+          <div class="dots">
+            <div class="dot" style="width:16px;background:#B87333"></div>
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+        <div class="body">
+          <div class="card">
+            <div class="card-icon">🖼</div>
+            <div>
+              <div class="card-title">Daily Darshan</div>
+              <div class="card-sub">Begin your day with divine blessings</div>
+            </div>
+            <div class="card-arrow" style="color:#D4845A">›</div>
+          </div>
+          <div class="sloka-card">
+            <div class="sloka-top">
+              <div class="sloka-tag">ॐ Today's Sloka</div>
+              <div class="sloka-badge">Gayatri Mantra</div>
+            </div>
+            <div class="sloka-text">ॐ भूर्भुवः स्वः</div>
+          </div>
+        </div>
+        <div class="nav">
+          <div class="nav-item active"><div class="nav-icon">🏠</div>Home</div>
+          <div class="nav-item"><div class="nav-icon">🧭</div>Explore</div>
+          <div class="nav-om">ॐ</div>
+          <div class="nav-item"><div class="nav-icon">♡</div>Favorites</div>
+          <div class="nav-item"><div class="nav-icon">👤</div>Profile</div>
+        </div>
+      </div>
+    </div>
+    <button class="select-btn" onclick="select(4)">SELECT</button>
+  </div>
+
+</div>
+
+<div id="result" style="text-align:center;margin-top:48px;font-family:'Cinzel',serif;font-size:16px;color:#fff;display:none;">
+  ✅ <span id="result-text"></span> — Tell the AI to apply this theme!
+</div>
+
+<script>
+  const names = [
+    'Current Black Gold (keep as is)',
+    'Saffron Sunrise 🔥',
+    'Sacred Violet 💜',
+    'Kailash Blue 🌊',
+    'Temple Bronze 🥉'
+  ];
+  function select(n) {
+    const el = document.getElementById('result');
+    document.getElementById('result-text').textContent = 'You selected: ' + names[n];
+    el.style.display = 'block';
+    el.scrollIntoView({ behavior: 'smooth' });
+  }
+</script>
+</body>
+</html>

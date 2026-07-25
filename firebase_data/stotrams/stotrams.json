@@ -1,0 +1,1047 @@
+[
+  {
+    "id": "stotram_001_ganesha_pancharatnam",
+    "title": {
+      "en": "Sree Maha Ganesha Pancharatnam",
+      "te": "శ్రీ మహా గణేశ పంచరత్నం"
+    },
+    "deity": "Ganesha",
+    "deityCategory": "ganesha",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "mudākarātta mōdakaṃ sadā vimukti sādhakam ।\nkaḻādharāvataṃsakaṃ vilāsilōka rakṣakam ।\nanāyakaika nāyakaṃ vināśitēbha daityakam ।\nnatāśubhāśu nāśakaṃ namāmi taṃ vināyakam ॥ 1 ॥",
+    "explanation": {
+      "te": "ఈ శ్లోకాన్ని సాక్షాత్తూ ఆది శంకరాచార్యులు వారు రచించారు. దీని అర్థం ఏమిటంటే: చేతిలో ఆనందంగా మోదకాన్ని పట్టుకున్నవాడు, భక్తులకు ఎల్లప్పుడూ ముక్తిని ప్రసాదించేవాడు, శివుని వలె తలపై చంద్రవంకను అలంకారంగా ధరించినవాడు, మరియు ఈ విశాల ప్రపంచాన్ని రక్షించేవాడు. ఎవరికీ నాయకుడు లేని వారికి తనే ఏకైక నాయకుడు, గజాసురుడు అనే రాక్షసుడిని సంహరించినవాడు. తనను నమ్మిన భక్తుల కష్టాలను, పాపాలను తక్షణమే నాశనం చేసే ఆ వినాయకుడికి నేను మనస్ఫూర్తిగా నమస్కరిస్తున్నాను.",
+      "en": "Composed by Adi Shankaracharya, this hymn praises Lord Ganesha who joyfully holds a sweet, wears a crescent moon, and protects the world."
+    },
+    "benefits": {
+      "te": "దీన్ని ప్రతిరోజూ ఉదయం పఠించడం వల్ల జీవితంలో ఎదురయ్యే అడ్డంకులన్నీ తొలగిపోయి, విజయం, ఆయురారోగ్యాలు సిద్ధిస్తాయి."
+    },
+    "tags": [
+      "ganesha",
+      "pancharatnam",
+      "success",
+      "obstacles"
+    ],
+    "heroImagePrompt": "Lord Ganesha joyfully holding a modaka sweet, crescent moon on his head, radiant divine aura"
+  },
+  {
+    "id": "stotram_002_lingashtakam",
+    "title": {
+      "en": "Sree Lingashtakam",
+      "te": "శ్రీ లింగాష్టకం"
+    },
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "brahma murāri surārcita liṅgaṃ\nnirmala bhāsita śōbhita liṅgam ।\njanmaja duḥkha vināśaka liṅgaṃ\ntat praṇamāmi sadā śiva liṅgam ॥ 1 ॥",
+    "explanation": {
+      "te": "ఆది శంకరాచార్యులు రచించిన అత్యంత ప్రసిద్ధ శివ స్తోత్రం ఇది. బ్రహ్మ, విష్ణువు (మురారి), మరియు సమస్త దేవతలచే పూజించబడే పరమ పవిత్రమైన శివలింగం. స్వచ్ఛమైన తేజస్సుతో ప్రకాశిస్తూ, జన్మజన్మల నుండి వస్తున్న దుఃఖాలను, పాపాలను సమూలంగా నాశనం చేసే ఆ సదాశివ లింగానికి నేను నమస్కరిస్తున్నాను అని దీని భావం. శివుడు నిరాకారుడు, ఆ నిరాకార పరమాత్మకు ప్రతిరూపమే ఈ లింగం.",
+      "en": "A hymn to Lord Shiva in the form of the Linga, worshipped by Brahma and Vishnu, which destroys the sorrows of rebirth."
+    },
+    "benefits": {
+      "te": "శివలింగానికి అభిషేకం చేస్తూ ఈ అష్టకాన్ని పఠిస్తే మనశ్శాంతి, శివానుగ్రహం కలుగుతాయి."
+    },
+    "tags": [
+      "shiva",
+      "lingashtakam",
+      "peace",
+      "devotion"
+    ],
+    "heroImagePrompt": "A glowing Shiva Linga being worshipped with bilva leaves and water, ethereal dark background"
+  },
+  {
+    "id": "stotram_003_achyutashtakam",
+    "title": {
+      "en": "Sree Achyutashtakam",
+      "te": "శ్రీ అచ్యుతాష్టకం"
+    },
+    "deity": "Vishnu",
+    "deityCategory": "vishnu",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "acyutaṃ kēśavaṃ rāmanārāyaṇaṃ\nkṛṣṇadāmōdaraṃ vāsudēvaṃ harim ।\nśrīdharaṃ mādhavaṃ gōpikāvallabhaṃ\njānakīnāyakaṃ rāmacandraṃ bhajē ॥ 1 ॥",
+    "explanation": {
+      "te": "శ్రీ మహావిష్ణువు నామాల విశిష్టతను తెలిపే మధురమైన స్తోత్రం. ఎన్నటికీ నాశనం లేనివాడు (అచ్యుతుడు), కేశి అనే రాక్షసుడిని చంపినవాడు (కేశవుడు), రాముడు, నారాయణుడు, దామోదరుడు, వసుదేవ కుమారుడు (కృష్ణుడు), పాపాలను హరించేవాడు (హరి). సిరుల తల్లి లక్ష్మీదేవిని వక్షస్థలంలో ధరించినవాడు (శ్రీధరుడు), గోపికల ప్రాణనాథుడు, సీతాదేవికి పతి అయిన ఆ శ్రీరామచంద్రుడిని నేను సదా సేవిస్తున్నాను.",
+      "en": "A sweet hymn composed by Adi Shankaracharya strings together the beautiful names of Lord Vishnu, Rama, and Krishna."
+    },
+    "benefits": {
+      "te": "ఈ స్తోత్ర పఠనం వల్ల విష్ణుమూర్తి యొక్క సంపూర్ణ అనుగ్రహం మరియు మనస్సుకు ప్రశాంతత లభిస్తాయి."
+    },
+    "tags": [
+      "vishnu",
+      "krishna",
+      "rama",
+      "achyutashtakam"
+    ],
+    "heroImagePrompt": "Lord Vishnu resting on Adisesha with Goddess Lakshmi, cosmic ocean, divine peace"
+  },
+  {
+    "id": "stotram_004_shiva_tandava",
+    "title": {
+      "en": "Shiva Tandava Stotram",
+      "te": "శివ తాండవ స్తోత్రం"
+    },
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "jaṭāṭavīgalajjala pravāhapāvitasthalē\ngalē̕valambya lambitāṃ bhujaṅgatuṅgamālikām ।\nḍamaḍḍamaḍḍamaḍḍaman ninādavaḍḍamarvayaṃ\ncakāra caṇḍatāṇḍavaṃ tanōtu naḥ śivaḥ śivam ॥ 1 ॥",
+    "explanation": {
+      "te": "ఈ గంభీరమైన స్తోత్రాన్ని లంకాధిపతి అయిన రావణాసురుడు రచించాడు. రావణుడు కైలాస పర్వతాన్ని ఎత్తడానికి ప్రయత్నించినప్పుడు, శివుడు తన కాలి బొటనవేలితో నొక్కిపెట్టాడు. ఆ బాధను తాళలేక, శివుడిని ప్రసన్నం చేసుకోవడానికి రావణుడు ఆశువుగా పాడిన స్తోత్రమే ఇది. దట్టమైన అడవి లాంటి తన జటాజూటం నుండి ప్రవహించే గంగాజలంతో పవిత్రమైనవాడు, మెడలో పెద్ద పామును మాలగా ధరించినవాడు, 'డమ డమ' అని మ్రోగుతున్న డమరుకంతో భయంకరమైన తాండవ నృత్యం చేస్తున్న ఆ పరమశివుడు మనకు శుభాలను కలగజేయుగాక అని దీని అర్థం.",
+      "en": "Composed by the demon king Ravana to appease Lord Shiva. It beautifully describes Shiva's cosmic dance, his matted hair, and his fierce power."
+    },
+    "benefits": {
+      "te": "దీన్ని గట్టిగా, స్పష్టంగా పఠిస్తే అపారమైన మానసిక బలం, ధైర్యం మరియు శివానుగ్రహం ప్రాప్తిస్తాయి."
+    },
+    "tags": [
+      "shiva",
+      "tandava",
+      "ravana",
+      "power",
+      "courage"
+    ],
+    "heroImagePrompt": "Lord Shiva performing the fierce cosmic Tandava dance, damaru drum, Ganga flowing from hair"
+  },
+  {
+    "id": "stotram_005_mahishasura_mardini",
+    "title": {
+      "en": "Mahishasura Mardini Stotram",
+      "te": "మహిషాసుర మర్దిని స్తోత్రం (అయిగిరి నందిని)"
+    },
+    "deity": "Durga",
+    "deityCategory": "devi",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "ayi girinandini nanditamēdini viśvavinōdini nandanutē\ngirivaravindhya śirōdhinivāsini viṣṇuvilāsini jiṣṇunutē ।\nbhagavati hē śitikaṇṭhakuṭumbini bhūrikuṭumbini bhūrikṛtē\njaya jaya hē mahiṣāsuramardini ramyakapardini śailasutē ॥ 1 ॥",
+    "explanation": {
+      "te": "శక్తి స్వరూపిణి అయిన దుర్గా దేవిని స్తుతించే అత్యంత శక్తివంతమైన స్తోత్రం. దేవతలను ముప్పతిప్పలు పెడుతున్న మహిషాసురుడు అనే భయంకరమైన రాక్షసుడిని సంహరించడానికి దేవతలందరి శక్తులతో దేవి అవతరించింది. ఓ హిమవంతుని పుత్రికా (గిరి నందిని), భూమండలాన్ని సంతోషపెట్టేదానా, విశ్వాన్ని వినోదింపజేసేదానా, వింధ్య పర్వత శిఖరంపై నివసించేదానా, పరమశివుని ఇల్లాలా! మహిషాసురుడిని మర్దించిన (చంపిన) ఓ పార్వతీ దేవి, నీకు జయం జయం అగుగాక! అని దేవి విజయాన్ని ఈ స్తోత్రం కీర్తిస్తుంది.",
+      "en": "A highly energetic hymn praising Goddess Durga's victory over the demon Mahishasura. It is famously known by its opening words 'Aigiri Nandini'."
+    },
+    "benefits": {
+      "te": "నవరాత్రులలో ఈ స్తోత్రాన్ని చదివితే శత్రుభయం తొలగిపోయి, అద్భుతమైన ఆత్మవిశ్వాసం, విజయం కలుగుతాయి."
+    },
+    "tags": [
+      "durga",
+      "devi",
+      "mahishasura",
+      "victory",
+      "navaratri"
+    ],
+    "heroImagePrompt": "Goddess Durga with multiple arms holding weapons, slaying the buffalo demon Mahishasura, riding a majestic lion"
+  },
+  {
+    "id": "stotram_006_kanakadhara",
+    "title": {
+      "en": "Kanakadhara Stotram",
+      "te": "కనకధారా స్తోత్రం"
+    },
+    "deity": "Lakshmi",
+    "deityCategory": "devi",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "aṅgaṃ harēḥ pulakabhūṣaṇamāśrayantī\nbhṛṅgāṅganēva mukulābharaṇaṃ tamālam ।\naṅgīkṛtākhilavibhūtirapāṅgalīlā\nmāṅgalya dāstu mama maṅgala dēvatāyāḥ ॥ 1 ॥",
+    "explanation": {
+      "te": "బాల సన్యాసిగా ఉన్న ఆది శంకరాచార్యులు భిక్షాటన చేస్తూ ఒక పేద రాలి ఇంటికి వెళ్లారు. ఆమె దగ్గర ఇవ్వడానికి ఏమీ లేక, చాలా బాధపడుతూ ఒక చిన్న ఉసిరికాయను మాత్రమే దానంగా ఇచ్చింది. ఆమె దారిద్ర్యాన్ని చూసి చలించిపోయిన శంకరులు, లక్ష్మీ దేవిని కరుణించమని ప్రార్థిస్తూ ఆశువుగా పాడిన స్తోత్రమే ఈ కనకధారా స్తోత్రం. ఇది విన్న లక్ష్మీ దేవి సంతోషించి ఆ పేద ఇంటిపై బంగారు ఉసిరికాయల వర్షం (కనక ధార) కురిపించింది.",
+      "en": "Composed by Adi Shankaracharya to invoke Goddess Lakshmi's grace upon a poor woman who offered him a single gooseberry. Lakshmi showered golden gooseberries in response."
+    },
+    "benefits": {
+      "te": "ఈ స్తోత్ర పఠనం వల్ల ఆర్థిక ఇబ్బందులు తొలగిపోయి, లక్ష్మీ కటాక్షం, అష్టైశ్వర్యాలు సిద్ధిస్తాయి."
+    },
+    "tags": [
+      "lakshmi",
+      "wealth",
+      "prosperity",
+      "shankaracharya"
+    ],
+    "heroImagePrompt": "Goddess Lakshmi showering golden coins (gooseberries) upon a humble village home, golden light"
+  },
+  {
+    "id": "stotram_007_kalabhairavashtakam",
+    "title": {
+      "en": "Sree Kalabhairava Ashtakam",
+      "te": "శ్రీ కాలభైరవాష్టకం"
+    },
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "dēvarāja sēvyamāna pāvanāṅghri paṅkajaṃ\nvyālayajña sūtramindu śēkharaṃ kṛpākaram ।\nnāradādi yōgivṛnda vanditaṃ digambaraṃ\nkāśikā purādhinātha kālabhairavaṃ bhajē ॥ 1 ॥",
+    "explanation": {
+      "te": "కాశీ (వారణాసి) నగరానికి క్షేత్రపాలకుడు కాలభైరవుడు. ఆయన సాక్షాత్తూ శివుని రౌద్ర రూపం. దేవేంద్రునిచే పూజించబడే పాదపద్మాలు కలవాడు, పామును జంద్యంగా ధరించినవాడు, తలపై చంద్రుని ధరించిన దయామయుడు. నారదాది యోగులచే కీర్తించబడేవాడు, దిక్కులనే వస్త్రంగా ధరించిన (దిగంబరుడు) ఆ కాశీ నగరానికే ప్రభువైన కాలభైరవుడిని నేను సేవిస్తున్నాను అని ఆది శంకరాచార్యులు ఈ స్తోత్రంలో వర్ణించారు.",
+      "en": "A powerful hymn to Lord Kalabhairava, the fierce manifestation of Shiva and the guardian deity of the holy city of Kashi (Varanasi)."
+    },
+    "benefits": {
+      "te": "దీని పఠనం వల్ల అపమృత్యు దోషాలు, దుష్ట గ్రహ పీడలు, శత్రు భయం తొలగిపోయి కాలం కలిసి వస్తుంది."
+    },
+    "tags": [
+      "shiva",
+      "bhairava",
+      "kashi",
+      "protection"
+    ],
+    "heroImagePrompt": "Lord Kalabhairava, fierce form of Shiva, holding a trident and skull, with a dog beside him, in the city of Kashi"
+  },
+  {
+    "id": "stotram_008_hanuman_chalisa",
+    "title": {
+      "en": "Sree Hanuman Chalisa",
+      "te": "శ్రీ హనుమాన్ చాలీసా"
+    },
+    "deity": "Hanuman",
+    "deityCategory": "hanuman",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "jaya hanumāna jñāna guṇa sāgara ।\njaya kapīśa tihuṃ lōka ujāgara ॥\nrāmadūta atulita bala dhāmā ।\nañjani putra pavanasuta nāmā ॥ 1 ॥",
+    "explanation": {
+      "te": "గోస్వామి తులసీదాసు రచించిన అత్యంత మహిమాన్వితమైన 40 (చాలీసా) చరణాల స్తోత్రం. జ్ఞానం, సద్గుణాలకు సముద్రం లాంటి వాడైన ఓ హనుమంతుడా, నీకు జయం! ముల్లోకాలలో ప్రసిద్ధి చెందిన వానర శ్రేష్ఠుడా, నీకు జయం! అసాధారణమైన బలం కలిగిన శ్రీరాముని దూత, అంజనా దేవి పుత్రుడు, వాయుదేవుని కుమారుడు అయిన నీకు నా నమస్కారాలు. ఈ చాలీసా హనుమంతుని రామభక్తిని, వీరత్వాన్ని అద్భుతంగా కీర్తిస్తుంది.",
+      "en": "Authored by the saint Tulsidas, this 40-verse hymn praises the immense strength, wisdom, and unmatched devotion of Lord Hanuman towards Rama."
+    },
+    "benefits": {
+      "te": "హనుమాన్ చాలీసా నిత్యం పఠించడం వల్ల అన్ని రకాల భయాలు, కష్టాలు, భూత ప్రేత పిశాచ బాధలు తొలగిపోయి కార్యసిద్ధి కలుగుతుంది."
+    },
+    "tags": [
+      "hanuman",
+      "chalisa",
+      "courage",
+      "rama"
+    ],
+    "heroImagePrompt": "Lord Hanuman kneeling with devotion, tearing open his chest to reveal Lord Rama and Sita in his heart"
+  },
+  {
+    "id": "stotram_009_saraswati_stotram",
+    "title": {
+      "en": "Sree Saraswati Stotram",
+      "te": "శ్రీ సరస్వతీ స్తోత్రం (యా కుందేందు)"
+    },
+    "deity": "Saraswati",
+    "deityCategory": "devi",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "yā kundēndutuṣārahāradhavalā yā śubhravastrāvṛtā\nyā vīṇāvaradaṇḍamaṇḍitakarā yā śvētapadmāsanā ।\nyā brahmācyutaśaṅkaraprabhṛtibhir dēvaiḥ sadā pūjitā\nsā māṃ pātu sarasvatī bhagavatī niḥśēṣajāḍyāpahā ॥ 1 ॥",
+    "explanation": {
+      "te": "మల్లెపువ్వు, చంద్రుడు, మంచు, ముత్యాల హారం వలె స్వచ్ఛమైన తెలుపు రంగులో ప్రకాశించే తల్లి. తెల్లని వస్త్రాలను ధరించి, చేతులలో వీణను పట్టుకుని తెల్లని పద్మంపై ఆసీనురాలైన చదువుల తల్లి సరస్వతీ దేవి. బ్రహ్మ, విష్ణువు, పరమశివుడు వంటి త్రిమూర్తులు సైతం నిత్యం పూజించే ఆ వాగ్దేవి, నాలోని అజ్ఞానాన్ని, మందబుద్ధిని పూర్తిగా తొలగించి నన్ను రక్షించుగాక అని ఈ శ్లోకం ప్రార్థిస్తుంది.",
+      "en": "A beautiful prayer to Goddess Saraswati, describing her purity like the moon and jasmine, asking her to remove all ignorance and bless with knowledge."
+    },
+    "benefits": {
+      "te": "విద్యార్థులు ఈ స్తోత్రాన్ని పఠించడం వల్ల జ్ఞాపకశక్తి, ఏకాగ్రత, చదువుపై ఆసక్తి మరియు వాక్చాతుర్యం పెరుగుతాయి."
+    },
+    "tags": [
+      "saraswati",
+      "education",
+      "knowledge",
+      "wisdom"
+    ],
+    "heroImagePrompt": "Goddess Saraswati dressed in pristine white, playing the veena, seated on a white lotus floating on water"
+  },
+  {
+    "id": "stotram_010_aditya_hrudayam",
+    "title": {
+      "en": "Sree Aditya Hrudayam",
+      "te": "శ్రీ ఆదిత్య హృదయం"
+    },
+    "deity": "Surya",
+    "deityCategory": "surya",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "tato yuddhapariśrāntaṃ samare cintayā sthitam ।\nrāvaṇaṃ cāgrato dṛṣṭvā yuddhāya samupasthitam ॥ 1 ॥\ndaivataiśca samāgamya draṣṭumabhyāgato raṇam ।\nupagamyābravīdrāmam agastyo bhagavānṛṣiḥ ॥ 2 ॥",
+    "explanation": {
+      "te": "రామాయణంలో యుద్ధకాండలో వచ్చే అత్యంత శక్తివంతమైన స్తోత్రం ఇది. రావణుడితో యుద్ధం చేస్తూ అలసిపోయి, చింతాక్రాంతుడై ఉన్న శ్రీరాముని వద్దకు అగస్త్య మహాముని వచ్చి ఈ ఆదిత్య హృదయాన్ని ఉపదేశించాడు. ఇది సాక్షాత్తూ సూర్యభగవానుడిని (ఆదిత్యుని) కీర్తించే మహా మంత్రం. ఈ స్తోత్రం జపించడం ద్వారా సూర్యుని తేజస్సును గ్రహించి, శత్రువులపై ఎటువంటి పరిస్థితుల్లోనైనా విజయం సాధించవచ్చని అగస్త్యుడు రామునికి వివరించాడు.",
+      "en": "Taught by Sage Agastya to Lord Rama on the battlefield when Rama was exhausted. It praises the Sun God (Surya) and guarantees absolute victory over enemies."
+    },
+    "benefits": {
+      "te": "ఈ స్తోత్రాన్ని ప్రతిరోజూ పఠిస్తే అనారోగ్యం దరిచేరదు. కోర్టు కేసులు, పరీక్షలు, లేదా జీవిత పోరాటాలలో నిశ్చయమైన విజయం, కీర్తి లభిస్తాయి."
+    },
+    "tags": [
+      "surya",
+      "sun",
+      "rama",
+      "victory",
+      "health"
+    ],
+    "heroImagePrompt": "Lord Rama standing on the battlefield receiving the glowing knowledge of the Sun God from Sage Agastya"
+  },
+  {
+    "id": "stotram_011_vishnu_sahasranama_intro",
+    "title": {
+      "en": "Vishnu Sahasranama (Dhyanam)",
+      "te": "విష్ణు సహస్రనామ ధ్యానం"
+    },
+    "deity": "Vishnu",
+    "deityCategory": "vishnu",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "śuklāmbaradharaṃ viṣṇuṃ śaśivarṇaṃ caturbhujam ।\nprasannavadanaṃ dhyāyēt sarvavighnōpaśāntayē ॥",
+    "explanation": {
+      "te": "మహాభారతంలో భీష్మ పితామహుడు అంపశయ్యపై ఉండి ధర్మరాజుకు ఉపదేశించిన మహా స్తోత్రం ఇది. తెల్లని వస్త్రాలను ధరించినవాడు, చంద్రుని వలె ప్రకాశించేవాడు, నాలుగు చేతులు కలిగినవాడు, ప్రశాంతమైన ముఖవర్చస్సు కలిగిన ఆ విష్ణుమూర్తిని నాలోని అన్ని అడ్డంకులు, విఘ్నాలు తొలగిపోవాలని ధ్యానిస్తున్నాను.",
+      "en": "The meditation verse before chanting the Vishnu Sahasranamam, taught by Bhishma. It prays to the serene, four-armed Lord Vishnu to remove all obstacles."
+    },
+    "benefits": {
+      "te": "దీన్ని జపించడం వల్ల ఏ కార్యమైనా ఆటంకం లేకుండా నిర్విఘ్నంగా పూర్తవుతుంది."
+    },
+    "tags": [
+      "vishnu",
+      "sahasranama",
+      "peace"
+    ],
+    "heroImagePrompt": "Lord Vishnu in cosmic form with four arms holding conch, discus, mace, and lotus"
+  },
+  {
+    "id": "stotram_012_lalita_sahasranama_intro",
+    "title": {
+      "en": "Lalita Sahasranama (Dhyanam)",
+      "te": "లలితా సహస్రనామ ధ్యానం"
+    },
+    "deity": "Lalita",
+    "deityCategory": "devi",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "sindūrāruṇa vigrahāṃ trinayanāṃ māṇikya mauli sphurattārānāyaka śēkharāṃ smitamukhīm āpīna vakṣōruhām ।",
+    "explanation": {
+      "te": "బ్రహ్మాండ పురాణంలో హయగ్రీవుడు అగస్త్య మహామునికి ఉపదేశించిన పరమ రహస్య స్తోత్రం. సింధూరం లాంటి ఎర్రని దేహం కలిగినది, మూడు కన్నులు కలిగినది, రత్నాలతో పొదగబడిన కిరీటాన్ని ధరించిన ఆ జగన్మాత అయిన లలితా దేవిని నేను స్మరిస్తున్నాను.",
+      "en": "The meditation verse for Lalita Sahasranama from the Brahmanda Purana. It meditates upon the rosy, three-eyed Goddess Lalita Tripura Sundari."
+    },
+    "benefits": {
+      "te": "లలితా ధ్యానం వల్ల మనస్సుకు ప్రశాంతత, దేవి కరుణ మరియు సర్వ సౌభాగ్యాలు కలుగుతాయి."
+    },
+    "tags": [
+      "lalita",
+      "devi",
+      "sahasranama"
+    ],
+    "heroImagePrompt": "Goddess Lalita Tripura Sundari, glowing red like the rising sun, wearing a gem-studded crown"
+  },
+  {
+    "id": "stotram_013_bhavani_ashtakam",
+    "title": {
+      "en": "Bhavani Ashtakam",
+      "te": "భవానీ అష్టకం"
+    },
+    "deity": "Durga",
+    "deityCategory": "devi",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "na tātō na mātā na bandhurna dātā\nna putrō na putrī na bhṛtyō na bhartā ।\nna jāyā na vidyā na vṛttirmamaiva\ngatistvaṃ gatistvaṃ tvamēkā bhavāni ॥ 1 ॥",
+    "explanation": {
+      "te": "ఆది శంకరాచార్యులు అపారమైన భక్తితో దేవికి శరణాగతి చేస్తూ పాడిన స్తోత్రం. ఓ భవానీ తల్లీ! నాకు తండ్రి, తల్లి, బంధువులు, దాతలు, కుమారులు, కుమార్తెలు, సేవకులు, భర్త, భార్య ఎవరూ లేరు. నా విద్య, నా వృత్తి నన్ను రక్షించలేవు. ఈ సంసార సాగరంలో నాకు ఏకైక శరణు నీవే తల్లీ, నీవే నాకు దిక్కు అని దీని భావం.",
+      "en": "A deeply emotional surrender to Goddess Bhavani by Adi Shankaracharya, declaring that she alone is his refuge when relationships and wealth fail."
+    },
+    "benefits": {
+      "te": "కష్టకాలంలో, ఎవరూ లేరు అనిపించినప్పుడు ఈ స్తోత్రం చదివితే అమ్మవారి అభయం, మానసిక ధైర్యం కలుగుతాయి."
+    },
+    "tags": [
+      "bhavani",
+      "durga",
+      "surrender",
+      "devi"
+    ],
+    "heroImagePrompt": "Goddess Bhavani showing the Abhaya mudra (gesture of fearlessness) to a devoted seeker"
+  },
+  {
+    "id": "stotram_014_annapurna_stotram",
+    "title": {
+      "en": "Annapurna Stotram",
+      "te": "అన్నపూర్ణా స్తోత్రం"
+    },
+    "deity": "Annapurna",
+    "deityCategory": "devi",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "nityānandakarī varābhayakarī saundaryaratnākarī\nnirdhūtākhilaghōrapāpanivahā pratyakṣamāhēśvarī ।\nprālēyācalavaṃśapāvanakarī kāśīpurādhīśvarī\nbhikṣāṃ dēhi kṛpāvalambanakarī mātānnapūrṇēśvarī ॥ 1 ॥",
+    "explanation": {
+      "te": "కాశీ (వారణాసి) నగరానికి అధిష్టాన దేవత, శివునికి సైతం భిక్షను ప్రసాదించిన లోకమాత అయిన అన్నపూర్ణా దేవిని స్తుతించే స్తోత్రం. ఎల్లప్పుడూ ఆనందాన్ని ఇచ్చే తల్లి, కాశీ నగరానికి మహారాణి అయిన ఓ అన్నపూర్ణేశ్వరీ! దయతో నాకు జ్ఞానం, వైరాగ్యం అనే భిక్షను ప్రసాదించు తల్లీ అని ఆది శంకరులు ప్రార్థించారు.",
+      "en": "A prayer to Goddess Annapurna of Kashi, who fed Lord Shiva. Adi Shankaracharya begs her not just for food, but for the alms of wisdom and renunciation."
+    },
+    "benefits": {
+      "te": "ఈ స్తోత్రాన్ని పఠించడం వల్ల ఇంట్లో ఎప్పటికీ అన్నపానాలకు (ఆహారానికి) లోటు ఉండదు."
+    },
+    "tags": [
+      "annapurna",
+      "kashi",
+      "food",
+      "devi"
+    ],
+    "heroImagePrompt": "Goddess Annapurna offering food from a golden vessel to Lord Shiva in Kashi"
+  },
+  {
+    "id": "stotram_015_dakshinamurti",
+    "title": {
+      "en": "Dakshinamurti Stotram",
+      "te": "దక్షిణామూర్తి స్తోత్రం"
+    },
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "viśvaṃ darpaṇadṛśyamānanagarītulyaṃ nijāntargataṃ\npaśyannātmani māyayā bahirivōdbhūtaṃ yathā nidrayā ।",
+    "explanation": {
+      "te": "పరమశివుడు జ్ఞాన గురువు అయిన దక్షిణామూర్తి రూపంలో సనక సనందనాది మునులకు మౌనంగానే బ్రహ్మజ్ఞానాన్ని ఉపదేశించిన ఘట్టాన్ని ఈ స్తోత్రం వివరిస్తుంది. అద్దంలో కనిపించే నగరం లాంటి ఈ విశ్వం, నిజానికి మన లోపలే ఉన్నప్పటికీ మాయ వల్ల బయట ఉన్నట్లుగా ఎలా కనిపిస్తుందో అని వేదాంత సారాన్ని శంకరులు ఇందులో బోధించారు.",
+      "en": "A highly philosophical hymn to Lord Shiva as the supreme teacher (Guru) Dakshinamurti, explaining how the universe is just a reflection within the self."
+    },
+    "benefits": {
+      "te": "దీని జపం వల్ల అజ్ఞానం తొలగిపోయి, బ్రహ్మజ్ఞానం, ఆత్మవిచారం, మరియు గొప్ప బుద్ధి వికాసం కలుగుతాయి."
+    },
+    "tags": [
+      "shiva",
+      "dakshinamurti",
+      "guru",
+      "knowledge"
+    ],
+    "heroImagePrompt": "Lord Dakshinamurti sitting under a banyan tree, silently teaching four old sages"
+  },
+  {
+    "id": "stotram_016_subramanya_bhujangam",
+    "title": {
+      "en": "Subramanya Bhujangam",
+      "te": "సుబ్రహ్మణ్య భుజంగం"
+    },
+    "deity": "Murugan",
+    "deityCategory": "murugan",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "sadā bālarūpāpi vighnādrihantrī\nmahādantivaktrāpi pañcāsyamānyā ।",
+    "explanation": {
+      "te": "శంకరాచార్యులు వారు తీవ్రమైన అనారోగ్యంతో బాధపడుతున్నప్పుడు, సుబ్రహ్మణ్య స్వామి (మురుగన్) కొలువై ఉన్న తిరుచెందూర్ క్షేత్రానికి వెళ్లి, పాము వలె (భుజంగం) వంకరటింకరగా నడుస్తూ ఆశువుగా పాడిన శక్తివంతమైన స్తోత్రం. దీన్ని పాడిన వెంటనే స్వామి కరుణతో ఆయన వ్యాధి పూర్తిగా నయమైంది.",
+      "en": "Composed by Adi Shankaracharya at Tiruchendur when he was suffering from illness. The metre mimics the movement of a snake (Bhujangam)."
+    },
+    "benefits": {
+      "te": "ఈ స్తోత్రాన్ని భక్తితో చదివితే ఎలాంటి దీర్ఘకాలిక వ్యాధులైనా నయమై, సంపూర్ణ ఆరోగ్యం, కుజ దోష నివారణ కలుగుతాయి."
+    },
+    "tags": [
+      "murugan",
+      "subramanya",
+      "health",
+      "bhujangam"
+    ],
+    "heroImagePrompt": "Lord Subramanya (Karthikeya) at Tiruchendur holding the divine spear (Vel) standing by the ocean"
+  },
+  {
+    "id": "stotram_017_madhurashtakam",
+    "title": {
+      "en": "Madhurashtakam",
+      "te": "మధురాష్టకం"
+    },
+    "deity": "Krishna",
+    "deityCategory": "vishnu",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "adharaṃ madhuraṃ vadanaṃ madhuraṃ\nnayanaṃ madhuraṃ hasitaṃ madhuram ।\nhṛdayaṃ madhuraṃ gamanaṃ madhuraṃ\nmadhurādhipatērakhilaṃ madhuram ॥ 1 ॥",
+    "explanation": {
+      "te": "వల్లభాచార్యులు రచించిన అత్యంత మధురమైన కృష్ణ స్తోత్రం. శ్రీకృష్ణుని పెదవులు మధురం, ముఖం మధురం, కళ్ళు మధురం, నవ్వు మధురం, హృదయం మధురం, నడక మధురం. మధురా నగరానికి ప్రభువైన ఓ కృష్ణా, నీలో ఉన్న ప్రతీదీ, నీకు సంబంధించిన సర్వస్వం మధురమే అని కృష్ణుని అందాన్ని వర్ణించే శ్లోకం ఇది.",
+      "en": "A beautiful composition by Vallabhacharya celebrating the absolute sweetness of Lord Krishna. Everything about the Lord of Mathura is sweet."
+    },
+    "benefits": {
+      "te": "ఈ స్తోత్ర పఠనం వల్ల మనస్సు ఆనందంతో నిండిపోయి, కృష్ణుని పట్ల అపారమైన ప్రేమ, భక్తి ఉప్పొంగుతాయి."
+    },
+    "tags": [
+      "krishna",
+      "madhurashtakam",
+      "sweetness",
+      "devotion"
+    ],
+    "heroImagePrompt": "Young Krishna playing the flute, surrounded by a sweet aura of love and devotion"
+  },
+  {
+    "id": "stotram_018_bilvashtakam",
+    "title": {
+      "en": "Bilvashtakam",
+      "te": "బిల్వాష్టకం"
+    },
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "tridalaṃ triguṇākāraṃ trinētraṃ ca triyāyudham ।\ntrijanmapāpasaṃhāraṃ ēkabilvaṃ śivārpaṇam ॥ 1 ॥",
+    "explanation": {
+      "te": "శివునికి అత్యంత ప్రీతిపాత్రమైన మారేడు (బిల్వ) దళం గొప్పదనాన్ని తెలిపే స్తోత్రం. మూడు ఆకులు కలిగినది, సత్వ రజో తమో అనే మూడు గుణాలను సూచించేది, శివుని మూడు కన్నులను పోలినది అయిన ఒక్క బిల్వ పత్రాన్ని భక్తితో శివునికి సమర్పిస్తే, మూడు జన్మలలో చేసిన పాపాలన్నీ నశించిపోతాయి.",
+      "en": "A hymn praising the offering of the three-lobed Bilva leaf to Lord Shiva, stating that offering even a single leaf destroys the sins of three lifetimes."
+    },
+    "benefits": {
+      "te": "శివపూజలో మారేడు దళాలు సమర్పిస్తూ ఈ అష్టకాన్ని చదివితే అనంతమైన పుణ్యం, మహాశివుని కటాక్షం కలుగుతాయి."
+    },
+    "tags": [
+      "shiva",
+      "bilva",
+      "offering",
+      "sins"
+    ],
+    "heroImagePrompt": "A single three-lobed Bilva leaf gently falling onto a majestic Shiva Linga"
+  },
+  {
+    "id": "stotram_019_suprabhatam",
+    "title": {
+      "en": "Sri Venkateswara Suprabhatam",
+      "te": "శ్రీ వేంకటేశ్వర సుప్రభాతం"
+    },
+    "deity": "Venkateswara",
+    "deityCategory": "vishnu",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "kausalyā suprajā rāma pūrvā sandhyā pravartatē ।\nuttiṣṭha naraśārdūla kartavyaṃ daivamāhnikam ॥ 1 ॥",
+    "explanation": {
+      "te": "ప్రతిరోజూ తెల్లవారుజామున తిరుమలలో శ్రీవారిని మేల్కొల్పే అద్భుతమైన కీర్తన. విశ్వామిత్ర మహాముని శ్రీరాముడిని మేల్కొల్పుతూ పలికిన శ్లోకంతో ఇది మొదలవుతుంది. కౌసల్యా దేవి సుపుత్రుడవైన ఓ రామా, తూర్పు తెలవారుతోంది. ఓ పురుషోత్తమా, నిద్రలేచి చేయవలసిన నిత్య కర్మలను ఆచరించు అని శ్రీనివాసుడిని సుప్రభాతంతో మేల్కొల్పుతారు.",
+      "en": "The famous morning waking hymn for Lord Venkateswara in Tirumala, beginning with Sage Vishwamitra's words waking up Lord Rama."
+    },
+    "benefits": {
+      "te": "ప్రతిరోజూ ఉదయం దీన్ని వినడం లేదా పఠించడం వల్ల రోజంతా ఉత్సాహంగా, ప్రశాంతంగా గడుస్తుంది. తిరుమల శ్రీవారి అనుగ్రహం లభిస్తుంది."
+    },
+    "tags": [
+      "venkateswara",
+      "tirumala",
+      "morning",
+      "suprabhatam"
+    ],
+    "heroImagePrompt": "Sunrise over the sacred Seven Hills of Tirumala, awakening the divine presence of Lord Venkateswara"
+  },
+  {
+    "id": "stotram_020_venkateswara_stotram",
+    "title": {
+      "en": "Sri Venkateswara Stotram",
+      "te": "శ్రీ వేంకటేశ్వర స్తోత్రం"
+    },
+    "deity": "Venkateswara",
+    "deityCategory": "vishnu",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "kamalākucacūcuka kuṅkumatō\nniyatāruṇitātula nīlatanō ।\nkamalāyatālōcana lōkapatē\nvijayībhava vēṅkaṭaśailapatē ॥ 1 ॥",
+    "explanation": {
+      "te": "సుప్రభాతం తర్వాత పఠించే స్తోత్రం. వక్షస్థలంలో ఉన్న పద్మావతి అమ్మవారి కుంకుమ అంటుకోవడం వల్ల ఎర్రగా మారిన నీలమేఘ శ్యామ వర్ణం కలిగిన వాడా! పద్మాల లాంటి విశాలమైన కళ్ళు కలిగిన లోకనాథా, వేంకటాద్రి ప్రభూ, నీకు జయం కలుగుగాక అని శ్రీనివాసుని వైభవాన్ని కీర్తించే అద్భుత స్తోత్రం.",
+      "en": "The hymn following the Suprabhatam, praising the beauty and majesty of Lord Venkateswara, the Lord of the Venkata Hill."
+    },
+    "benefits": {
+      "te": "శ్రీవారి కళ్యాణ గుణాలను స్మరించడం వల్ల సకల దోషాలు తొలగి, సిరిసంపదలు కలుగుతాయి."
+    },
+    "tags": [
+      "venkateswara",
+      "tirumala",
+      "stotram"
+    ],
+    "heroImagePrompt": "Lord Venkateswara of Tirumala adorned with grand diamond crowns and flowers"
+  },
+  {
+    "id": "stotram_021_rama_raksha",
+    "title": {
+      "en": "Sri Rama Raksha Stotram",
+      "te": "శ్రీ రామ రక్షా స్తోత్రం"
+    },
+    "deity": "Rama",
+    "deityCategory": "vishnu",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "caritaṃ raghunāthasya śatakōṭipravistaram ।\nēkaikamakṣaraṃ puṃsāṃ mahāpātakanāśanam ॥ 1 ॥",
+    "explanation": {
+      "te": "బుధ కౌశికుడు అనే మహర్షి పరమశివుని కలలో రాముని వైభవాన్ని చూసి రచించిన రక్షా కవచం. శ్రీరాముని చరిత్ర వందల కోట్ల విస్తారం కలిగినది. అందులోని ఒక్కొక్క అక్షరం మానవుల మహా పాపాలను నాశనం చేయగలదు. ఈ స్తోత్రం మన శరీరంలోని ప్రతి భాగాన్ని శ్రీరాముడు రక్షించాలని వేడుకుంటుంది.",
+      "en": "A powerful protective armor (kavacha) composed by Sage Budha Kaushika in his dream. It asks Lord Rama to protect every part of the devotee's body."
+    },
+    "benefits": {
+      "te": "ఇది చదివితే శరీరానికి, ప్రాణానికి ఒక అభేద్యమైన కవచంలా శ్రీరాముని రక్షణ ఉంటుంది. భయాలు, అనారోగ్యాలు దరిచేరవు."
+    },
+    "tags": [
+      "rama",
+      "raksha",
+      "protection",
+      "kavacham"
+    ],
+    "heroImagePrompt": "Lord Rama standing tall with his bow (Kodanda), providing a divine shield of light to a devotee"
+  },
+  {
+    "id": "stotram_022_krishnashtakam",
+    "title": {
+      "en": "Sri Krishna Ashtakam",
+      "te": "శ్రీ కృష్ణాష్టకం"
+    },
+    "deity": "Krishna",
+    "deityCategory": "vishnu",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "vasudēvasutaṃ dēvaṃ kaṃsacāṇūramardanam ।\ndēvakīparamānandaṃ kṛṣṇaṃ vandē jagadgurum ॥ 1 ॥",
+    "explanation": {
+      "te": "శ్రీకృష్ణుని లీలలను, ధర్మ సంస్థాపనను కీర్తించే శ్లోకం. వసుదేవుని కుమారుడు, కంస మరియు చాణూర అనే మహా రాక్షసులను సంహరించిన వాడు. తల్లి దేవకీ దేవికి పరమానందాన్ని కలిగించే వాడు, సమస్త జగత్తుకే గురువైన ఆ శ్రీకృష్ణుడికి నేను నమస్కరిస్తున్నాను.",
+      "en": "A highly popular eight-verse hymn praising Lord Krishna as the son of Vasudeva, the destroyer of demons, and the Guru of the entire universe."
+    },
+    "benefits": {
+      "te": "దీని జపం వల్ల కృష్ణుని రక్షణ, సద్బుద్ధి, మరియు భగవద్గీతలోని వేదాంత సారాన్ని అర్థం చేసుకునే జ్ఞానం లభిస్తాయి."
+    },
+    "tags": [
+      "krishna",
+      "jagatguru",
+      "ashtakam",
+      "devotion"
+    ],
+    "heroImagePrompt": "Lord Krishna as the Jagadguru (universal teacher) holding the conch and discus, radiating divine wisdom"
+  },
+  {
+    "id": "stotram_023_navagraha",
+    "title": {
+      "en": "Navagraha Stotram",
+      "te": "నవగ్రహ స్తోత్రం"
+    },
+    "deity": "Navagraha",
+    "deityCategory": "other",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "japākusuma saṅkāśaṃ kāśyapēyaṃ mahādyutim ।\ntamō̕riṃ sarvapāpaghnaṃ praṇatōsmi divākaram ॥ 1 ॥",
+    "explanation": {
+      "te": "వ్యాస మహర్షి రచించిన ఈ స్తోత్రం తొమ్మిది గ్రహాలను (సూర్యుడు, చంద్రుడు, కుజుడు, బుధుడు, గురుడు, శుక్రుడు, శని, రాహువు, కేతువు) శాంతింపజేస్తుంది. మందార పువ్వులాంటి ఎర్రని వర్ణంతో ప్రకాశించేవాడు, చీకట్లను పారద్రోలి పాపాలను హరించే సూర్యభగవానుడికి ముందుగా నమస్కరిస్తూ ఈ స్తోత్రం మొదలవుతుంది.",
+      "en": "Composed by Sage Vyasa, this hymn offers salutations to the nine cosmic planets (Navagrahas) starting with the Sun (Surya)."
+    },
+    "benefits": {
+      "te": "గ్రహ దోషాలు, జాతకంలో ఉన్న ప్రతికూల పరిస్థితులు తొలిగిపోయి, నవగ్రహాల అనుగ్రహం వల్ల జీవితంలో శాంతి, అదృష్టం సిద్ధిస్తాయి."
+    },
+    "tags": [
+      "navagraha",
+      "planets",
+      "astrology",
+      "peace"
+    ],
+    "heroImagePrompt": "The nine celestial planets arranged in a cosmic mandala, glowing with their respective divine colors"
+  },
+  {
+    "id": "stotram_024_argala",
+    "title": {
+      "en": "Argala Stotram",
+      "te": "అర్గళ స్తోత్రం"
+    },
+    "deity": "Durga",
+    "deityCategory": "devi",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "jaya tvaṃ dēvi cāmuṇḍē jaya bhūtāpahāriṇi ।\njaya sarvagatē dēvi kālarātri namō̕stu tē ॥ 1 ॥",
+    "explanation": {
+      "te": "మార్కండేయ పురాణంలోని దేవీ మహాత్మ్యంలో (దుర్గా సప్తశతి) అంతర్భాగమైన అద్భుత స్తోత్రం. 'అర్గళ' అంటే తలుపు గడియ అని అర్థం. అమ్మవారి అనుగ్రహం పొందడానికి అడ్డుగా ఉన్న మన పాపాలు, దోషాలు అనే గడియను ఈ స్తోత్రం పగలగొడుతుంది. దేవిని రూపం, జయం, కీర్తి, శత్రు నాశనం ప్రసాదించమని భక్తులు ఇందులో ప్రార్థిస్తారు.",
+      "en": "A powerful hymn from the Durga Saptashati. 'Argala' means a latch or bolt; chanting this unbolts the doors to the Goddess's grace, granting victory and beauty."
+    },
+    "benefits": {
+      "te": "అపారమైన ఆత్మవిశ్వాసం, శారీరక సౌందర్యం, శత్రువుల నుండి జయం, ఆకర్షణ సిద్ధిస్తాయి."
+    },
+    "tags": [
+      "durga",
+      "argala",
+      "saptashati",
+      "victory"
+    ],
+    "heroImagePrompt": "Goddess Chamunda dispelling dark forces and unlocking the gates of divine grace for a devotee"
+  },
+  {
+    "id": "stotram_025_keelaka",
+    "title": {
+      "en": "Keelaka Stotram",
+      "te": "కీలక స్తోత్రం"
+    },
+    "deity": "Durga",
+    "deityCategory": "devi",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "viśuddhijñānadēhāya trivēdīdivyacakṣuṣē ।\nśrēyāḥprāptinirmitāya namaḥ sōmārdhadhāriṇē ॥ 1 ॥",
+    "explanation": {
+      "te": "దుర్గా సప్తశతి పారాయణంలో ఇది రెండవ అంగం. 'కీలకం' అంటే ఆణి (మేకు). మంత్రాలకు ఉన్న శక్తిని పరమశివుడు ఒక కీలకంతో బంధించాడు. ఆ బంధాన్ని తొలగించి మంత్ర శక్తిని పొందడానికి పరమశివుడిని మరియు దేవిని ప్రార్థించే స్తోత్రం ఇది.",
+      "en": "Part of the Durga Saptashati. 'Keelaka' means a pin or nail. This hymn is chanted to unpin or unlock the hidden power of the mantras placed by Lord Shiva."
+    },
+    "benefits": {
+      "te": "మంత్ర సిద్ధి, సంకల్ప సిద్ధి కలుగుతాయి. మనం చేసే ఏ మంచి పని అయినా ఎలాంటి ఆటంకం లేకుండా పూర్తవుతుంది."
+    },
+    "tags": [
+      "durga",
+      "keelaka",
+      "saptashati",
+      "mantra"
+    ],
+    "heroImagePrompt": "Lord Shiva and Goddess Durga, holding the cosmic keys to unlocking powerful spiritual mantras"
+  },
+  {
+    "id": "stotram_026_devi_kavacham",
+    "title": {
+      "en": "Devi Kavacham",
+      "te": "దేవీ కవచం"
+    },
+    "deity": "Durga",
+    "deityCategory": "devi",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "śṛṇu dēvi pravakṣyāmi kavacaṃ sarvarakṣakam ।\nyastu paṭhati nityṃ taṃ tasya rakṣā bhaven nṛṇām ॥",
+    "explanation": {
+      "te": "బ్రహ్మదేవుడు మార్కండేయ మహర్షికి ఉపదేశించిన దేవీ కవచం. మన దేహంలోని ప్రతి భాగాన్ని, ప్రతి అంగాన్ని నవదుర్గలు రక్షించాలని కోరుకుంటూ చదివే రక్షా మంత్రం. తల నుండి పాదాల వరకు ఏ దేవత ఎక్కడ రక్షించాలో ఇందులో విపులంగా ఉంటుంది.",
+      "en": "Taught by Lord Brahma, this is a divine armor (Kavacha) that invokes different forms of the Goddess to protect every specific part of the devotee's body."
+    },
+    "benefits": {
+      "te": "శరీరానికి అభేద్యమైన రక్షణ కవచంలా పనిచేస్తుంది. ప్రమాదాలు, రోగాలు, శత్రు భయాలు అమ్మవారి కృపతో తొలగిపోతాయి."
+    },
+    "tags": [
+      "durga",
+      "kavacham",
+      "protection",
+      "armor"
+    ],
+    "heroImagePrompt": "A radiant energy shield forming around a meditating devotee, powered by the nine forms of Goddess Durga"
+  },
+  {
+    "id": "stotram_027_surya_ashtakam",
+    "title": {
+      "en": "Surya Ashtakam",
+      "te": "సూర్యాష్టకం"
+    },
+    "deity": "Surya",
+    "deityCategory": "surya",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "ādi dēva namastubhyaṃ prasīda mama bhāskara ।\ndivākara namastubhyaṃ prabhākara namō̕stu tē ॥ 1 ॥",
+    "explanation": {
+      "te": "సాంబ మహర్షి సూర్యభగవానుడిని ప్రార్థిస్తూ చేసిన అష్టకం (ఎనిమిది శ్లోకాలు). దేవతలకే ఆది దేవుడైన వాడా, పగటిని కలిగించేవాడా (దివాకరా), ప్రకాశాన్ని ఇచ్చేవాడా (ప్రభాకరా), భాస్కరా నీకు నా నమస్కారాలు, నన్ను అనుగ్రహించు అని ఈ స్తోత్రం అర్థం.",
+      "en": "An eight-verse hymn to the Sun God (Surya) composed by Samba, praying for health and the grace of the illuminator of the world."
+    },
+    "benefits": {
+      "te": "ప్రతిరోజూ సూర్యోదయం సమయంలో ఇది చదివితే కంటి చూపు మెరుగుపడుతుంది, చర్మ వ్యాధులు నయమవుతాయి, అపారమైన ఆరోగ్యం కలుగుతుంది."
+    },
+    "tags": [
+      "surya",
+      "sun",
+      "health",
+      "ashtakam"
+    ],
+    "heroImagePrompt": "The Sun God Surya riding his golden chariot drawn by seven horses across the morning sky"
+  },
+  {
+    "id": "stotram_028_shiva_panchakshara",
+    "title": {
+      "en": "Shiva Panchakshara Stotram",
+      "te": "శివ పంచాక్షర స్తోత్రం"
+    },
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "nāgēndrahārāya trilōcanāya\nbhasmāṅgarāgāya mahēśvarāya ।\nnityāya śuddhāya digambarāya\ntasmai nakārāya namaḥ śivāya ॥ 1 ॥",
+    "explanation": {
+      "te": "ఆది శంకరాచార్యులు రచించిన అద్భుత స్తోత్రం. ఓం నమః శివాయ అనే ఐదు అక్షరాలలో (పంచాక్షరి) ఒక్కొక్క అక్షరాన్ని (న, మ, శి, వా, య) తీసుకుని ఆ అక్షరాలతో శివుని రూపాన్ని కీర్తిస్తారు. పాములనే హారంగా వేసుకున్న వాడు, మూడు కన్నులు ఉన్నవాడు, ఒళ్ళంతా భస్మం (విభూతి) రాసుకున్న ఆ మహేశ్వరుడికి ('న' కార స్వరూపుడికి) నా నమస్కారం.",
+      "en": "Composed by Adi Shankaracharya, each verse corresponds to one syllable of the five-syllable mantra 'Na-Ma-Shi-Va-Ya', praising Lord Shiva."
+    },
+    "benefits": {
+      "te": "నమః శివాయ మంత్రాన్ని జపిస్తూ ఇది చదివితే శివుని సంపూర్ణ కటాక్షం, కోటి జన్మల పాప నాశనం జరుగుతాయి."
+    },
+    "tags": [
+      "shiva",
+      "panchakshari",
+      "mantra",
+      "shankaracharya"
+    ],
+    "heroImagePrompt": "Lord Shiva meditating peacefully, adorned with a serpent garland and holy ash (Bhasma)"
+  },
+  {
+    "id": "stotram_029_meenakshi_pancharatnam",
+    "title": {
+      "en": "Meenakshi Pancharatnam",
+      "te": "మీనాక్షి పంచరత్నం"
+    },
+    "deity": "Meenakshi",
+    "deityCategory": "devi",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "udyadbhānu sahasrakōṭi sadṛśāṃ kēyūra hārōjjvalāṃ\nbimbōṣṭhīṃ smitadantapaṅkti rucirāṃ pītāmbarālaṅkṛtām ।",
+    "explanation": {
+      "te": "మధుర మీనాక్షి అమ్మవారిని స్తుతిస్తూ ఆది శంకరులు రచించిన ఐదు శ్లోకాల రత్నం ఇది. కోటి సూర్యుల ప్రకాశం కలిగినది, రత్నాల హారాలతో మెరుస్తున్నది, దొండపండు లాంటి ఎర్రని పెదవులు, అందమైన నవ్వు కలిగిన పసుపు పచ్చని వస్త్రాలు ధరించిన మధుర మీనాక్షి దేవికి నా నమస్కారాలు.",
+      "en": "Five gem-like verses by Adi Shankaracharya describing the stunning beauty and compassion of Goddess Meenakshi of Madurai."
+    },
+    "benefits": {
+      "te": "అమ్మవారి పట్ల అపారమైన ప్రేమ కలుగుతుంది, వైవాహిక జీవితంలో ఆనందం, కుటుంబంలో ప్రశాంతత సిద్ధిస్తాయి."
+    },
+    "tags": [
+      "meenakshi",
+      "madurai",
+      "devi",
+      "pancharatnam"
+    ],
+    "heroImagePrompt": "Goddess Meenakshi of Madurai holding a green parrot, adorned with majestic jewels and a sweet smile"
+  },
+  {
+    "id": "stotram_030_shyamala_dandakam_intro",
+    "title": {
+      "en": "Shyamala Dandakam (Intro)",
+      "te": "శ్యామలా దండకం"
+    },
+    "deity": "Saraswati",
+    "deityCategory": "devi",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "māṇikyavīṇāmupalālayantīṃ\nmadālasāṃ mañjulavāgvilāsām ।\nmāhēndranīladyutikōmalāṅgīṃ\nmātaṅgakanyāṃ manasā smarāmi ॥",
+    "explanation": {
+      "te": "మహాకవి కాళిదాసు తన జ్ఞానం, కవిత్వం అమ్మవారి అనుగ్రహం వల్లే పొందాడు. ఆయన మాతంగి (శ్యామలా దేవి లేదా సరస్వతి) దేవిని కీర్తిస్తూ ఏకధాటిగా రాసిన దండకమిది. మాణిక్యాలతో పొదిగిన వీణను వాయిస్తున్నది, మధురంగా మాట్లాడేది, ఇంద్రనీల మణుల కాంతితో మెరిసే శరీర ఛాయ కలిగిన మాతంగి దేవిని నేను మనస్సులో స్మరిస్తున్నాను.",
+      "en": "A legendary rhythmic poem by the great poet Kalidasa. It praises Goddess Shyamala (Saraswati/Matangi) holding a ruby-studded veena."
+    },
+    "benefits": {
+      "te": "అద్భుతమైన కవితా శక్తి, వాక్చాతుర్యం, కళలలో ప్రావీణ్యం మరియు ఉన్నత విద్య కలుగుతాయి."
+    },
+    "tags": [
+      "shyamala",
+      "saraswati",
+      "kalidasa",
+      "arts",
+      "poetry"
+    ],
+    "heroImagePrompt": "Goddess Shyamala (Matangi) playing a ruby-studded veena, with a parrot nearby, deep blue-green complexion"
+  },
+  {
+    "id": "stotram_031_ashtalakshmi",
+    "title": {
+      "en": "Ashtalakshmi Stotram",
+      "te": "అష్టలక్ష్మీ స్తోత్రం"
+    },
+    "deity": "Lakshmi",
+    "deityCategory": "devi",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "sumanasa vandita sundari mādhavi candra sahōdari hēmamayē ।\nmunigaṇa vandita mōkṣapradāyini mañjula bhāṣiṇi vēdanutē ॥ 1 ॥",
+    "explanation": {
+      "te": "లక్ష్మీ దేవి యొక్క ఎనిమిది రూపాలను (ఆది, ధాన్య, ధైర్య, గజ, సంతాన, విజయ, విద్యా, ధన లక్ష్మి) కీర్తించే అద్భుతమైన స్తోత్రం. మంచి మనసు కలవారిచే పూజించబడే తల్లి, చంద్రుని సోదరి, మునులచే కీర్తించబడే మధురమైన మాటలు కలిగిన ఓ ఆదిలక్ష్మీ, నన్ను కరుణించు అని ప్రార్థిస్తారు.",
+      "en": "A beautiful hymn adoring the eight forms of Goddess Lakshmi (Wealth, Courage, Offspring, Victory, Knowledge, etc.) for all-round prosperity."
+    },
+    "benefits": {
+      "te": "ఈ స్తోత్రాన్ని ప్రతి శుక్రవారం చదివితే ఎనిమిది రకాల ఐశ్వర్యాలు, సుఖ సంతోషాలు ఇంటిని నింపుతాయి."
+    },
+    "tags": [
+      "lakshmi",
+      "wealth",
+      "ashtalakshmi",
+      "prosperity"
+    ],
+    "heroImagePrompt": "The eight forms of Goddess Lakshmi pouring golden coins, grains, and blessings upon the earth"
+  },
+  {
+    "id": "stotram_032_durga_chalisa",
+    "title": {
+      "en": "Durga Chalisa",
+      "te": "దుర్గా చాలీసా"
+    },
+    "deity": "Durga",
+    "deityCategory": "devi",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "namō namō durgē sukha karanī ।\nnamō namō ambē duḥkha haranī ॥ 1 ॥\nniraṅkāra hai jyōti tumhārī ।\ntihūṃ lōka phailī ujiārī ॥ 2 ॥",
+    "explanation": {
+      "te": "దుర్గా దేవిని స్తుతించే 40 చరణాల అత్యంత ప్రసిద్ధ కవిత (చాలీసా). సుఖాలను కలిగించే ఓ దుర్గా తల్లీ నీకు నమస్కారం, దుఃఖాలను హరించే ఓ అంబా నీకు నమస్కారం. నీ జ్యోతికి ఆకారం లేదు, నీ వెలుగు మూడు లోకాలలో వ్యాపించి ఉంది అని దేవి శక్తిని అద్భుతంగా వర్ణిస్తుంది.",
+      "en": "A highly revered 40-verse hymn dedicated to Goddess Durga, praising her formless light that spreads across the three worlds to bring joy and remove sorrow."
+    },
+    "benefits": {
+      "te": "శారీరక, మానసిక బాధలు తొలగిపోయి, దేవి అభయం, విజయం లభిస్తాయి."
+    },
+    "tags": [
+      "durga",
+      "chalisa",
+      "devi",
+      "protection"
+    ],
+    "heroImagePrompt": "Goddess Durga's boundless divine light spreading across the three worlds, driving away all darkness"
+  },
+  {
+    "id": "stotram_033_shiva_chalisa",
+    "title": {
+      "en": "Shiva Chalisa",
+      "te": "శివ చాలీసా"
+    },
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "jaya gaṇēśa girijā suvana maṅgala mūla sujāna ।\nkahata ayōdhyādāsa tuma dēu abhaya varadāna ॥ 1 ॥\njaya girijā pati dīnadayālā ।\nsadā karata santana pratipālā ॥ 2 ॥",
+    "explanation": {
+      "te": "పరమశివుని మహిమలను కీర్తించే 40 చరణాల స్తోత్రం. మొదట విఘ్నేశ్వరుడిని ప్రార్థించి, ఆ తరువాత పార్వతీ పతి, దీనుల పట్ల దయకలిగిన వాడు, ఎల్లప్పుడూ సజ్జనులను కాపాడేవాడైన మహాశివుడికి జయము కలుగుగాక అని అయోధ్య దాసుడు భక్తితో రచించిన చాలీసా.",
+      "en": "A 40-verse hymn to Lord Shiva. It begins by invoking Ganesha, then praises Shiva as the merciful lord of Parvati who always protects his devotees."
+    },
+    "benefits": {
+      "te": "శివుని అపారమైన కరుణ, జీవితంలో ఎదురయ్యే కష్టాల నుండి విముక్తి లభిస్తాయి."
+    },
+    "tags": [
+      "shiva",
+      "chalisa",
+      "devotion",
+      "mercy"
+    ],
+    "heroImagePrompt": "Lord Shiva as the merciful ascetic in Mount Kailash, surrounded by devoted sages and animals"
+  },
+  {
+    "id": "stotram_034_mritunjaya_stotram",
+    "title": {
+      "en": "Maha Mrityunjaya Stotram",
+      "te": "మహా మృత్యుంజయ స్తోత్రం"
+    },
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "rudraṃ paśupatiṃ sthāṇuṃ nīlakaṇṭhaṃ umāpatim ।\nnamāmi śirasā dēvaṃ kiṃ nō mṛtyuḥ kariṣyati ॥ 1 ॥",
+    "explanation": {
+      "te": "మార్కండేయ మహర్షి తన ప్రాణాలను యముని నుండి కాపాడుకోవడానికి శివుడిని ప్రార్థించిన మహా మృత్యుంజయ స్తోత్రం ఇది. రుద్రుడు, పశుపతి, స్థాణువు (కదలని వాడు), గరళ కంఠుడు, పార్వతీ పతి అయిన ఆ పరమశివునికి నేను తలవంచి నమస్కరిస్తున్నాను. ఆయన నాకు తోడుగా ఉంటే మృత్యువు నన్నేమి చేయగలదు? అని ధైర్యంగా అడిగే అద్భుత శ్లోకం.",
+      "en": "Composed by Sage Markandeya to ward off Yama (Death). It asks boldly: When I bow to Lord Shiva, the husband of Uma, what can death possibly do to me?"
+    },
+    "benefits": {
+      "te": "అపమృత్యు దోషం (అకాల మరణ భయం) తొలగిపోతుంది, దీర్ఘాయువు, సంపూర్ణ ఆరోగ్యం కలుగుతాయి."
+    },
+    "tags": [
+      "shiva",
+      "mrityunjaya",
+      "health",
+      "longevity",
+      "markandeya"
+    ],
+    "heroImagePrompt": "Young Sage Markandeya hugging a Shiva Linga tightly as Lord Shiva appears to protect him from Yama"
+  },
+  {
+    "id": "stotram_035_narayaneeyam",
+    "title": {
+      "en": "Narayaneeyam (Dashakam 1)",
+      "te": "శ్రీ నారాయణీయం"
+    },
+    "deity": "Vishnu",
+    "deityCategory": "vishnu",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "sāndrānandāvabōdhātmakamanupamitaṃ kāladēśāvadhibhyāṃ\nnirmuktaṃ nityamuktaṃ nigamaśatasahasrēṇa nirbhāsamānam ।",
+    "explanation": {
+      "te": "కేరళలోని గురువాయూర్ క్షేత్రంలో నారాయణ భట్టతిరి అనే మహా పండితుడు తన వాత రోగాన్ని (పక్షవాతం) నయం చేయమని శ్రీకృష్ణుడిని ప్రార్థిస్తూ భాగవతం మొత్తాన్ని స్తోత్ర రూపంలో రాశాడు. ఆనందానికి, జ్ఞానానికి ప్రతిరూపం, కాలాదేశాలకు అతీతమైన పరబ్రహ్మ స్వరూపమైన గురువాయూరప్పను ఇందులో కీర్తించాడు.",
+      "en": "A masterwork by Melpathur Narayana Bhattathiri composed at Guruvayur to cure his paralysis. It summarizes the Bhagavata Purana, praising Krishna as pure bliss and consciousness."
+    },
+    "benefits": {
+      "te": "దీన్ని పఠిస్తే ఎంతటి తీవ్రమైన, నయం కాని అనారోగ్యాలు అయినా గురువాయూరప్ప దయతో నయమైపోతాయి."
+    },
+    "tags": [
+      "vishnu",
+      "krishna",
+      "narayaneeyam",
+      "guruvayur",
+      "healing"
+    ],
+    "heroImagePrompt": "Lord Guruvayurappan (Krishna) radiating healing light upon a devoted poet in a temple sanctuary"
+  },
+  {
+    "id": "stotram_036_damodarashtakam",
+    "title": {
+      "en": "Damodarashtakam",
+      "te": "దామోదరాష్టకం"
+    },
+    "deity": "Krishna",
+    "deityCategory": "vishnu",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "namāmīśvaraṃ saccidānandarūpaṃ\nlasatkuṇḍalaṃ gōkulē bhrājamānam ।\nyaśōdābhiyōlūkhalāddhāvamānaṃ\nparāmṛṣṭamatyantatō drutyagōpyā ॥ 1 ॥",
+    "explanation": {
+      "te": "సత్యం, జ్ఞానం, ఆనందమే స్వరూపంగా కలిగిన వాడు, మకరకుండలాలు ధరించి గోకులంలో ప్రకాశిస్తున్నవాడు, అల్లరి చేసినందుకు తల్లి యశోద కర్ర పట్టుకుని తరమగా భయంతో రోలు పైనుంచి దూకి పరుగెడుతున్నవాడైన బాల కృష్ణుడికి (దామోదరుడికి) నేను నమస్కరిస్తున్నాను. ఇది పద్మ పురాణంలో సత్యవ్రత ముని రచించిన అత్యంత మధురమైన బాలకృష్ణ స్తోత్రం.",
+      "en": "A deeply sweet hymn from the Padma Purana composed by Sage Satyavrata. It praises the childhood form of Lord Krishna (Damodara) running in fear from Mother Yashoda."
+    },
+    "benefits": {
+      "te": "కార్తీక మాసంలో దీన్ని ప్రతిరోజూ పాడితే శ్రీకృష్ణుని అపారమైన ప్రేమ, భక్తి లభిస్తాయి."
+    },
+    "tags": [
+      "krishna",
+      "damodara",
+      "kartika",
+      "devotion"
+    ],
+    "heroImagePrompt": "Little Krishna running playfully from Mother Yashoda who is holding a small stick, highly detailed classical Indian art"
+  },
+  {
+    "id": "stotram_037_mukunda_mala",
+    "title": {
+      "en": "Mukunda Mala Stotram",
+      "te": "ముకుందమాల స్తోత్రం"
+    },
+    "deity": "Krishna",
+    "deityCategory": "vishnu",
+    "type": "stotram",
+    "sanskrit": "",
+    "transliteration": "śrīvallabhēti varadēti dayāparēti\nbhakta priyēti bhavaluṇṭhana kōvidēti ।\nnāthēti nāgaśayanēti jagannivāsēty\nālāpanaṃ pratipadaṃ kuru mē mukunda ॥ 1 ॥",
+    "explanation": {
+      "te": "కేరళ దేశాన్ని పాలించిన కులశేఖర ఆళ్వార్ అనే పరమ భక్తుడైన రాజు రచించిన శ్లోకం. ఓ ముకుందా (కృష్ణా)! శ్రీదేవికి భర్త అని, వరాలిచ్చేవాడని, దయామయుడని, భక్తులంటే ప్రాణమని, నాథుడని, పాముపై (ఆదిశేషునిపై) పడుకున్నవాడని నన్ను ప్రతి క్షణం నీ నామాలను కీర్తించేలా అనుగ్రహించు అని వేడుకుంటున్నాడు.",
+      "en": "Composed by the royal saint Kulasekhara Alvar. He begs Lord Mukunda (Krishna) to let his tongue constantly chant His divine names and glories."
+    },
+    "benefits": {
+      "te": "దీన్ని పఠిస్తే అంతిమ కాలంలో ఎలాంటి భయం లేకుండా కృష్ణుని పాదాలను చేరుకునే ముక్తి (మోక్షం) లభిస్తుంది."
+    },
+    "tags": [
+      "krishna",
+      "mukunda",
+      "mukti",
+      "devotion"
+    ],
+    "heroImagePrompt": "A royal king (Kulasekhara Alvar) casting aside his crown and bowing deeply at the lotus feet of Lord Krishna"
+  },
+  {
+    "id": "mantra_015_krishna_mula",
+    "title": {
+      "en": "Sri Krishna Moola Mantra",
+      "te": "శ్రీ కృష్ణ మూల మంత్రం"
+    },
+    "deity": "Krishna",
+    "deityCategory": "vishnu",
+    "type": "mantra",
+    "sanskrit": "",
+    "transliteration": "oṃ krīṃ kṛṣṇāya namaḥ ॥",
+    "explanation": {
+      "te": "ఇది శ్రీకృష్ణుని అత్యంత శక్తివంతమైన బీజాక్షర మూల మంత్రం. ఈ మంత్రంలోని 'క్రీం' అనే బీజాక్షరం నేరుగా శ్రీకృష్ణుని ఆకర్షణను, ప్రేమను మేల్కొల్పుతుంది. ఓ శ్రీకృష్ణా, నీకు నా హృదయపూర్వక నమస్కారాలు అని దీని అర్థం.",
+      "en": "The powerful seed (beeja) mantra of Lord Krishna. The sound 'Krim' directly invokes the magnetic, loving energy of Krishna."
+    },
+    "benefits": {
+      "te": "ఈ మంత్రాన్ని నిత్యం 108 సార్లు జపించడం వల్ల జీవితంలో శాంతి, ఆనందం, మరియు అందరితో మంచి సంబంధాలు (ఆకర్షణ) కలుగుతాయి."
+    },
+    "tags": [
+      "krishna",
+      "moola",
+      "mantra",
+      "peace",
+      "love"
+    ],
+    "heroImagePrompt": "A highly energetic, glowing Beeja mantra syllable in a cosmic vortex of love and light centered around Krishna's flute"
+  },
+  {
+    "id": "mantra_016_hare_krishna",
+    "title": {
+      "en": "Hare Krishna Maha Mantra",
+      "te": "హరే కృష్ణ మహా మంత్రం"
+    },
+    "deity": "Krishna",
+    "deityCategory": "vishnu",
+    "type": "mantra",
+    "sanskrit": "",
+    "transliteration": "harē kṛṣṇa harē kṛṣṇa kṛṣṇa kṛṣṇa harē harē ।\nharē rāma harē rāma rāma rāma harē harē ॥",
+    "explanation": {
+      "te": "కలియుగంలో మానవులను రక్షించడానికి బ్రహ్మదేవుడు స్వయంగా ఉపదేశించిన మహా మంత్రం (కలిసంతరణ ఉపనిషత్తు). శ్రీ చైతన్య మహాప్రభువు దీనిని ప్రపంచమంతా వ్యాపింపజేశారు. 'హరే' అంటే దేవుని దివ్య శక్తి (రాధ లేదా సీత). ఓ భగవంతుడా (కృష్ణ/రామ), దయచేసి నన్ను నీ సేవలో వినియోగించుకో అని అడగడమే ఈ మంత్రం యొక్క లోతైన అర్థం.",
+      "en": "The great mantra for deliverance in the Kali Yuga (from the Kali-Santarana Upanishad). It simply begs the Lord's divine energy to engage the soul in His loving service."
+    },
+    "benefits": {
+      "te": "ఈ మహా మంత్రాన్ని జపిస్తే మనస్సులోని మురికి (పాపం) కడిగివేయబడి, అత్యున్నతమైన దైవిక ఆనందం కలుగుతుంది."
+    },
+    "tags": [
+      "krishna",
+      "rama",
+      "maha mantra",
+      "kali yuga"
+    ],
+    "heroImagePrompt": "Devotees in deep ecstasy singing and dancing while chanting the Maha Mantra, surrounded by golden spiritual light"
+  },
+  {
+    "id": "mantra_017_santana_gopala",
+    "title": {
+      "en": "Santana Gopala Mantra",
+      "te": "సంతాన గోపాల మంత్రం"
+    },
+    "deity": "Krishna",
+    "deityCategory": "vishnu",
+    "type": "mantra",
+    "sanskrit": "",
+    "transliteration": "oṃ dēvakī suta gōvinda vāsudēva jagatpatē ।\ndēhi mē tanayaṃ kṛṣṇa tvāmahaṃ śaraṇaṃ gataḥ ॥",
+    "explanation": {
+      "te": "సంతానం (పిల్లలు) కావాలని కోరుకునే దంపతులు జపించవలసిన అత్యంత ప్రభావవంతమైన మంత్రం. దేవకీ దేవి పుత్రుడా, గోవిందా, వసుదేవ కుమారా, జగత్పతీ! ఓ శ్రీకృష్ణా, నేను నీ పాదాలనే శరణు వేడుకుంటున్నాను, దయచేసి నాకు ఒక మంచి కుమారుడిని (లేదా కుమార్తెను) ప్రసాదించు అని కృష్ణుడిని ప్రార్థించడం దీని భావం.",
+      "en": "A highly potent mantra chanted by couples desiring a child. It prays to Lord Krishna, the son of Devaki, to bless them with good offspring."
+    },
+    "benefits": {
+      "te": "భక్తి శ్రద్ధలతో ఈ మంత్రాన్ని నిత్యం జపించే దంపతులకు శ్రీకృష్ణుని ఆశీస్సులతో ఆరోగ్యవంతమైన, సద్గుణాలు కలిగిన సంతానం కలుగుతుంది."
+    },
+    "tags": [
+      "krishna",
+      "santana",
+      "gopala",
+      "children",
+      "blessing"
+    ],
+    "heroImagePrompt": "Lord Krishna as a crawling baby (Bala Krishna) holding a butterball, smiling blessingly at a devoted couple"
+  }
+]

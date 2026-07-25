@@ -1,0 +1,86 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PanchangRecord",
+  "type": "object",
+  "description": "Represents the traditional Hindu calendar (Panchangam) details for a single day, supporting the UI display and the PanchangModel.",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Date string in YYYY-MM-DD format (used as the Firestore Document ID). e.g., '2026-06-23'"
+    },
+    "date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "The ISO timestamp representing the day (seeding scripts convert this to a Firestore Timestamp)."
+    },
+    "tithi": {
+      "type": "object",
+      "description": "Information about the lunar day (Tithi) active on the day.",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name of the Tithi. e.g., 'Shukla Ashtami', 'Krishna Ekadashi'"
+        },
+        "endTime": {
+          "type": "string",
+          "description": "The time when the tithi ends. e.g., '08:45 AM', '09:23 PM'"
+        }
+      },
+      "required": ["name", "endTime"]
+    },
+    "nakshatra": {
+      "type": "string",
+      "description": "The active Nakshatra (lunar mansion) for the day, along with its end time. e.g., 'Uttara Phalguni (Ends 11:15 AM)'"
+    },
+    "yoga": {
+      "type": "string",
+      "description": "The active Yoga (luni-solar period) for the day. e.g., 'Siddhi'"
+    },
+    "karana": {
+      "type": "string",
+      "description": "The active Karana (half of a tithi) for the day. e.g., 'Vishti'"
+    },
+    "vara": {
+      "type": "string",
+      "description": "The day of the week (Weekday). e.g., 'Mangalavara (Tuesday)', 'Ravivara (Sunday)'"
+    },
+    "sunrise": {
+      "type": "string",
+      "description": "The time of sunrise on this day. e.g., '05:45 AM'"
+    },
+    "sunset": {
+      "type": "string",
+      "description": "The time of sunset on this day. e.g., '06:50 PM'"
+    },
+    "rahuKalam": {
+      "type": "string",
+      "description": "The period of Rahu Kalam (inauspicious time) on this day. e.g., '03:00 PM – 04:30 PM'"
+    },
+    "yamagandam": {
+      "type": "string",
+      "description": "The period of Yamagandam on this day. e.g., '09:00 AM – 10:30 AM'"
+    },
+    "durmuhurtam": {
+      "type": "string",
+      "description": "The period of Durmuhurtam on this day. e.g., '08:32 AM – 09:21 AM'"
+    },
+    "dailySloka": {
+      "type": "string",
+      "description": "The ID of the recommended daily sloka. e.g., 'mantra_003_gayatri'"
+    }
+  },
+  "required": [
+    "id",
+    "date",
+    "tithi",
+    "nakshatra",
+    "yoga",
+    "karana",
+    "vara",
+    "sunrise",
+    "sunset",
+    "rahuKalam",
+    "yamagandam",
+    "durmuhurtam"
+  ]
+}

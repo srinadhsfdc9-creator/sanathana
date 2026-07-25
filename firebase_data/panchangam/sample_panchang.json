@@ -1,0 +1,56 @@
+[
+  {
+    "id": "2026-06-23",
+    "date": "2026-06-23T00:00:00.000Z",
+    "tithi": {
+      "name": "Shukla Navami",
+      "endTime": "09:42 PM"
+    },
+    "nakshatra": "Hasta (Ends 11:58 AM)",
+    "yoga": "Vyatipata (Ends 02:15 PM)",
+    "karana": "Kaulava (Ends 09:20 AM)",
+    "vara": "Mangalavara (Tuesday)",
+    "sunrise": "05:44 AM",
+    "sunset": "06:48 PM",
+    "rahuKalam": "03:32 PM – 05:10 PM",
+    "yamagandam": "09:00 AM – 10:38 AM",
+    "durmuhurtam": "08:24 AM – 09:16 AM, 11:08 PM – 11:54 PM",
+    "dailySloka": "mantra_003_gayatri"
+  },
+  {
+    "id": "2026-06-24",
+    "date": "2026-06-24T00:00:00.000Z",
+    "tithi": {
+      "name": "Shukla Dashami",
+      "endTime": "11:20 PM"
+    },
+    "nakshatra": "Chitra (Ends 02:10 PM)",
+    "yoga": "Variyan (Ends 03:02 PM)",
+    "karana": "Garaja (Ends 10:45 AM)",
+    "vara": "Budhavara (Wednesday)",
+    "sunrise": "05:44 AM",
+    "sunset": "06:49 PM",
+    "rahuKalam": "12:16 PM – 01:54 PM",
+    "yamagandam": "07:22 AM – 09:00 AM",
+    "durmuhurtam": "11:50 AM – 12:42 PM",
+    "dailySloka": "mantra_004_mahamrityunjaya"
+  },
+  {
+    "id": "2026-06-25",
+    "date": "2026-06-25T00:00:00.000Z",
+    "tithi": {
+      "name": "Shukla Ekadashi",
+      "endTime": "12:54 AM"
+    },
+    "nakshatra": "Svati (Ends 04:15 PM)",
+    "yoga": "Parigha (Ends 03:40 PM)",
+    "karana": "Bhadra (Ends 12:05 PM)",
+    "vara": "Guruvara (Thursday)",
+    "sunrise": "05:45 AM",
+    "sunset": "06:49 PM",
+    "rahuKalam": "01:55 PM – 03:33 PM",
+    "yamagandam": "05:45 AM – 07:23 AM",
+    "durmuhurtam": "10:04 AM – 10:56 AM, 03:24 PM – 04:16 PM",
+    "dailySloka": "mantra_008_hanuman"
+  }
+]

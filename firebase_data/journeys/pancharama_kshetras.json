@@ -1,0 +1,302 @@
+[
+  {
+    "id": "pancharama_01_amararama",
+    "networkIndex": 1,
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "network": "pancharama",
+    "state": "Andhra Pradesh",
+    "city": "Amaravati",
+    "latitude": 16.5746,
+    "longitude": 80.3575,
+    "name": {
+      "en": "Amaralingeswara Swamy Temple (Amararama)",
+      "te": "శ్రీ అమరలింగేశ్వర స్వామి దేవాలయం (అమరారామం)"
+    },
+    "shortDescription": {
+      "en": "Located on the banks of Krishna River, this temple houses a massive Shiva Linga worshipped as Amaralingeswara.",
+      "te": "కృష్ణా నదీ తీరాన ఉన్న ఈ ఆలయంలో అమరలింగేశ్వరుడిగా పూజలందుకునే భారీ శివలింగం ఉంది."
+    },
+    "longDescription": {
+      "en": "Amararama is the first of the Pancharama Kshetras, located in Amaravati, Guntur district. The deity is Lord Amaralingeswara Swamy with His consort Bala Chamundika Devi. The Shiva Linga here is very tall, and priests ascend steps to perform Abhishekam. It is said that when the Linga was growing rapidly, a nail was driven into it to stop its growth, leaving a red mark that can still be seen today.",
+      "te": "పంచారామ క్షేత్రాలలో అమరారామం మొదటిది, ఇది గుంటూరు జిల్లాలోని అమరావతిలో ఉంది. ఇక్కడి దేవత బాల చాముండికా సమేత అమరలింగేశ్వర స్వామి. ఇక్కడి శివలింగం చాలా ఎత్తైనది, అభిషేకం చేయడానికి పూజారులు మెట్లు ఎక్కవలసి ఉంటుంది."
+    },
+    "history": {
+      "en": "The temple was built under the patronage of Vasireddy Venkatadri Nayudu, the king of Chintapalli, who renovated the structure in the late 18th century. Historical inscriptions trace the site back to the Satavahana era.",
+      "te": "ఈ ఆలయం 18వ శతాబ్దం చివరిలో చింతపల్లి రాజు వాసిరెడ్డి వెంకటాద్రి నాయుడు ఆధ్వర్యంలో పునరుద్ధరించబడింది. ఇక్కడి శాసనాలు శాతవాహన కాలానికి చెందినవి."
+    },
+    "spiritualSignificance": {
+      "en": "Worshipping Lord Amaralingeswara is believed to grant relief from sins and longevity. Pilgrims take a holy dip in the Krishna River before entering the shrine. Worshipping during Kartika Masam is considered highly auspicious.",
+      "te": "అమరలింగేశ్వరుడిని పూజించడం వల్ల పాప విముక్తి మరియు దీర్ఘాయువు లభిస్తుందని నమ్ముతారు. భక్తులు ఆలయ ప్రవేశానికి ముందు కృష్ణా నదిలో పవిత్ర స్నానం చేస్తారు."
+    },
+    "timings": {
+      "morning": { "open": "05:00", "close": "12:00" },
+      "evening": { "open": "16:00", "close": "20:00" },
+      "aarti": ["06:00", "19:00"],
+      "specialDays": "Maha Shivaratri, Kartika Masam Mondays, Pradosham"
+    },
+    "bestTimeToVisit": {
+      "en": "October to February, especially during Kartika Month (November).",
+      "te": "అక్టోబర్ నుండి ఫిబ్రవరి వరకు, ముఖ్యంగా కార్తీక మాసంలో (నవంబర్)."
+    },
+    "howToReach": {
+      "byRoad": "Well-connected by road to Guntur (32 km) and Vijayawada (40 km). Frequent state buses run from Vijayawada and Guntur.",
+      "byTrain": "Vijayawada Junction (40 km) or Guntur Junction (32 km) are the nearest railway stations.",
+      "byAir": "Vijayawada Airport (Gannavaram) is the nearest airport, located about 60 km away.",
+      "nearestRailway": "Guntur Junction (32 km)",
+      "nearestAirport": "Vijayawada Airport (60 km)"
+    },
+    "dressCode": "Traditional Indian attire preferred. Devotees are requested to wear dhotis or pyjamas with kurtas for men, and sarees or half-sarees for women.",
+    "entryFee": "Free (Special quick darshan tickets are available for INR 50)",
+    "photoAllowed": false,
+    "prasad": "Laddu, Puliora, Coconut and sacred vibhuti",
+    "keywords": ["amararama", "pancharama", "shiva", "amaravati", "krishna river", "guntur"],
+    "heroImagePrompt": "Amararama Amaralingeswara Swamy Temple on the banks of Krishna River, massive white gopuram, pilgrims climbing steps, traditional decorations",
+    "galleryImagePrompts": [
+      "Pancharama Amaralingeswara Shiva Linga covered in flowers",
+      "Gopuram reflection in the Krishna River",
+      "Temple corridors with stone carvings",
+      "Bala Chamundika Devi shrine entrance"
+    ]
+  },
+  {
+    "id": "pancharama_02_draksharama",
+    "networkIndex": 2,
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "network": "pancharama",
+    "state": "Andhra Pradesh",
+    "city": "Draksharamam",
+    "latitude": 16.7937,
+    "longitude": 82.0652,
+    "name": {
+      "en": "Bhimeswara Swamy Temple (Draksharama)",
+      "te": "శ్రీ భీమేశ్వర స్వామి దేవాలయం (ద్రాక్షారామం)"
+    },
+    "shortDescription": {
+      "en": "Also known as Dakshina Kashi, this temple is famous for its 14-foot tall crystal Linga and rich historical inscriptions.",
+      "te": "దక్షిణ కాశిగా పిలవబడే ఈ ఆలయం, 14 అడుగుల ఎత్తైన స్ఫటిక లింగానికి మరియు అనేక చారిత్రక శాసనాలకు ప్రసిద్ధి చెందింది."
+    },
+    "longDescription": {
+      "en": "Draksharama is one of the most powerful Pancharama Kshetras and is also celebrated as a Shakti Peetha (Goddess Manikyamba is worshipped here as one of the 18 Ashtadasa Shakti Peethas). The central deity is Bhimeswara Swamy. The temple features a massive two-story stone pillared courtyard built in the early medieval era. The main Shiva Linga is a crystal Linga that is 14 feet high, spanning two floors of the temple sanctorum.",
+      "te": "పంచారామ క్షేత్రాలలో ద్రాక్షారామం అత్యంత శక్తివంతమైనది. ఇక్కడ కొలువైన మాణిక్యాంబా దేవి అష్టాదశ శక్తి పీఠాలలో ఒకటి. ఇక్కడి ప్రధాన దైవం భీమేశ్వర స్వామి. శివలింగం 14 అడుగుల ఎత్తుతో రెండు అంతస్తుల వరకు ఉంటుంది."
+    },
+    "history": {
+      "en": "Built by the Eastern Chalukya King Bhima I in the late 9th and early 10th centuries CE. The temple contains over 800 stone inscriptions recording donations by Chola, Chalukya, and Kakatiya rulers.",
+      "te": "9వ శతాబ్దం చివరలో మరియు 10వ శతాబ్దం ప్రారంభంలో తూర్పు చాళుక్య రాజు మొదటి భీముడు నిర్మించారు. చోళ, చాళుక్య, కాకతీయ రాజులు వేయించిన 800 కంటే ఎక్కువ శాసనాలు ఇక్కడ ఉన్నాయి."
+    },
+    "spiritualSignificance": {
+      "en": "Draksharama is believed to be the site of Daksha Yajna, where Sati Devi self-immolated. It is a unique confluence of a Shiva temple, a Shakti Peetha, and a holy water pond (Saptagoda). A pilgrimage here is said to grant liberation.",
+      "te": "ద్రాక్షారామం దక్ష యజ్ఞం జరిగిన స్థలంగా నమ్ముతారు. ఇది శైవ క్షేత్రం, శక్తి పీఠం మరియు సప్త గోదావరి జలాశయాల అద్భుత కలయిక."
+    },
+    "timings": {
+      "morning": { "open": "05:00", "close": "12:00" },
+      "evening": { "open": "15:00", "close": "20:00" },
+      "aarti": ["05:30", "19:00"],
+      "specialDays": "Maha Shivaratri, Devi Navaratri (Dussehra), Kartika Masam"
+    },
+    "bestTimeToVisit": {
+      "en": "October to March. Maha Shivaratri and Dussehra are celebrated with grand pomp.",
+      "te": "అక్టోబర్ నుండి మార్చి వరకు. మహా శివరాత్రి మరియు దసరా ఇక్కడ చాలా వైభవంగా జరుగుతాయి."
+    },
+    "howToReach": {
+      "byRoad": "Located 28 km from Kakinada and 40 km from Rajahmundry. Frequent local buses and taxis are available from both cities.",
+      "byTrain": "Rajahmundry Railway Station (40 km) or Samalkot Junction (30 km) are the closest major railheads.",
+      "byAir": "Rajahmundry Airport (45 km) has domestic flights. Vijayawada Airport is about 190 km away.",
+      "nearestRailway": "Samalkot Junction (30 km)",
+      "nearestAirport": "Rajahmundry Airport (45 km)"
+    },
+    "dressCode": "Strict traditional wear is expected. Men must wear dhotis or kurtas. Women must wear sarees, half-sarees, or salwar-kameez with dupatta.",
+    "entryFee": "Free (Special entry tickets cost INR 100 for fast darshan)",
+    "photoAllowed": false,
+    "prasad": "Puliora, Laddu, and holy kumkum from Manikyamba shrine",
+    "keywords": ["draksharama", "pancharama", "shakti peetha", "manikyamba", "bhimeswara", "chalukya", "kakinada"],
+    "heroImagePrompt": "Draksharama Bhimeswara Swamy Temple close-up of the ancient two-story stone entrance, illuminated with traditional lamps, Chalukyan architecture",
+    "galleryImagePrompts": [
+      "Ancient stone inscriptions on Draksharama pillars",
+      "Inner courtyard with intricately carved pillars",
+      "Saptagodavari sacred pond near the temple",
+      "Shrine of Goddess Manikyamba Devi"
+    ]
+  },
+  {
+    "id": "pancharama_03_somarama",
+    "networkIndex": 3,
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "network": "pancharama",
+    "state": "Andhra Pradesh",
+    "city": "Bhimavaram",
+    "latitude": 16.5367,
+    "longitude": 81.5283,
+    "name": {
+      "en": "Someswara Swamy Temple (Somarama)",
+      "te": "శ్రీ సోమేశ్వర స్వామి దేవాలయం (సోమారామం)"
+    },
+    "shortDescription": {
+      "en": "Famous for its color-changing crystal Linga that changes its hue based on the phases of the moon.",
+      "te": "చంద్రుని కళలకు అనుగుణంగా రంగులు మారే అద్భుతమైన స్ఫటిక లింగానికి ఈ ఆలయం ప్రసిద్ధి."
+    },
+    "longDescription": {
+      "en": "Somarama is situated in Gunupudi in Bhimavaram, West Godavari district. The temple is built on the banks of Chandrakundam, a beautiful sacred lake. The main deity is Lord Someswara Swamy. The unique spiritual marvel of this temple is that the color of the crystal Linga changes according to the lunar phase—it becomes white on full moon days (Pournami) and black on new moon days (Amavasya). Goddess Annapurna is worshipped as the consort here, and her temple is located above the main sanctum.",
+      "te": "సోమారామం పశ్చిమ గోదావరి జిల్లాలోని భీమవరం లోని గునుపూడిలో ఉంది. ఇక్కడి ప్రధాన దైవం సోమేశ్వర స్వామి. ఇక్కడి ప్రత్యేకత ఏమిటంటే, చంద్రుని కళలను బట్టి శివలింగం రంగు మారుతుంది—పౌర్ణమి నాడు తెల్లగాను, అమావాస్య నాడు నల్లగాను మారుతుంది."
+    },
+    "history": {
+      "en": "The temple was constructed during the Chalukyan era in the 10th century CE. The local sacred lake, Chandrakundam, is named after the Moon God (Soma) who is said to have built the temple to seek relief from a curse.",
+      "te": "ఈ ఆలయం 10వ శతాబ్దంలో చాళుక్యుల కాలంలో నిర్మించబడింది. చంద్రుడు (సోముడు) తన శాప విముక్తి కోసం ఈ ఆలయాన్ని నిర్మించాడని నమ్ముతారు."
+    },
+    "spiritualSignificance": {
+      "en": "Somarama is a prominent center of moon worship and Shiva worship. Taking a holy dip in the Chandrakundam tank is believed to cure skin diseases and mental illnesses. Special pujas are conducted on full moon nights.",
+      "te": "చంద్రకుండం పుష్కరిణిలో స్నానం చేయడం వల్ల చర్మ వ్యాధులు, మానసిక రుగ్మతలు తొలగిపోతాయని భక్తుల నమ్మకం. పౌర్ణమి రాత్రులలో ప్రత్యేక పూజలు జరుగుతాయి."
+    },
+    "timings": {
+      "morning": { "open": "05:00", "close": "11:30" },
+      "evening": { "open": "16:00", "close": "20:30" },
+      "aarti": ["06:00", "19:30"],
+      "specialDays": "Pournami (Full Moon), Maha Shivaratri, Kartika Somavaram"
+    },
+    "bestTimeToVisit": {
+      "en": "November to February. Visiting during Pournami (Full Moon night) is highly recommended to witness the white crystal Linga.",
+      "te": "నవంబర్ నుండి ఫిబ్రవరి వరకు. పౌర్ణమి రాత్రి సమయంలో తెల్లటి స్ఫటిక లింగాన్ని దర్శించడానికి ఈ సమయం అనుకూలం."
+    },
+    "howToReach": {
+      "byRoad": "Bhimavaram is well-connected to major towns like Eluru, Vijayawada, and Rajahmundry. Local auto-rickshaws run frequently to the temple from the town bus station.",
+      "byTrain": "Bhimavaram Town railway station is just 2 km from the temple and has connections to major stations.",
+      "byAir": "Rajahmundry Airport is the nearest at 80 km. Vijayawada Airport is about 95 km away.",
+      "nearestRailway": "Bhimavaram Town Railway Station (2 km)",
+      "nearestAirport": "Rajahmundry Airport (80 km)"
+    },
+    "dressCode": "Modest traditional attire is recommended. Shorts and sleeveless tops are not allowed.",
+    "entryFee": "Free (Darshan ticket costs INR 20 for special queue)",
+    "photoAllowed": false,
+    "prasad": "Laddu, Pulihora, Sugar Pongal",
+    "keywords": ["somarama", "pancharama", "shiva", "bhimavaram", "color changing linga", "chandrakundam"],
+    "heroImagePrompt": "Somarama Someswara Swamy Temple adjacent to the tranquil Chandrakundam pond, reflection of temple towers in water under moonlit sky",
+    "galleryImagePrompts": [
+      "Color-changing Someswara Shiva Linga close-up",
+      "Chandrakundam lake with lotus flowers",
+      "Goddess Annapurna shrine on the second level",
+      "Temple arches with colorful floral garlands"
+    ]
+  },
+  {
+    "id": "pancharama_04_ksheerarama",
+    "networkIndex": 4,
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "network": "pancharama",
+    "state": "Andhra Pradesh",
+    "city": "Palakollu",
+    "latitude": 16.5298,
+    "longitude": 81.7279,
+    "name": {
+      "en": "Ksheera Ramalingeswara Swamy Temple (Ksheerarama)",
+      "te": "శ్రీ క్షీర రామలింగేశ్వర స్వామి దేవాలయం (క్షీరారామం)"
+    },
+    "shortDescription": {
+      "en": "Features a magnificent 9-tier Gopuram, one of the tallest in Andhra Pradesh, and a milky-white Shiva Linga.",
+      "te": "ఆంధ్రప్రదేశ్‌లోనే అత్యంత ఎత్తైన గోపురాలలో ఒకటైన 9 అంతస్తుల రాజగోపురం మరియు క్షీర వర్ణ శివలింగం ఇక్కడ ప్రత్యేకతలు."
+    },
+    "longDescription": {
+      "en": "Ksheerarama is located in Palakollu, West Godavari district. The primary deity is Ksheera Ramalingeswara Swamy, associated with a milky white crystal Linga. The temple is famous for its sky-towering Gopuram, which stands at an impressive 120 feet with 9 tiers, constructed during the Chola era. Lord Rama is said to have established the Linga here to seek forgiveness for killing Ravana, and the temple gets its name because Lord Shiva created a milk pond (Ksheera Pushkarini) to appease sage Upamanyu.",
+      "te": "క్షీరారామం పశ్చిమ గోదావరి జిల్లాలోని పాలకొల్లులో ఉంది. ఇక్కడి ప్రధాన దైవం క్షీర రామలింగేశ్వర స్వామి. ఈ ఆలయ రాజగోపురం 9 అంతస్తులతో, 120 అడుగుల ఎత్తుతో శోభిల్లుతుంది. రావణ సంహార దోష నివారణకు శ్రీరాముడు ఈ లింగాన్ని ప్రతిష్టించాడని పురాణ గాథ."
+    },
+    "history": {
+      "en": "The temple complex was built in the 10th century CE by Chalukya kings. The massive gopuram was renovated and expanded under the patronage of Sri Krishnadevaraya of the Vijayanagara Empire in the early 16th century.",
+      "te": "ఈ ఆలయ సముదాయం 10వ శతాబ్దంలో చాళుక్య రాజుల చేత నిర్మించబడింది. 16వ శతాబ్దం ప్రారంభంలో విజయనగర సామ్రాజ్య చక్రవర్తి శ్రీ కృష్ణదేవరాయలు గోపురాన్ని పునరుద్ధరించారు."
+    },
+    "spiritualSignificance": {
+      "en": "It is believed that staying in Palakollu for a single day brings merits equal to living in Varanasi for a year. The milky-white Linga represents purity and spiritual enlightenment. Worshipping during Kartika Somavarams (Mondays) is highly auspicious.",
+      "te": "పాలకొల్లులో ఒక రోజు గడపడం వారణాసిలో ఒక సంవత్సరం గడపడంతో సమానమని పురాణాలు చెబుతున్నాయి. కార్తీక సోమవారాల్లో పూజలు చేయడం అత్యంత శ్రేష్టం."
+    },
+    "timings": {
+      "morning": { "open": "05:30", "close": "12:30" },
+      "evening": { "open": "16:00", "close": "20:30" },
+      "aarti": ["06:00", "19:00"],
+      "specialDays": "Maha Shivaratri, Kartika Somavarams, Kalyanam festival in Magha Month"
+    },
+    "bestTimeToVisit": {
+      "en": "October to March. The Magha Bahula Ekadashi festival (February-March) is celebrated with grand chariot processions.",
+      "te": "అక్టోబర్ నుండి మార్చి వరకు. మాఘ బహుళ ఏకాదశి కళ్యాణోత్సవం (ఫిబ్రవరి-మార్చి) సమయంలో రథోత్సవం వైభవంగా జరుగుతుంది."
+    },
+    "howToReach": {
+      "byRoad": "Palakollu has direct bus services from Hyderabad, Vijayawada, Vizag, and Rajahmundry. The temple is located in the center of the town.",
+      "byTrain": "Palakollu Railway Station is well-connected to major stations like Narsapur and Bhimavaram.",
+      "byAir": "Rajahmundry Airport is 75 km away and Vijayawada Airport is 115 km away.",
+      "nearestRailway": "Palakollu Railway Station (1 km)",
+      "nearestAirport": "Rajahmundry Airport (75 km)"
+    },
+    "dressCode": "Traditional wear requested. Men should wear dhotis or pajamas and upper cloth. Women should wear sarees or chudidars.",
+    "entryFee": "Free (INR 50 ticket for quick darshan queue)",
+    "photoAllowed": false,
+    "prasad": "Ksheerannam (Milk pudding), Pulihora, Laddu",
+    "keywords": ["ksheerarama", "pancharama", "shiva", "palakollu", "tall gopuram", "milky white linga", "rama"],
+    "heroImagePrompt": "Ksheerarama Ksheera Ramalingeswara Swamy Temple featuring its towering 120-foot 9-tier gopuram with golden Kalasas under blue sky",
+    "galleryImagePrompts": [
+      "Milky-white Ksheera Ramalingeswara Shiva Linga close-up",
+      "Carved pillars inside the Palakollu temple mandapam",
+      "Ksheera Pushkarini temple pond",
+      "Krishnadevaraya stone statue inside the temple complex"
+    ]
+  },
+  {
+    "id": "pancharama_05_kumararama",
+    "networkIndex": 5,
+    "deity": "Shiva",
+    "deityCategory": "shiva",
+    "network": "pancharama",
+    "state": "Andhra Pradesh",
+    "city": "Samalkota",
+    "latitude": 17.0506,
+    "longitude": 82.2356,
+    "name": {
+      "en": "Kumara Bhimeswara Swamy Temple (Kumararama)",
+      "te": "శ్రీ కుమార భీమేశ్వర స్వామి దేవాలయం (కుమారారామం)"
+    },
+    "shortDescription": {
+      "en": "Dedicated to Lord Shiva and built by King Chalukya Bhima, this temple features a double-story structure and a 14-foot Linga.",
+      "te": "కుమారస్వామిచే ప్రతిష్టించబడి, తూర్పు చాళుక్య భీమునిచే నిర్మించబడిన ఈ ఆలయం, 14 అడుగుల శివలింగంతో రెండంతస్తుల గర్భాలయాన్ని కలిగి ఉంది."
+    },
+    "longDescription": {
+      "en": "Kumararama (also known as Kumara Bhimeswara Temple) is situated in Samalkota, East Godavari district. The primary deity is Kumara Bhimeswara Swamy. The temple design is nearly identical to Draksharama, featuring a massive, fortress-like double-story stone structure with an open pillared gallery. The Shiva Linga is a monolithic limestone pillar that stands 14 feet tall, rising from the ground floor up to the second floor where rituals are performed. Goddess Bala Tripura Sundari is worshipped as the consort here.",
+      "te": "కుమారారామం తూర్పు గోదావరి జిల్లాలోని సామర్లకోటలో ఉంది. ఇక్కడి ప్రధాన దైవం కుమార భీమేశ్వర స్వామి. ద్రాక్షారామం ఆలయ నిర్మాణాన్ని పోలి ఉండే ఈ ఆలయంలో 14 అడుగుల ఏకశిలా సున్నపురాయి శివలింగం ఉంది. ఇక్కడి దేవి బాల త్రిపుర సుందరి."
+    },
+    "history": {
+      "en": "The temple was built by the Eastern Chalukya King Chalukya Bhima I between 892 and 921 CE to commemorate his victories in 360 battles. The structure displays classic Chalukyan architectural layout.",
+      "te": "క్రీ.శ 892-921 మధ్య కాలంలో తూర్పు చాళుక్య రాజు మొదటి చాళుక్య భీముడు తన 360 యుద్ధాల విజయాలకు గుర్తుగా ఈ ఆలయాన్ని నిర్మించారు."
+    },
+    "spiritualSignificance": {
+      "en": "According to legend, the Shiva Linga broke into five pieces when Kartikeya (Kumara) killed the demon Tarakasura. The place where the first piece fell is Kumararama, consecrated by Kartikeya himself. Worshipping here brings strength, victory, and spiritual success.",
+      "te": "కుమారస్వామి తారకాసురుడిని సంహరించినప్పుడు రాక్షసుని గొంతులోని అమృత లింగం ఐదు ముక్కలుగా పడింది. కుమారస్వామి స్వయంగా ప్రతిష్టించిన మొదటి భాగమే ఈ కుమారారామం."
+    },
+    "timings": {
+      "morning": { "open": "05:00", "close": "12:00" },
+      "evening": { "open": "16:00", "close": "20:00" },
+      "aarti": ["05:30", "19:00"],
+      "specialDays": "Maha Shivaratri, Kartika Masam, Pradosham, Ashadha Month festival"
+    },
+    "bestTimeToVisit": {
+      "en": "October to March. Kartika Month Mondays are celebrated with spectacular lamp illuminations.",
+      "te": "అక్టోబర్ నుండి మార్చి వరకు. కార్తీక సోమవారాల్లో ఆలయంలో వేలాది దీపాలను వెలిగించి వైభవంగా పూజలు నిర్వహిస్తారు."
+    },
+    "howToReach": {
+      "byRoad": "Samalkota is about 15 km from Kakinada and 40 km from Rajahmundry. Auto-rickshaws and buses run regularly from Kakinada and Rajahmundry.",
+      "byTrain": "Samalkot Junction railway station is a major railway junction, located just 1 km from the temple.",
+      "byAir": "Rajahmundry Airport is the nearest domestic airport at 40 km. Vizag Airport is about 165 km away.",
+      "nearestRailway": "Samalkot Junction (1 km)",
+      "nearestAirport": "Rajahmundry Airport (40 km)"
+    },
+    "dressCode": "Strict traditional attire requested. Men must wear dhotis or pyjamas with kurtas/shirts. Women must wear sarees, half-sarees, or salwar-kameez with dupatta.",
+    "entryFee": "Free (Darshan ticket costs INR 50 for fast darshan)",
+    "photoAllowed": false,
+    "prasad": "Puliora, Laddu, Vibhuti prasadam",
+    "keywords": ["kumararama", "pancharama", "shiva", "samalkota", "kartikeya", "bhimaswara", "chalukya"],
+    "heroImagePrompt": "Kumararama Kumara Bhimeswara Swamy Temple massive limestone walls and pillared galleries at sunset, gold lights illuminating the ancient structure",
+    "galleryImagePrompts": [
+      "Kumara Bhimeswara tall Shiva Linga seen from the upper level",
+      "Goddess Bala Tripura Sundari shrine entrance",
+      "Fortress-like outer temple wall of Samalkota",
+      "Sanskrit inscriptions on ancient stone steps"
+    ]
+  }
+]

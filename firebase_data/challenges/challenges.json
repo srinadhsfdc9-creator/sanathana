@@ -1,0 +1,76 @@
+[
+  {
+    "id": "challenge_01_108_om_namah_shivaya",
+    "deityCategory": "shiva",
+    "type": "chanting",
+    "title": { "en": "108 Om Namah Shivaya", "te": "108 ఓం నమః శివాయ" },
+    "shortDescription": {
+      "en": "Chant Om Namah Shivaya 108 times daily for 21 days.",
+      "te": "21 రోజులు ప్రతిరోజూ 108 సార్లు ఓం నమః శివాయ జపించండి."
+    },
+    "durationDays": 21,
+    "dailyTarget": 108,
+    "mantraId": "mantra_02_panchakshara",
+    "reward": "Shiva Bhakta Badge",
+    "keywords": ["challenge", "shiva", "chanting", "108", "21 days"]
+  },
+  {
+    "id": "challenge_02_gita_chapter_a_day",
+    "deityCategory": "vishnu",
+    "type": "reading",
+    "title": { "en": "Gita: A Chapter a Day", "te": "గీత: రోజుకు ఒక అధ్యాయం" },
+    "shortDescription": {
+      "en": "Read one chapter of the Bhagavad Gita daily for 18 days.",
+      "te": "18 రోజులు ప్రతిరోజూ భగవద్గీత ఒక అధ్యాయం చదవండి."
+    },
+    "durationDays": 18,
+    "dailyTarget": 1,
+    "scriptureId": "scripture_01_bhagavad_gita",
+    "reward": "Gita Scholar Badge",
+    "keywords": ["challenge", "gita", "reading", "18 days", "krishna"]
+  },
+  {
+    "id": "challenge_03_hanuman_chalisa_40",
+    "deityCategory": "hanuman",
+    "type": "chanting",
+    "title": { "en": "Hanuman Chalisa for 40 Days", "te": "40 రోజులు హనుమాన్ చాలీసా" },
+    "shortDescription": {
+      "en": "Recite the Hanuman Chalisa once daily for 40 days (one mandala).",
+      "te": "40 రోజులు (ఒక మండలం) ప్రతిరోజూ హనుమాన్ చాలీసా పఠించండి."
+    },
+    "durationDays": 40,
+    "dailyTarget": 1,
+    "stotramId": "stotram_04_hanuman_chalisa",
+    "reward": "Hanuman Devotee Badge",
+    "keywords": ["challenge", "hanuman", "chalisa", "40 days"]
+  },
+  {
+    "id": "challenge_04_gayatri_sadhana",
+    "deityCategory": "vishnu",
+    "type": "chanting",
+    "title": { "en": "Gayatri Sadhana", "te": "గాయత్రీ సాధన" },
+    "shortDescription": {
+      "en": "Chant the Gayatri Mantra 108 times at sunrise for 11 days.",
+      "te": "11 రోజులు సూర్యోదయ సమయంలో గాయత్రీ మంత్రాన్ని 108 సార్లు జపించండి."
+    },
+    "durationDays": 11,
+    "dailyTarget": 108,
+    "mantraId": "mantra_03_gayatri",
+    "reward": "Tejas Badge",
+    "keywords": ["challenge", "gayatri", "chanting", "sunrise", "11 days"]
+  },
+  {
+    "id": "challenge_05_morning_darshan",
+    "deityCategory": "devi",
+    "type": "devotion",
+    "title": { "en": "Daily Morning Darshan", "te": "రోజువారీ ఉదయ దర్శనం" },
+    "shortDescription": {
+      "en": "Begin each day with a morning darshan and prayer for 7 days.",
+      "te": "7 రోజులు ప్రతిరోజూ ఉదయ దర్శనం మరియు ప్రార్థనతో ప్రారంభించండి."
+    },
+    "durationDays": 7,
+    "dailyTarget": 1,
+    "reward": "Bhakti Starter Badge",
+    "keywords": ["challenge", "darshan", "devotion", "morning", "7 days"]
+  }
+]

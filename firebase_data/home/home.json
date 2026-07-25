@@ -1,0 +1,92 @@
+[
+  {
+    "id": "home_config_main",
+    "type": "config",
+    "appName": { "en": "Sanatana Darshan", "te": "సనాతన దర్శనం" },
+    "tagline": {
+      "en": "Discover sacred temples. Learn timeless slokas.",
+      "te": "పవిత్ర దేవాలయాలను కనుగొనండి. శాశ్వత శ్లోకాలను నేర్చుకోండి."
+    },
+    "sections": [
+      {
+        "key": "daily_sloka",
+        "title": { "en": "Sloka of the Day", "te": "నేటి శ్లోకం" },
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "key": "panchang",
+        "title": { "en": "Today's Panchang", "te": "నేటి పంచాంగం" },
+        "order": 2,
+        "enabled": false
+      },
+      {
+        "key": "jyotirlingas",
+        "title": { "en": "12 Jyotirlingas", "te": "12 జ్యోతిర్లింగాలు" },
+        "order": 3,
+        "enabled": true,
+        "collection": "journeys",
+        "network": "jyotirlinga"
+      },
+      {
+        "key": "char_dham",
+        "title": { "en": "Char Dham", "te": "చార్ ధామ్" },
+        "order": 4,
+        "enabled": true,
+        "collection": "journeys",
+        "network": "char_dham"
+      },
+      {
+        "key": "festivals",
+        "title": { "en": "Upcoming Festivals", "te": "రాబోయే పండుగలు" },
+        "order": 5,
+        "enabled": true,
+        "collection": "festivals"
+      },
+      {
+        "key": "mantras",
+        "title": { "en": "Popular Mantras", "te": "ప్రసిద్ధ మంత్రాలు" },
+        "order": 6,
+        "enabled": true,
+        "collection": "mantras"
+      },
+      {
+        "key": "challenges",
+        "title": { "en": "Spiritual Challenges", "te": "ఆధ్యాత్మిక సవాళ్లు" },
+        "order": 7,
+        "enabled": true,
+        "collection": "challenges"
+      }
+    ]
+  },
+  {
+    "id": "home_banner_01",
+    "type": "banner",
+    "order": 1,
+    "enabled": true,
+    "title": { "en": "Maha Shivaratri Special", "te": "మహా శివరాత్రి ప్రత్యేకం" },
+    "subtitle": {
+      "en": "Night-long worship of Lord Shiva",
+      "te": "శివుని రాత్రంతా పూజ"
+    },
+    "linkType": "festival",
+    "linkId": "festival_01_maha_shivaratri",
+    "imagePrompt": "Maha Shivaratri night with Shiva linga, oil lamps, devotees in temple",
+    "imageUrl": ""
+  },
+  {
+    "id": "home_banner_02",
+    "type": "banner",
+    "order": 2,
+    "enabled": true,
+    "title": { "en": "Begin a Spiritual Journey", "te": "ఆధ్యాత్మిక యాత్రను ప్రారంభించండి" },
+    "subtitle": {
+      "en": "Visit all 12 Jyotirlingas",
+      "te": "12 జ్యోతిర్లింగాలను సందర్శించండి"
+    },
+    "linkType": "journey",
+    "linkId": "jyotirlinga_01_somnath",
+    "imagePrompt": "Collage of 12 Jyotirlinga temples across India with map",
+    "imageUrl": ""
+  }
+]
